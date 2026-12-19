@@ -1,7 +1,7 @@
 {
   "schema": "image-prompt-templates",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T06:27:42.625Z",
+  "updatedAt": "2026-12-19T07:25:50.957Z",
   "count": 149,
   "imageFormat": "webp",
   "imageMaxSide": 1280,
@@ -9,6 +9,60 @@
     "image": "{@refpicN}",
     "variable": "{@name}",
     "note": "N 从 1 连续编号（按首次出现顺序）；{@refpicN} 对应第 N 张参考图；{@name} 为文本变量，默认值见 variables。"
+  },
+  "labels": {
+    "category": {
+      "poster": {
+        "zh": "海报",
+        "en": "Poster"
+      },
+      "advertising": {
+        "zh": "广告设计",
+        "en": "Advertising"
+      },
+      "portrait": {
+        "zh": "写真人像",
+        "en": "Portrait"
+      },
+      "product": {
+        "zh": "产品电商",
+        "en": "Product"
+      },
+      "infographic": {
+        "zh": "信息图鉴",
+        "en": "Infographic"
+      },
+      "other": {
+        "zh": "其他",
+        "en": "Other"
+      }
+    },
+    "style": {
+      "photo_realistic": {
+        "zh": "摄影写实",
+        "en": "Photorealistic"
+      },
+      "illustration": {
+        "zh": "插画手绘",
+        "en": "Illustration"
+      },
+      "three_d": {
+        "zh": "3D 立体",
+        "en": "3D"
+      },
+      "anime": {
+        "zh": "动漫二次元",
+        "en": "Anime"
+      },
+      "minimal_typo": {
+        "zh": "极简排版",
+        "en": "Minimal Typography"
+      },
+      "retro": {
+        "zh": "复古怀旧",
+        "en": "Retro"
+      }
+    }
   },
   "templates": [
     {
@@ -22,7 +76,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-008",
@@ -40,7 +98,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "anime"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-011",
@@ -53,7 +116,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-013",
@@ -66,7 +134,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-015",
@@ -79,7 +151,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-021",
@@ -92,7 +169,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-022",
@@ -105,7 +186,13 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration",
+        "three_d",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-029",
@@ -118,7 +205,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-032",
@@ -131,7 +222,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-040",
@@ -149,7 +245,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-052",
@@ -162,7 +263,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "photo_realistic",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-058",
@@ -175,7 +281,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "anime",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-059",
@@ -188,7 +299,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "anime",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-060",
@@ -201,7 +317,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-061",
@@ -214,7 +334,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "three_d"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-063",
@@ -227,7 +351,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-064",
@@ -240,7 +368,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-069",
@@ -253,7 +386,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-070",
@@ -271,7 +408,11 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-077",
@@ -284,7 +425,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "three_d"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-082",
@@ -302,7 +447,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration",
+        "anime"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-091",
@@ -315,7 +465,13 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "anime",
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-095",
@@ -328,7 +484,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "three_d",
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-100",
@@ -341,7 +502,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "product",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-106",
@@ -354,7 +519,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "photo_realistic",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-111",
@@ -367,7 +537,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-114",
@@ -380,7 +555,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-110",
@@ -393,7 +572,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "product",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-123",
@@ -406,7 +589,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "three_d",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-127",
@@ -419,7 +607,13 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration",
+        "retro",
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-129",
@@ -432,7 +626,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-133",
@@ -445,7 +644,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-132",
@@ -458,7 +661,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-137",
@@ -471,7 +679,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-139",
@@ -484,7 +697,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "three_d"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-143",
@@ -497,7 +715,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "three_d",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-141",
@@ -510,7 +733,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "illustration",
+        "anime"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-138",
@@ -523,7 +751,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-152",
@@ -536,7 +769,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-156",
@@ -549,7 +787,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-155",
@@ -562,7 +805,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-161",
@@ -575,7 +823,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-160",
@@ -588,7 +841,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-165",
@@ -601,7 +859,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-166",
@@ -614,7 +876,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-168",
@@ -648,7 +915,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "illustration",
+        "three_d"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-158",
@@ -666,7 +938,11 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-162",
@@ -679,7 +955,13 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "three_d",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-171",
@@ -709,7 +991,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-170",
@@ -739,7 +1026,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "three_d",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-178",
@@ -761,7 +1053,11 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-175",
@@ -795,7 +1091,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "anime",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-185",
@@ -808,7 +1109,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "anime",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-183",
@@ -834,7 +1140,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "photo_realistic",
+        "three_d"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-192",
@@ -852,7 +1163,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "product",
+      "styles": [
+        "photo_realistic",
+        "three_d"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-197",
@@ -874,7 +1190,11 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-200",
@@ -892,7 +1212,11 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-202",
@@ -914,7 +1238,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-203",
@@ -936,7 +1265,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "anime",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-241",
@@ -954,7 +1288,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "anime",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-243",
@@ -984,7 +1323,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "three_d",
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-253",
@@ -1006,7 +1350,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "product",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-255",
@@ -1032,7 +1381,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "product",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-249",
@@ -1045,7 +1399,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "product",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-244",
@@ -1063,7 +1421,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-236",
@@ -1093,7 +1456,11 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-264",
@@ -1106,7 +1473,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "anime",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-257",
@@ -1128,7 +1500,11 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-266",
@@ -1150,7 +1526,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "anime"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-268",
@@ -1172,7 +1553,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "anime",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-273",
@@ -1185,7 +1571,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-275",
@@ -1198,7 +1589,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "three_d",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-278",
@@ -1220,7 +1616,11 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "product",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-277",
@@ -1246,7 +1646,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "product",
+      "styles": [
+        "photo_realistic",
+        "three_d"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-285",
@@ -1259,7 +1664,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "anime",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-284",
@@ -1272,7 +1682,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-286",
@@ -1290,7 +1705,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "illustration",
+        "anime"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-292",
@@ -1303,7 +1723,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "minimal_typo",
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-299",
@@ -1316,7 +1741,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-303",
@@ -1329,7 +1759,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-302",
@@ -1342,7 +1776,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-304",
@@ -1355,7 +1793,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-305",
@@ -1368,7 +1810,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-308",
@@ -1381,7 +1827,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-311",
@@ -1394,7 +1845,13 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "three_d",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-309",
@@ -1407,7 +1864,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-321",
@@ -1420,7 +1882,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-323",
@@ -1433,7 +1899,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "photo_realistic",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-313",
@@ -1471,7 +1942,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "three_d",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-344",
@@ -1489,7 +1965,11 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-342",
@@ -1502,7 +1982,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-345",
@@ -1515,7 +1999,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-347",
@@ -1528,7 +2016,13 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "three_d",
+        "minimal_typo",
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-329",
@@ -1541,7 +2035,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-348",
@@ -1554,7 +2052,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-340",
@@ -1567,7 +2070,13 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "three_d",
+        "anime"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-357",
@@ -1580,7 +2089,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-353",
@@ -1593,7 +2106,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration",
+        "three_d"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-362",
@@ -1623,7 +2141,11 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-364",
@@ -1636,7 +2158,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "photo_realistic",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-365",
@@ -1649,7 +2176,13 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "minimal_typo",
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-363",
@@ -1667,7 +2200,13 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "three_d",
+        "photo_realistic",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-370",
@@ -1680,7 +2219,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "photo_realistic",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-373",
@@ -1693,7 +2237,13 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "photo_realistic",
+        "illustration",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-376",
@@ -1706,7 +2256,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "three_d"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-381",
@@ -1736,7 +2290,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-380",
@@ -1749,7 +2308,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-382",
@@ -1762,7 +2325,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-391",
@@ -1775,7 +2343,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-405",
@@ -1788,7 +2361,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-401",
@@ -1806,7 +2384,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-425",
@@ -1824,7 +2407,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-431",
@@ -1837,7 +2425,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "illustration"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-436",
@@ -1850,7 +2443,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-428",
@@ -1880,7 +2477,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-443",
@@ -1893,7 +2495,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "retro"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-452",
@@ -1906,7 +2513,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-569",
@@ -1919,7 +2530,12 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-590",
@@ -1932,7 +2548,11 @@
       "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-593",
@@ -1982,7 +2602,12 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
     },
     {
       "id": "gpt-image-2-prompts-613",
@@ -2008,7 +2633,13 @@
       ],
       "license": "CC0-1.0",
       "attribution_required": false,
-      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts"
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "photo_realistic",
+        "three_d",
+        "anime"
+      ]
     },
     {
       "id": "awesome-gpt4o-image-prompts-003",
@@ -2026,7 +2657,12 @@
       ],
       "license": "MIT",
       "attribution_required": false,
-      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts"
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "three_d"
+      ]
     },
     {
       "id": "awesome-gpt4o-image-prompts-008",
@@ -2039,7 +2675,12 @@
       "variables": [],
       "license": "MIT",
       "attribution_required": false,
-      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts"
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "infographic",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "awesome-gpt4o-image-prompts-010",
@@ -2052,7 +2693,11 @@
       "variables": [],
       "license": "MIT",
       "attribution_required": false,
-      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts"
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "advertising",
+      "styles": [
+        "three_d"
+      ]
     },
     {
       "id": "awesome-gpt4o-image-prompts-009",
@@ -2065,7 +2710,12 @@
       "variables": [],
       "license": "MIT",
       "attribution_required": false,
-      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts"
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "poster",
+      "styles": [
+        "three_d",
+        "photo_realistic"
+      ]
     },
     {
       "id": "awesome-gpt4o-image-prompts-013",
@@ -2078,7 +2728,12 @@
       "variables": [],
       "license": "MIT",
       "attribution_required": false,
-      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts"
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "advertising",
+      "styles": [
+        "three_d",
+        "minimal_typo"
+      ]
     },
     {
       "id": "awesome-gpt4o-image-prompts-031",
@@ -2096,7 +2751,11 @@
       ],
       "license": "MIT",
       "attribution_required": false,
-      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts"
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "other",
+      "styles": [
+        "three_d"
+      ]
     },
     {
       "id": "awesome-gpt4o-image-prompts-050",
@@ -2109,7 +2768,12 @@
       "variables": [],
       "license": "MIT",
       "attribution_required": false,
-      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts"
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "other",
+      "styles": [
+        "three_d",
+        "anime"
+      ]
     },
     {
       "id": "awesome-gpt4o-image-prompts-057",
@@ -2122,7 +2786,12 @@
       "variables": [],
       "license": "MIT",
       "attribution_required": false,
-      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts"
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "other",
+      "styles": [
+        "three_d",
+        "anime"
+      ]
     },
     {
       "id": "awesome-gpt4o-image-prompts-061",
@@ -2135,7 +2804,12 @@
       "variables": [],
       "license": "MIT",
       "attribution_required": false,
-      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts"
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "advertising",
+      "styles": [
+        "three_d",
+        "illustration"
+      ]
     },
     {
       "id": "awesome-gpt4o-image-prompts-064",
@@ -2148,7 +2822,11 @@
       "variables": [],
       "license": "MIT",
       "attribution_required": false,
-      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts"
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "poster",
+      "styles": [
+        "three_d"
+      ]
     },
     {
       "id": "awesome-gpt4o-image-prompts-068",
@@ -2161,7 +2839,12 @@
       "variables": [],
       "license": "MIT",
       "attribution_required": false,
-      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts"
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "product",
+      "styles": [
+        "three_d",
+        "anime"
+      ]
     },
     {
       "id": "awesome-gpt4o-image-prompts-070",
@@ -2174,7 +2857,12 @@
       "variables": [],
       "license": "MIT",
       "attribution_required": false,
-      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts"
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "infographic",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "awesome-gpt4o-image-prompts-076",
@@ -2187,7 +2875,12 @@
       "variables": [],
       "license": "MIT",
       "attribution_required": false,
-      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts"
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "portrait",
+      "styles": [
+        "three_d",
+        "anime"
+      ]
     },
     {
       "id": "awesome-gpt4o-image-prompts-069",
@@ -2200,7 +2893,11 @@
       "variables": [],
       "license": "MIT",
       "attribution_required": false,
-      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts"
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "advertising",
+      "styles": [
+        "three_d"
+      ]
     },
     {
       "id": "youmind-gpt-image-2-021",
@@ -2222,7 +2919,11 @@
       ],
       "license": "CC-BY-4.0",
       "attribution_required": true,
-      "source_url": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2"
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "youmind-gpt-image-2-027",
@@ -2235,7 +2936,13 @@
       "variables": [],
       "license": "CC-BY-4.0",
       "attribution_required": true,
-      "source_url": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2"
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2",
+      "category": "poster",
+      "styles": [
+        "retro",
+        "minimal_typo",
+        "illustration"
+      ]
     },
     {
       "id": "youmind-nano-banana-pro-005",
@@ -2248,7 +2955,12 @@
       "variables": [],
       "license": "CC-BY-4.0",
       "attribution_required": true,
-      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "category": "poster",
+      "styles": [
+        "photo_realistic",
+        "retro"
+      ]
     },
     {
       "id": "youmind-nano-banana-pro-007",
@@ -2261,7 +2973,11 @@
       "variables": [],
       "license": "CC-BY-4.0",
       "attribution_required": true,
-      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "category": "infographic",
+      "styles": [
+        "illustration"
+      ]
     },
     {
       "id": "youmind-nano-banana-pro-008",
@@ -2279,7 +2995,12 @@
       ],
       "license": "CC-BY-4.0",
       "attribution_required": true,
-      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "youmind-nano-banana-pro-009",
@@ -2297,7 +3018,12 @@
       ],
       "license": "CC-BY-4.0",
       "attribution_required": true,
-      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "category": "portrait",
+      "styles": [
+        "three_d",
+        "illustration"
+      ]
     },
     {
       "id": "youmind-nano-banana-pro-006",
@@ -2315,7 +3041,12 @@
       ],
       "license": "CC-BY-4.0",
       "attribution_required": true,
-      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "category": "infographic",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     },
     {
       "id": "youmind-nano-banana-pro-012",
@@ -2328,7 +3059,11 @@
       "variables": [],
       "license": "CC-BY-4.0",
       "attribution_required": true,
-      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "youmind-nano-banana-pro-017",
@@ -2341,7 +3076,11 @@
       "variables": [],
       "license": "CC-BY-4.0",
       "attribution_required": true,
-      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "youmind-nano-banana-pro-026",
@@ -2354,7 +3093,11 @@
       "variables": [],
       "license": "CC-BY-4.0",
       "attribution_required": true,
-      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "youmind-nano-banana-pro-036",
@@ -2367,7 +3110,11 @@
       "variables": [],
       "license": "CC-BY-4.0",
       "attribution_required": true,
-      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "youmind-nano-banana-pro-053",
@@ -2380,7 +3127,11 @@
       "variables": [],
       "license": "CC-BY-4.0",
       "attribution_required": true,
-      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "category": "poster",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "youmind-nano-banana-pro-052",
@@ -2393,7 +3144,11 @@
       "variables": [],
       "license": "CC-BY-4.0",
       "attribution_required": true,
-      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
     },
     {
       "id": "youmind-nano-banana-pro-080",
@@ -2415,7 +3170,12 @@
       ],
       "license": "CC-BY-4.0",
       "attribution_required": true,
-      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
     }
   ]
 }
