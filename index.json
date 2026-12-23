@@ -1,8 +1,8 @@
 {
   "schema": "image-prompt-templates",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T03:33:48.648Z",
-  "count": 162,
+  "updatedAt": "2026-12-23T09:12:00.834Z",
+  "count": 178,
   "imageFormat": "webp",
   "imageMaxSide": 1280,
   "placeholderSyntax": {
@@ -84,7 +84,7 @@
     },
     {
       "id": "gpt-image-2-prompts-008",
-      "title_zh": "9:16 竖版手机截图风格 Coser 人像",
+      "title_zh": "9:16 Coser 人像手机截图",
       "title_en": "9:16 Cosplayer Portrait Screenshot",
       "prompt": "生成一张竖版手机截图风格的图片，整体比例接近 9:16。画面中心偏上是一位真人 coser，扮演{@character_name}的二次元角色。人物为写实风格，但五官略带动漫感，皮肤细腻，眼睛稍大，表情温柔地看向镜头，坐在室内的休闲场景中，例如咖啡厅或酒吧吧台前，背景有符合场景的道具。画面最上方加入手机系统状态栏 UI，包括时间、电量、信号、网络等图标，让整张图看起来像手机截图。画面底部叠加一块宽大的半透明 galgame 风格对话框，对话框左侧放一个与画面人物对应的动漫或 Q 版头像；对话框右侧排版文字：第一行用较大字体显示与前面相同的角色名字，下面一到两行显示一段适合这个角色人设的、温柔治愈风格的简体中文台词，由你自动创作。再在对话框下方加一条操作栏，仿照 galgame UI。整体风格高清、细节丰富、光线柔和、二次元与真人写真自然融合。",
       "image": "images/gpt-image-2-prompts-008.webp",
@@ -124,7 +124,7 @@
     },
     {
       "id": "gpt-image-2-prompts-015",
-      "title_zh": "富士胶片风格草莓校园人像",
+      "title_zh": "富士胶片草莓校园人像",
       "title_en": "Fujifilm Strawberry School Portrait",
       "prompt": "9:16 vertical — Japanese Fuji film style portrait, single subject  Fujifilm analog aesthetic (Pro 400H / Superia feel), soft pastel tones, slight green-magenta shift, low contrast, gentle highlight roll-off, fine film grain, subtle halation, slight vignette  bright natural daylight, diffused sunlight through window, soft shadows, airy atmosphere  young Japanese female idol, natural minimal makeup, fresh glowing skin, realistic texture, slight imperfections  outfit: Japanese school uniform (sailor-style or blazer uniform), neatly styled, non-revealing, youthful and clean  hair: natural dark hair, straight or softly flowing, a few loose strands  pose: front-facing or slight angle toward camera, relaxed posture; one hand gently holding a strawberry near lips, mid-action as if about to take a bite; shoulders relaxed, subtle natural body curve  expression: soft playful gaze, light smile or neutral lips, gentle eye contact with camera  setting: minimal indoor near window or simple outdoor corner, clean background, everyday atmosphere  composition: slightly off-center framing, intimate distance, candid feel  mood: fresh, youthful, sweet everyday moment, understated charm  quality: ultra-realistic, analog film look, natural imperfections, soft dreamy finish",
       "image": "images/gpt-image-2-prompts-015.webp",
@@ -159,7 +159,7 @@
     },
     {
       "id": "gpt-image-2-prompts-022",
-      "title_zh": "中式极简 S 形海报",
+      "title_zh": "中式极简S形曲线海报",
       "title_en": "Chinese Minimalist S-Shaped Poster",
       "prompt": "极简新中式美学风格，画面以淡雅的灰白色为底，呈现出一种纸艺剪影般的立体感。\n一条S形蜿蜒的裂痕状边缘将画面分割，仿佛撕开了一层纸面，露出内部色彩斑斓的东方山水景象。\n裂口内，一条蜿蜒的河流自上而下贯穿整个构图，河水以深浅不一的蓝色渲染，层次分明，仿佛流动的丝带。\n河岸两侧点缀着青翠的山丘与梯田，色彩柔和，绿红交织，展现出田园的宁静之美。\n沿河而建的古风建筑错落有致，飞檐翘角，白墙黛瓦，在光影的映衬下更显古朴典雅。\n岸边树木葱茏，枝叶轻盈，一艘小船静泊于水中央，增添了几分悠然意境。\n整体构图呈S形曲线，富有韵律感，仿佛自然与人文的和谐共生。\n画作边缘采用撕纸效果，营造出立体浮雕般的视觉体验。\n下方题字“东方美学”以黑色楷体书写，日期“2026/04/18”与红色印章相呼应，底部“CHINA”字样庄重醒目，署名“@LIYUE”低调收尾，整体氛围静谧深远，充满诗意与哲思。",
       "image": "images/gpt-image-2-prompts-022.webp",
@@ -178,7 +178,7 @@
     },
     {
       "id": "gpt-image-2-prompts-029",
-      "title_zh": "墨韵曲线广州美学海报",
+      "title_zh": "水墨曲线广州美学海报",
       "title_en": "Ink-Curve Guangzhou Aesthetics Poster",
       "prompt": "纯黑深邃底色，一条粗壮有力的墨色书法 S 型曲线自画面一端蜿蜒贯穿至另一端，构成整幅画面的视觉骨架与叙事动线。曲线上方是一只透明质感的画眉鸟，内部映射传统建筑叠影与蓝绿色光流；沿曲线错落分布广州地标与古典建筑序列，前景有白鹤与湖面，远景为层叠山峦。整体采用非线性透视、冷色调主导、暖色点缀，东方美学与现代意象交融，8K 超高清渲染，比例 9:16。",
       "image": "images/gpt-image-2-prompts-029.webp",
@@ -195,7 +195,7 @@
     },
     {
       "id": "gpt-image-2-prompts-032",
-      "title_zh": "史诗剪影世界海报",
+      "title_zh": "史诗剪影世界观海报",
       "title_en": "Epic Silhouette World Poster",
       "prompt": "收藏版史诗海报，人物侧脸剪影中生长出完整世界观与经典场景。整体偏电影海报加梦幻水彩插画风，安静、宏大、神圣、怀旧，带纸张颗粒、轻雾感、飞白刷痕与高级留白。",
       "image": "images/gpt-image-2-prompts-032.webp",
@@ -254,7 +254,7 @@
     },
     {
       "id": "gpt-image-2-prompts-058",
-      "title_zh": "机甲少女海上废城主视觉",
+      "title_zh": "机甲少女海城主视觉",
       "title_en": "Mecha Girl Sea-City Key Visual",
       "prompt": "A mecha girl mid-teens, pale skin smudged with soot and salt spray, sharp amber eyes with glowing HUD reticles, waist-length ash-white hair tied in a high ponytail whipping in the sea wind, matte gunmetal exoskeleton armor plating her shoulders, forearms and shins, exposed hydraulic pistons at the joints, chest rig with glowing cyan coolant lines, oversized oil-stained hangar jacket half slipping off one shoulder, a massive rail cannon resting on her right shoulder, dog tags and frayed red ribbon at her collar , standing off-center to the left on the rusted edge of a tilted steel platform jutting out over dark water, weight shifted onto one leg, left hand gripping the cannon strap, head turned slightly toward camera with a quiet defiant stare, steam venting from her back thrusters, her ponytail and jacket streaming sideways in the salt wind , a vast derelict sea-city at dusk, colossal megastructures of unknown purpose rising from the ocean in staggered silhouettes, bone-white monolithic towers fused with barnacled steel, cyclopean ring-shaped constructs canted at broken angles, rusted skeletal gantries threaded with dead cables, dark swells rolling between the pylons, shipwrecks half-swallowed at their feet, thick sea fog clinging to the bases while the upper structures pierce into a bruised sky, scattered faint lights blinking high in the towers like distant eyes , moody low-key lighting, cold teal ambient from the overcast sky, warm amber sodium glow leaking from a distant structure camera-right, hard backlight from a low sun behind the towers carving her silhouette, volumetric god rays cutting through sea mist, wet specular highlights on her armor , 35mm anamorphic lens, slight low angle looking up past her shoulder toward the structures, medium-wide shot, shallow depth of field with foreground rust in soft focus, horizontal lens flares, fine atmospheric haze compressing the distant megastructures into layered silhouettes , cinematic anime key visual, painterly digital illustration with crisp line art, desaturated oceanic palette of teal, bone-white and rust punched by small warm accent lights, film grain, high-contrast editorial poster aesthetic . Format 16:9.",
       "image": "images/gpt-image-2-prompts-058.webp",
@@ -272,7 +272,7 @@
     },
     {
       "id": "gpt-image-2-prompts-059",
-      "title_zh": "圣斗士星矢黄金圣斗士卡牌网格",
+      "title_zh": "圣斗士星矢黄金圣斗士卡牌宫格",
       "title_en": "Saint Seiya Gold Saints Card Grid",
       "prompt": "生成圣斗士星矢12个黄金圣斗士的12宫格卡牌图片,每张卡牌上写上对应的中文名,每行4个,宽高比16:9。",
       "image": "images/gpt-image-2-prompts-059.webp",
@@ -292,7 +292,7 @@
       "id": "gpt-image-2-prompts-060",
       "title_zh": "混沌笔记隐藏人脸角色艺术",
       "title_en": "Chaos Notes Hidden Face Character Art",
-      "prompt": "# 从混沌的手写笔记与符号集合中浮现出角色面部的艺术\n\n--- 风格\n- 在白纸上用黑色墨水绘制的大量手写笔记、数学公式、符号与随机线条。\n- 铺满整张纸的潦草涂写式混沌。\n- 局部以红色墨水强调（线条、涂实、马克笔式的块面）。\n- 类似实体笔记本涂鸦的质感。\n\n--- 构图\n- 随机的笔记与符号覆盖整个画面。\n- 黑墨线条与文字的密度集中在「角色面部」的位置。\n- 最终从混沌之中隐约浮现出「给定角色的面部轮廓与表情」。\n- 面部并非写实，而是由混沌的碎片聚集而成形。\n\n--- 色彩\n- 以单色（黑白）为主体构成。\n- 红色墨水作为点缀零散分布。\n- 饱和度偏低，注重实体纸张与墨水的手工质感。\n\n--- 表现要素\n- 看似可读却又读不懂的字符串，日语与英文字母、数字混杂。\n- 数学符号、箭头、点、斜线、交叉、滴落（墨水飞溅）。\n- 角色面部的眼睛与头发轮廓，由笔记与符号排布的「留白」与「浓淡」浮现出来。\n\n--- 禁止事项\n- 直接描绘面部的写实肖像。\n- 数码处理感、规整的几何图案。\n- 花哨的彩色上色或过饱和表现。\n- 标志、水印、人工的CG感。\n\n--- 完成标准 (DoD)\n- 整体成立为「混沌的笔记与符号集合体」。\n- 给定的角色面部从混沌的浓淡与排布中自然浮现。\n- 颜色仅为单色 + 红色点缀。\n- 保持纸张与墨水的手绘质感。",
+      "prompt": "# 从混沌的笔记与符号集合体中浮现出角色面部的艺术\n\n--- 风格\n- 在白纸上用黑墨绘制的大量手写笔记、公式、符号、随机线条。\n- 铺满整张纸的潦草乱涂式混沌感。\n- 各处有红墨的强调（线条、涂满、马克笔式的色块）。\n- 类似手写笔记涂鸦的质感。\n\n--- 构图\n- 随机的笔记和符号覆盖整体。\n- 黑墨的线条与文字的密度集中在「角色面部」的位置。\n- 其结果是，从混沌中隐约浮现出「所给定角色的面部轮廓与表情」。\n- 面部并非写实，而是由混沌的碎片聚集而成形。\n\n--- 色彩\n- 以单色（黑・白）为主体构成。\n- 红墨作为点缀零星地配置。\n- 饱和度压低，重视纸张与墨水的质感。\n\n--- 表现元素\n- 似可读又不可读的字符串，日文与英数混在。\n- 数学符号、箭头、点、斜线、交叉、滴流（墨水的飞溅）。\n- 角色面部的眼睛与头发的轮廓，通过笔记和符号配置的「留白」与「浓淡」浮现出来。\n\n--- 禁止事项\n- 直接描绘面部的写实肖像。\n- 数字处理式的、整齐的几何图案。\n- 色彩缤纷的着色或过饱和表现。\n- 标志、水印、人工的CG感。\n\n--- 完成定义 (DoD)\n- 整体作为「混沌的笔记与符号的集合体」成立。\n- 所给定角色的面部，从混沌的浓淡与配置中自然浮现。\n- 颜色仅为单色+红色点缀。\n- 保持纸张与墨水的手绘质感。",
       "image": "images/gpt-image-2-prompts-060.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 0,
@@ -307,7 +307,7 @@
     },
     {
       "id": "gpt-image-2-prompts-061",
-      "title_zh": "单提示词 UI 设计生成",
+      "title_zh": "单提示词生成 UI 设计",
       "title_en": "One-Prompt UI Design Generation",
       "prompt": "渲染一个专业的 iOS APP 首页 UI 图，该 APP 主题为 Al Video Generator 英文界面。专业级设计，专业风格，暗黑色主题",
       "image": "images/gpt-image-2-prompts-061.webp",
@@ -341,7 +341,7 @@
     },
     {
       "id": "gpt-image-2-prompts-064",
-      "title_zh": "宋朝人的社交媒体动态",
+      "title_zh": "宋朝人的社交媒体信息流",
       "title_en": "Song Dynasty Social Media Feed",
       "prompt": "\"宋朝人的朋友圈\"/\"SONG DYNASTY SOCIAL MEDIA FEED\"，古今穿越幽默融合界面设计风格，画面模拟手机社交媒体界面，但内容全部是宋朝场景头像是宋代文人画像，用户名\"苏东坡SuShi_Official\"，发布内容\"刚到黄州，被贬了但心情还行。今天自己做了东坡肉，味道绝了，附菜谱：\"，配图为工笔画风格的东坡肉特写，点赞列表\"黄庭坚、秦观、佛印等126人\"，评论区\"王安石：呵呵\"\"司马光：还是那个味道\"，界面元素如点赞图标用宋代花纹替代，状态栏显示\"大宋移动 5G\"和\"元丰三年\"，配色为手机深色模式搭配宋代雅致色调，历史与社交媒体的趣味碰撞杰作",
       "image": "images/gpt-image-2-prompts-064.webp",
@@ -376,7 +376,7 @@
     },
     {
       "id": "gpt-image-2-prompts-070",
-      "title_zh": "博物馆风格汉服拆解信息图",
+      "title_zh": "博物馆图鉴式汉服拆解信息图",
       "title_en": "Museum-Style Hanfu Breakdown Infographic",
       "prompt": "请根据{@topic}自动生成一张“博物馆图鉴式中文拆解信息图”。\n\n要求整张图兼具真实写实主视觉、结构拆解、中文标注、材质说明、纹样寓意、色彩含义和核心特征总结。你需要根据{@topic}自动判断最合适的主体对象、服饰体系、器物结构、时代风格、关键部件、材质工艺、颜色方案与版式结构，用户无需再提供其他信息。\n\n整体风格应为：国家博物馆展板、历史服饰图鉴、文博专题信息图，而不是普通海报、古风写真、电商详情页或动漫插画。背景采用米白、绢纸白、浅茶色等纸张质感，整体高级、克制、专业、可收藏。\n\n版式固定为：\n- 顶部：中文主标题 + 副标题 + 导语\n- 左侧：结构拆解区，中文引线标注关键部件，并配局部特写\n- 右上：材质 / 工艺 / 质感区，展示真实纹理小样并附说明\n- 右中：纹样 / 色彩 / 寓意区，展示主色板、纹样样本和文化解释\n- 底部：穿着顺序 / 构成流程图 + 核心特征总结\n\n若主题适合人物展示，则以真实人物全身站姿为中央主体；若更适合器物或单体结构，则改为中心主体拆解图，但整体仍保持完整中文信息图形式。所有文字必须为简体中文，清晰、规整、可读，不要乱码、错字、英文或拼音。重点突出真实结构、材质差异、文化说明与图鉴气质。\n\n避免：海报感、影楼感、电商感、动漫感、cosplay感、乱标注、错结构、糊字、假材质、过度装饰。",
       "image": "images/gpt-image-2-prompts-070.webp",
@@ -457,7 +457,7 @@
     },
     {
       "id": "gpt-image-2-prompts-095",
-      "title_zh": "Sony A7 爆炸图拆解提示词",
+      "title_zh": "Sony A7 爆炸视图分解提示词",
       "title_en": "Sony A7 Exploded View Breakdown Prompt",
       "prompt": "Descomposición detallada de una cámara de la marca Sony modelo A7 indicando todas sus piezas y con sus nombres.",
       "image": "images/gpt-image-2-prompts-095.webp",
@@ -475,7 +475,7 @@
     },
     {
       "id": "gpt-image-2-prompts-100",
-      "title_zh": "冷气泡水的专业产品摄影",
+      "title_zh": "冷饮气泡水的专业产品摄影",
       "title_en": "A professional product photography shot of a cold sparkling water",
       "prompt": "A professional product photography shot of a cold sparkling water\ncan placed upright in golden beach sand. The can is silver and teal,\ncovered in realistic water droplets condensation, with a pineapple\nillustration and tropical branding. The can is slightly tilted,\nplanted in a small mound of fine golden sand with tiny white pebbles\nand small green tropical leaves/grass scattered around the base.\nBackground features a bold split composition - bright sky-blue on\nthe left and vivid yellow on the right, with a large blurred real\npineapple placed behind the can on the right side. A blurred tropical\npalm leaf drapes in from the upper left corner, adding depth and\nframing. Macro-level water condensation droplets visible on the\ncan surface. Lighting is bright, vibrant, commercial studio lighting\nwith clean shadows. Shallow depth of field - can in sharp focus,\nbackground softly blurred. Mood: summer, tropical, fresh, refreshing.\nCommercial product photography, ultra-detailed, 8K.",
       "image": "images/gpt-image-2-prompts-100.webp",
@@ -492,7 +492,7 @@
     },
     {
       "id": "gpt-image-2-prompts-106",
-      "title_zh": "创作最逼真的复古报纸头版设计，展示主角",
+      "title_zh": "创作最逼真的复古报纸头版设计，展现主角",
       "title_en": "Create the most realistic front page design of a vintage newspaper featuring the main char",
       "prompt": "Create the most realistic front page design of a vintage newspaper featuring the main character. The layout should be made in the style of a real printed newspaper with a cinematic black-and-white aesthetic.\nThe main photo should be prominently placed in the center, framed, like the image in the title of the article. The subject in the photo should remain unchanged and clearly distinguishable in natural light and slightly increased contrast in order to match the spectacular editorial style.\nCreate a bold, attention-grabbing headline at the top (create a unique title that matches the spirit of the photo - it can be romantic, mysterious, funny, or dramatic). Add a smaller subtitle under it, which will look like a real newspaper caption.\nAdd realistic newspaper elements:\nColumns of small text (in the style of lorem ipsum, but framed like real news)\nAt the top is the fictitious name of the publication (for example, The Daily Prompts, AI Times or similar - think creatively, according to the picture)\nDate, issue number and location\nDecorative lines, dividers, and vintage typography\nSmall additional articles or captions to the main image\nOptional stamps, doodles, or editorial notes to add personality.\nStyle:\nBlack and white or slightly faded monochrome paper\nFine paper texture, grain, and ink defects\nSmall shadows and creases that mimic real printed paper\nThe aesthetics of a clean but slightly worn vintage newspaper\nMood: Give the design personality, expressiveness and plot, as if the plot is part of the main article.\nAspect ratio: 4:5 or 1:1\nHigh-detail, ultra-realistic hybrid of editorial photography and print design.",
       "image": "images/gpt-image-2-prompts-106.webp",
@@ -510,7 +510,7 @@
     },
     {
       "id": "gpt-image-2-prompts-111",
-      "title_zh": "超写实产品摄影，呈现香浓草莓软冰淇淋和酥脆华夫蛋筒",
+      "title_zh": "超写实产品摄影：浓郁草莓软冰淇淋，装在酥脆的华夫蛋筒中",
       "title_en": "Ultra-realistic product photography of a rich strawberry soft-serve ice cream in a crispy",
       "prompt": "Ultra-realistic product photography of a rich strawberry soft-serve ice cream in a crispy waffle cone, styled with a clean, modern premium aesthetic. The soft serve is a vibrant natural pink, thick and creamy, sculpted into a smooth swirl with a softly curled peak, lightly topped with delicate strawberry dust or tiny fruit specks for a fresh, appetizing look. The cone has a rustic, crunchy texture with slightly uneven edges for an artisanal feel.\nThe background is soft beige with natural sunlight casting subtle leaf shadows, creating a calm, organic atmosphere. Include softly blurred greenery in the foreground for depth. The composition is minimal, balanced, and uses negative space effectively, similar to high-end American food brand ads.\nOn the left side, include modern English typography in a clean, elegant layout (not vertical).\nMain headline:\nSweet Strawberry Bliss.\nSupporting line (smaller text):\nMade with real strawberries. Smooth. Creamy. Irresistible.\nAdd a small circular badge showing the price:\n$5.80.\nLighting: soft natural daylight, warm highlights, shallow depth of field, high-end commercial food photography style.\nMood: fresh, premium, modern, and inviting — aligned with upscale U.S. dessert branding.",
       "image": "images/gpt-image-2-prompts-111.webp",
@@ -528,7 +528,7 @@
     },
     {
       "id": "gpt-image-2-prompts-114",
-      "title_zh": "柔和诗意的儿童绘本插画，水彩与水粉质感",
+      "title_zh": "柔和诗意的儿童绘本插画，水彩与水粉质感。清澈柔和的",
       "title_en": "Soft poetic children's book illustration with watercolor and gouache textures.Clear gentle",
       "prompt": "Soft poetic children's book illustration with watercolor and gouache textures.Clear gentle daylight with slightly brighter highlights.Muted pastel colors with soft blue and warm tones.Visible brush strokes and paper grain.Minimalist composition with large negative space.Calm, thoughtful, slightly open-ended atmosphere.\n\nChild character (around 12 years old).Subtle visual metaphors like light, shadow, perspective, reflection.Hand-painted picture book style, not cartoon, not anime, not 3D.\n\nTwo children in calm conversation,soft connection forming.",
       "image": "images/gpt-image-2-prompts-114.webp",
@@ -545,7 +545,7 @@
     },
     {
       "id": "gpt-image-2-prompts-110",
-      "title_zh": "静心绿茶胶片套装正面展示，打开的盒中可见柔和的鼠尾草绿胶片袋与半透明安瓿",
+      "title_zh": "CALMING GREEN TEA 面膜套装正面展示，打开的盒子露出柔软的鼠尾草绿色膜袋",
       "title_en": "CALMING GREEN TEA Film Kit displayed frontally, the open box shows soft sage-green film po",
       "prompt": "CALMING GREEN TEA Film Kit displayed frontally, the open box shows soft sage-green film pouches and translucent ampoules with matte silver caps, product placed centrally with clear branding CALMING GREEN TEA -- 7 Days to Soothed Skin, pastel green background with botanical graphic accents, three minimal icons (leaf, wave, balance) floating around the product to emphasize benefits, photographic, hyper detailed, ultra realistic, lifelike, 8k, high detail, soft professional lighting.",
       "image": "images/gpt-image-2-prompts-110.webp",
@@ -563,7 +563,7 @@
     {
       "id": "gpt-image-2-prompts-123",
       "title_zh": "吕布游戏Boss设定，赤兔马方天画戟，暗黑进化形态双形态对比",
-      "title_en": "Lü Bu Game Boss Design, Red Hare and Sky-Piercer Halberd, Dark Evolved Two-Form Comparison",
+      "title_en": "Lu Bu Game Boss Design, Red Hare Horse and Sky Piercer Halberd, Dark Evolved Form Two-Form Comparison",
       "prompt": "吕布游戏Boss设定，赤兔马方天画戟，暗黑进化形态双形态对比",
       "image": "images/gpt-image-2-prompts-123.webp",
       "recommended_model": "GPT Image 2",
@@ -581,7 +581,7 @@
     {
       "id": "gpt-image-2-prompts-127",
       "title_zh": "结合鲁迅的《朝花夕拾》里的内容，生成一副图片，要求图片背景符合《朝花夕拾》的意境，背景图可以使用蒙版，前景是 鲁迅的全身画像位于图片左侧或右侧",
-      "title_en": "Generate an Image Based on Lu Xun's 'Dawn Blossoms Plucked at Dusk', with the Background Matching Its Artistic Mood, a Mask Optional for the Background, and a Full-body Portrait of Lu Xun in the Foreground on the Left or Right",
+      "title_en": "Based on Content from Lu Xun's \"Dawn Blossoms Plucked at Dusk\", Generate an Image Whose Background Matches the Book's Mood (Masking Allowed), with a Full-Body Portrait of Lu Xun in the Foreground on the Left or Right Side",
       "prompt": "结合鲁迅的《朝花夕拾》里的内容，生成一副图片，要求图片背景符合《朝花夕拾》的意境，背景图可以使用蒙版，前景是 鲁迅的全身画像位于图片左侧或右侧",
       "image": "images/gpt-image-2-prompts-127.webp",
       "recommended_model": "GPT Image 2",
@@ -600,7 +600,7 @@
     {
       "id": "gpt-image-2-prompts-129",
       "title_zh": "中国航天纪念邮票小全张，火箭发射场景，烫金边框工艺",
-      "title_en": "China Aerospace Commemorative Stamp Miniature Sheet, Rocket Launch Scene, Gold Foil Border Craftsmanship",
+      "title_en": "Chinese Aerospace Commemorative Stamp Miniature Sheet, Rocket Launch Scene, Gold Foil Border Craftsmanship",
       "prompt": "中国航天纪念邮票小全张，火箭发射场景，烫金边框工艺",
       "image": "images/gpt-image-2-prompts-129.webp",
       "recommended_model": "GPT Image 2",
@@ -618,7 +618,7 @@
     {
       "id": "gpt-image-2-prompts-133",
       "title_zh": "根据真实历史对杨玉环的形象描述，生成一张杨贵妃真实照片，画质为iPhone 15 pro",
-      "title_en": "Generate a Realistic Photo of Yang Guifei Based on Historical Descriptions of Yang Yuhuan, iPhone 15 Pro Quality",
+      "title_en": "Based on real historical descriptions of Yang Yuhuan's appearance, generate a realistic photo of Yang Guifei with iPhone 15 Pro image quality",
       "prompt": "根据真实历史对杨玉环的形象描述，生成一张杨贵妃真实照片，画质为iPhone 15 pro",
       "image": "images/gpt-image-2-prompts-133.webp",
       "recommended_model": "GPT Image 2",
@@ -635,7 +635,7 @@
     {
       "id": "gpt-image-2-prompts-132",
       "title_zh": "唐代长安城元宵灯会全景，万盏花灯照亮夜空，工笔重彩长卷",
-      "title_en": "Tang Dynasty Chang'an Lantern Festival Panorama, Ten Thousand Lanterns Illuminating the Night Sky, Gongbi Heavy-Color Handscroll",
+      "title_en": "Panorama of the Lantern Festival in Tang Dynasty Chang'an, Ten Thousand Decorative Lanterns Lighting the Night Sky, Gongbi Heavy-Color Long Scroll",
       "prompt": "唐代长安城元宵灯会全景，万盏花灯照亮夜空，工笔重彩长卷",
       "image": "images/gpt-image-2-prompts-132.webp",
       "recommended_model": "GPT Image 2",
@@ -652,7 +652,7 @@
     },
     {
       "id": "gpt-image-2-prompts-137",
-      "title_zh": "生成一张赛车海报，附规格与价格",
+      "title_zh": "生成一张赛车海报，包含规格与定价",
       "title_en": "generate an image of a racing car poster with its spec and pricing",
       "prompt": "generate an image of a racing car poster with its spec and pricing",
       "image": "images/gpt-image-2-prompts-137.webp",
@@ -671,7 +671,7 @@
     {
       "id": "gpt-image-2-prompts-139",
       "title_zh": "狐妖小红娘涂山雅雅写真大片，粉色九尾狐裘紧身裙，媚眼如丝，红唇微张，极致妖媚",
-      "title_en": "Fox Spirit Matchmaker Tushan Yaya Photo Shoot Blockbuster, Pink Nine-Tailed Fox Fur Bodycon Dress, Seductive Eyes, Slightly Parted Red Lips, Utterly Bewitching",
+      "title_en": "Fox Spirit Matchmaker Tushan Yaya Photo Shoot Blockbuster, Pink Nine-Tailed Fox Fur Bodycon Dress, Seductive Eyes, Slightly Parted Red Lips, Extreme Allure",
       "prompt": "狐妖小红娘涂山雅雅写真大片，粉色九尾狐裘紧身裙，媚眼如丝，红唇微张，极致妖媚",
       "image": "images/gpt-image-2-prompts-139.webp",
       "recommended_model": "GPT Image 2",
@@ -689,7 +689,7 @@
     {
       "id": "gpt-image-2-prompts-143",
       "title_zh": "图片1：汽车人全员月球基地集结，地球悬于身后星空，赛博坦旗帜飘扬",
-      "title_en": "Image 1: All Autobots assemble at the lunar base, Earth suspended in the starry sky behind, Cybertron flag flying",
+      "title_en": "Image 1: All Autobots Assembled at the Moon Base, Earth Hanging Behind in the Starry Sky, Cybertron Flag Flying",
       "prompt": "图片1：汽车人全员月球基地集结，地球悬于身后星空，赛博坦旗帜飘扬\n\n图片2：霸天虎全员列阵外星战舰甲板，威震天坐于王座俯视全军",
       "image": "images/gpt-image-2-prompts-143.webp",
       "recommended_model": "GPT Image 2",
@@ -707,7 +707,7 @@
     {
       "id": "gpt-image-2-prompts-141",
       "title_zh": "东方幻想风格女性，半身肖像，回眸侧脸，气质空灵优雅，柔和神性美感，细腻五官，微垂眼神，冷白细腻肌肤，淡雅橘粉妆容，金色高光点缀",
-      "title_en": "Eastern Fantasy Style Woman, Half-Body Portrait, Looking Back in Profile, Ethereal and Elegant Aura, Soft Divine Beauty, Delicate Features, Slightly Downcast Gaze, Cool Fair Delicate Skin, Subtle Orange-Pink Makeup, Gold Highlight Accents",
+      "title_en": "Eastern Fantasy Style Woman, Half-Body Portrait, Looking Back in Profile, Ethereal and Elegant Aura, Soft Divine Beauty, Delicate Features, Slightly Downcast Gaze, Cool Pale Delicate Skin, Subtle Orange-Pink Makeup, Golden Highlights",
       "prompt": "东方幻想风格女性，半身肖像，回眸侧脸，气质空灵优雅，柔和神性美感，细腻五官，微垂眼神，冷白细腻肌肤，淡雅橘粉妆容，金色高光点缀\n\n长发飘动，发丝中融入彩色花朵与光粒（红、蓝、橙、紫），头发具有流动感与空气感\n\n身穿半透明丝绸礼服与披肩，材质轻盈通透，布料随风飘动，表面带有鎏金纹理与闪耀颗粒。\n\n整体光影为暖金色逆光，强边缘光，体积光明显，光粒漂浮，柔光泛光，梦幻氛围\n\n背景干净浅色渐变，带微光与粒子效果，整体氛围空灵、梦境、神圣\n\n风格：高端CG插画，超精细，电影级光影，柔光渲染，8K细节，artstation 热门作品风格",
       "image": "images/gpt-image-2-prompts-141.webp",
       "recommended_model": "GPT Image 2",
@@ -725,7 +725,7 @@
     {
       "id": "gpt-image-2-prompts-138",
       "title_zh": "重新生成一张海报，卓别林拿着商品图里的止痒膏，面露微笑。风格要简约干净。”",
-      "title_en": "Regenerate a poster: Chaplin holding the anti-itch cream from the product image, smiling. The style should be minimal and clean.",
+      "title_en": "Regenerate a poster: Chaplin holding the anti-itch cream from the product image, smiling. Keep the style minimal and clean.\"",
       "prompt": "重新生成一张海报，卓别林拿着{@refpic1}里的止痒膏，面露微笑。风格要简约干净。\n\n左边是 GPT-image-2 右边是",
       "image": "images/gpt-image-2-prompts-138.webp",
       "recommended_model": "GPT Image 2",
@@ -742,7 +742,7 @@
     },
     {
       "id": "gpt-image-2-prompts-152",
-      "title_zh": "创作一张高级奢华运动装品牌宣传海报，画面中一位自信的女运动员置身现代影棚环境，全身姿态展现强烈时尚气场，挺拔站立，一手持篮球置于身侧，微微扬起下巴，",
+      "title_zh": "创作一张高级奢华运动装广告海报，画面中一位自信的女运动员置身现代摄影棚环境。她以全身姿势展现强烈的时尚气场，挺拔站立，手扶身侧的篮球，下巴微微抬起，",
       "title_en": "Create a premium luxury sportswear campaign poster featuring a confident female athlete in a modern studio environment. Full body pose with strong fashion attitude, standing tall while holding a basketball at her side, chin raised slightly,",
       "prompt": "Create a premium luxury sportswear campaign poster featuring a confident female athlete in a modern studio environment. Full body pose with strong fashion attitude, standing tall while holding a basketball at her side, chin raised slightly, direct powerful expression. Athletic toned physique, sleek pulled back hair, clean glowing skin, sharp editorial posture.\n\nOutfit includes an oversized cropped varsity jacket, fitted sports bra, tailored biker shorts, white crew socks, and modern high top sneakers. Neutral monochrome styling with subtle premium branding.\n\nBackground is a clean light gray studio wall with giant bold condensed black typography reading “POWER” stretched vertically across the backdrop behind the model. Text should feel oversized and dominant, framing the athlete in the center.\n\nFloor is glossy reflective studio surface with subtle court markings and soft reflections. A few basketballs placed naturally around the floor for depth and campaign styling.\n\nLighting is bright luxury studio lighting with crisp highlights, soft shadows, and polished commercial finish. Sharp focus, ultra realistic skin texture, premium fabric texture, cinematic contrast.\n\nStyle should feel modern, minimal, elite, bold, high fashion sports campaign, luxury brand advertisement, clean composition, balanced negative space, strong visual impact, high resolution, square format.",
       "image": "images/gpt-image-2-prompts-152.webp",
@@ -760,7 +760,7 @@
     },
     {
       "id": "gpt-image-2-prompts-156",
-      "title_zh": "前卫运动时尚广告，超大网球拍如巨型雕塑般矗立，女运动员随意坐在球线上宛如悬空躺椅，身后是粗体字排成的巨字“PRECISION”，洁白的摄",
+      "title_zh": "先锋运动时尚广告，超大网球拍像纪念碑雕塑般陈列，女运动员随意地坐在拍线上，就像坐在悬空躺椅上一样，背后是粗体排版呈现的巨大文字“PRECISION”，清爽的白色影棚…",
       "title_en": "Avant-garde sports fashion advertisement, oversized tennis racket positioned like monumental sculpture, female athlete seated casually on the strings as if a suspended lounge, giant word “PRECISION” in bold typography behind, crisp white st",
       "prompt": "Avant-garde sports fashion advertisement, oversized tennis racket positioned like monumental sculpture, female athlete seated casually on the strings as if a suspended lounge, giant word “PRECISION” in bold typography behind, crisp white studio backdrop, reflective court-like floor, luxury sportswear editorial aesthetic, cinematic lighting, ultra-clean composition, 1:1",
       "image": "images/gpt-image-2-prompts-156.webp",
@@ -778,7 +778,7 @@
     },
     {
       "id": "gpt-image-2-prompts-155",
-      "title_zh": "前卫运动时尚广告，超大篮球如纪念碑雕塑般摆放，女运动员斜倚在球体曲面上宛如现代家具，背后是粗体排版巨型单词“ELEVATE”，焦橙色",
+      "title_zh": "前卫运动时尚广告：超大篮球如纪念碑雕塑般摆放，女运动员像现代家具一样斜倚在篮球的弧形表面上，身后是粗体排版组成的巨大单词“ELEVATE”，焦橙色",
       "title_en": "Avant-garde sports fashion advertisement, oversized basketball posed like a monumental sculpture, female athlete reclining across the ball’s curved surface as if modern furniture, giant word “ELEVATE” in bold typography behind, burnt orange",
       "prompt": "Avant-garde sports fashion advertisement, oversized basketball posed like a monumental sculpture, female athlete reclining across the ball’s curved surface as if modern furniture, giant word “ELEVATE” in bold typography behind, burnt orange studio backdrop, glossy reflective floor, luxury athletic editorial aesthetic, cinematic lighting, ultra-clean composition, 1:1",
       "image": "images/gpt-image-2-prompts-155.webp",
@@ -796,7 +796,7 @@
     },
     {
       "id": "gpt-image-2-prompts-161",
-      "title_zh": "对称设计，两只优雅的蓝色孔雀，羽毛纹理精细，周围环绕蓝色花卉元素，繁复的复古植物纹饰，柔和的米色背景，古典花卉装饰风格，搭配丰富的藏青色与天蓝色",
+      "title_zh": "对称设计，两只优雅的蓝色孔雀，羽毛纹样细腻，周围环绕蓝色花卉元素，繁复的复古植物纹饰，柔和的米色背景，古典花卉装饰风格，以浓郁的藏青与天蓝色点缀",
       "title_en": "symmetrical design featuring two elegant blue peacocks with detailed feather patterns, surrounded by blue floral elements, intricate vintage botanical ornament, soft beige background, classical floral decor style with rich navy and sky blue",
       "prompt": "symmetrical design featuring two elegant blue peacocks with detailed feather patterns, surrounded by blue floral elements, intricate vintage botanical ornament, soft beige background, classical floral decor style with rich navy and sky blue details, decorative art illustration --ar 3:2",
       "image": "images/gpt-image-2-prompts-161.webp",
@@ -814,7 +814,7 @@
     },
     {
       "id": "gpt-image-2-prompts-160",
-      "title_zh": "Rolex 高级时装超现实主义海报。深祖母绿色极简摄影棚，抛光反光地面。一块巨大的 Rolex 手表像纪念碑一样直立。一位身穿剪裁考究深绿色西装的男模随意倚靠在",
+      "title_zh": "为 Rolex 打造的高级时装超现实主义海报。深祖母绿色极简影棚，抛光反光地面。一块巨大的 Rolex 手表如纪念碑般直立。一名身穿剪裁合体深绿色西装的男模随意地倚靠在",
       "title_en": "A high-fashion surrealist poster for Rolex. A deep emerald green minimalist studio with a polished reflective floor. A massive Rolex watch stands upright like a monument. A male model in a tailored dark green suit leans casually against the",
       "prompt": "A high-fashion surrealist poster for Rolex. A deep emerald green minimalist studio with a polished reflective floor. A massive Rolex watch stands upright like a monument. A male model in a tailored dark green suit leans casually against the watch face, wearing a matching Rolex.",
       "image": "images/gpt-image-2-prompts-160.webp",
@@ -832,7 +832,7 @@
     },
     {
       "id": "gpt-image-2-prompts-165",
-      "title_zh": "高冲击力电商信息图，适用于 \"Apple Pods Pro 3\" 无线耳机。",
+      "title_zh": "高冲击力电商信息图，适用于 \"Apple Pods Pro 3\" 无线耳机",
       "title_en": "High-impact e-commerce infographic for \"Apple Pods Pro 3\" wireless earbuds.",
       "prompt": "High-impact e-commerce infographic for \"Apple Pods Pro 3\" wireless earbuds.",
       "image": "images/gpt-image-2-prompts-165.webp",
@@ -849,7 +849,7 @@
     },
     {
       "id": "gpt-image-2-prompts-166",
-      "title_zh": "一张高分辨率商业营销照片中，一位留着顺滑深色头发、身穿粉色罗纹上衣的年轻女性位于中性灰色影棚背景前，居中站在被醒目地持于前景的光泽 Ellie Beauty 喷雾瓶后方。The",
+      "title_zh": "高分辨率商业营销照片：年轻女性与 Ellie Beauty 喷雾瓶",
       "title_en": "A high-resolution commercial marketing photograph features a young woman with sleek dark hair and a pink ribbed top in a neutral grey studio setting, centered behind a glossy Ellie Beauty spray bottle held prominently in the foreground. The",
       "prompt": "A high-resolution commercial marketing photograph features a young woman with sleek dark hair and a pink ribbed top in a neutral grey studio setting, centered behind a glossy Ellie Beauty spray bottle held prominently in the foreground. The composition is energized by vibrant, lime-green graphic \"swooshes\" and floating pill-shaped callouts that highlight product features like \"glossy finish\" and \"upto 450°F protection\" in bold black sans-serif text. The lighting is professionally diffused, casting soft highlights on the model’s face while creating a sharp, vertical reflection on the metallic green-to-gold gradient bottle label. Topping the scene is a large, lime-green headline in the upper right asking, \"What does it do?\", altogether creating a clean, modern, and high-contrast aesthetic with a shallow depth of field that keeps the product and the model's focused expression in sharp relief.",
       "image": "images/gpt-image-2-prompts-166.webp",
@@ -867,7 +867,7 @@
     },
     {
       "id": "gpt-image-2-prompts-168",
-      "title_zh": "18 面板吉祥物品牌识别文档",
+      "title_zh": "18格吉祥物品牌识别文档",
       "title_en": "18-Panel Mascot Brand Identity Document",
       "prompt": "{\n  \"type\": \"18-panel brand identity and character design document\",\n  \"brand\": {\n    \"name\": \"{@brand_name}\",\n    \"industry\": \"{@industry}\",\n    \"colors\": [\"{@primary_color}\", \"{@secondary_color}\", \"white\", \"brown\", \"dark green\"]\n  },\n  \"subject\": \"{@character_description}\",\n  \"layout\": {\n    \"grid\": \"3 columns by 6 rows\",\n    \"sections\": [\n      {\n        \"title\": \"01 品牌DNA分析 / BRAND DNA ANALYSIS\",\n        \"elements\": [\"logo\", \"5 color swatches\", \"6 icons\", \"target audience charts\"]\n      },\n      {\n        \"title\": \"02 概念构思 / CONCEPT MOODBOARD\",\n        \"elements\": [\"5 photo references\", \"4 mood icons\", \"design equation\"]\n      },\n      {\n        \"title\": \"03 形态研究 / FORM STUDY\",\n        \"elements\": [\"4 logo anatomy icons\", \"4 evolution steps\", \"4 silhouettes\"]\n      },\n      {\n        \"title\": \"04 概念探索 / CONCEPT EXPLORATION\",\n        \"elements\": [\"12 line-art character sketches\"]\n      },\n      {\n        \"title\": \"05 精细线稿 / REFINED LINE ART\",\n        \"elements\": [\"3 rows of front and side line art with proportion guides\"]\n      },\n      {\n        \"title\": \"06 细节精修 / DETAIL REFINEMENT\",\n        \"elements\": [\"2 full-body renders with labels\", \"4 circular close-ups\"]\n      },\n      {\n        \"title\": \"07 表情设定 / EXPRESSION SHEET\",\n        \"elements\": [\"11 3D rendered head expressions\"]\n      },\n      {\n        \"title\": \"08 姿势库 / POSE LIBRARY\",\n        \"elements\": [\"9 full-body 3D rendered poses\"]\n      },\n      {\n        \"title\": \"09 转身视图 / TURNAROUND VIEW\",\n        \"elements\": [\"5 full-body 3D renders\", \"5 matching line-art views\"]\n      },\n      {\n        \"title\": \"10 色彩开发 / COLOR DEVELOPMENT\",\n        \"elements\": [\"5 rows of 5-color palettes\", \"color psychology text\"]\n      },\n      {\n        \"title\": \"11 材质规格 / MATERIAL SPECIFICATION\",\n        \"elements\": [\"5 texture swatches\", \"property sliders\", \"4 manufacturing icons\"]\n      },\n      {\n        \"title\": \"12 色彩应用 / COLOR APPLICATION\",\n        \"elements\": [\"4 color variant renders\", \"2 light/dark renders\", \"4 contrast rating circles\"]\n      },\n      {\n        \"title\": \"13 构造指南 / CONSTRUCTION GUIDE\",\n        \"elements\": [\"2 line-art diagrams for geometry and grid\"]\n      },\n      {\n        \"title\": \"14 设计系统规则 / DESIGN SYSTEM RULES\",\n        \"elements\": [\"minimum size icons\", \"clear space diagram\", \"4 usage examples\"]\n      },\n      {\n        \"title\": \"15 资产变体 / ASSET VARIANTS\",\n        \"elements\": [\"3 size variants\", \"3 line-art variants\", \"3 simplified flat heads\"]\n      },\n      {\n        \"title\": \"16 数字应用 / DIGITAL APPLICATIONS\",\n        \"elements\": [\"1 app icon\", \"2 social avatars\", \"UI elements\", \"3-step animation cycle\"]\n      },\n      {\n        \"title\": \"17 实物应用 / PHYSICAL APPLICATIONS\",\n        \"elements\": [\"plush toy mockup\", \"packaging mockup\", \"merchandise mockup\", \"storefront mockup\"]\n      },\n      {\n        \"title\": \"18 最终主视觉 / FINAL RENDERING\",\n        \"elements\": [\"large high-res 3D render of mascot holding tea\", \"logo\", \"file format list\"]\n      }\n    ]\n  }\n}",
       "image": "images/gpt-image-2-prompts-168.webp",
@@ -906,8 +906,8 @@
     },
     {
       "id": "gpt-image-2-prompts-158",
-      "title_zh": "为 [ DISH NAME ] 制作高级美食制作海报，包含精美主菜、温暖自然光、奶油色背景、优雅的分步食谱版式、食材、烹饪过程、高级美食摄影、精致的英文…",
-      "title_en": "Create a premium food preparation poster for\n [ DISH NAME ], with a beautiful hero dish, warm natural lighting, cream background, elegant step-by-step recipe layout, ingredients, cooking process, premium food photography, refined English ty",
+      "title_zh": "为 {@dish_name} 创建高级美食制作海报，包含精美主菜、温暖自然光、奶油色背景、优雅的分步食谱排版、食材、烹饪过程、高级美食摄影、精致英文排版",
+      "title_en": "Create a premium food preparation poster for {@dish_name}, with a beautiful hero dish, warm natural lighting, cream background, elegant step-by-step recipe layout, ingredients, cooking process, premium food photography, refined English ty",
       "prompt": "Create a premium food preparation poster for\n {@dish_name}, with a beautiful hero dish, warm natural lighting, cream background, elegant step-by-step recipe layout, ingredients, cooking process, premium food photography, refined English typography, luxury restaurant advertisement style, clean design, rich colors, highly detailed, visually irresistible, cinematic masterpiece.",
       "image": "images/gpt-image-2-prompts-158.webp",
       "recommended_model": "GPT Image 2",
@@ -928,8 +928,8 @@
     },
     {
       "id": "gpt-image-2-prompts-162",
-      "title_zh": "“SPLASH” 超写实时尚海报",
-      "title_en": "Hyper-realistic Fashion Poster for “SPLASH”",
+      "title_zh": "为“SPLASH”创作一张超写实时尚海报，出镜的是参考图中的同一位女孩（保持她的面部 100% 一致）。她自信地坐在一个带水花效果的光泽液态风格 3D SPLASH 标志上。一条腿放松，一条腿弯",
+      "title_en": "Create a hyper-realistic fashion poster for “SPLASH” featuring the same girl from the reference image (keep her face 100% identical). She is sitting confidently on a glossy, liquid-style 3D SPLASH logo with water splash effects. One leg rel",
       "prompt": "Create a hyper-realistic fashion poster for “SPLASH” featuring the same girl from {@refpic1} (keep her face 100% identical). She is sitting confidently on a glossy, liquid-style 3D SPLASH logo with water splash effects. One leg relaxed, one bent, strong editorial pose.\nBackground has massive bold “SPLASH” text filling the frame, partially behind her. Add small tagline: “Own Your Style.”\nOutfit: modern black street-fashion (blazer, fitted top, trousers, sneakers).\nLighting: cinematic studio, soft key light + rim light, reflective highlights on liquid logo.\nStyle: luxury brand campaign (Zara / H&M), clean glossy environment.\nCamera: 85mm lens, shallow depth of field, 8K, ultra-detailed, photorealistic.",
       "image": "images/gpt-image-2-prompts-162.webp",
       "recommended_model": "GPT Image 2",
@@ -1043,7 +1043,7 @@
     },
     {
       "id": "gpt-image-2-prompts-175",
-      "title_zh": "动漫风格武术对战插画",
+      "title_zh": "动漫武术对战插画",
       "title_en": "Anime Martial Arts Battle Illustration",
       "prompt": "An anime-style illustration of a {@action_type} between two young female fighters in a {@setting}. In the foreground, a girl with black hair in a high bun wears a {@character_1_color_theme} Chinese-style martial arts outfit with baggy pants. She is in a dynamic, low, forward-thrusting stance, surrounded by swirling red energy and water splashes. In the background to the right, a girl with light purple hair in twin buns wears a {@character_2_color_theme} Chinese dress with gold embroidery and black tights. She is leaping through the air in a flying kick pose, surrounded by swirling blue energy. The wooden floorboards are splintering from the intense impact, with debris and dust flying through the air. Above them hangs a weathered wooden sign with the text \"{@sign_text}\". The scene features dramatic lighting, a low-angle dynamic perspective, and intense action effects.",
       "image": "images/gpt-image-2-prompts-175.webp",
@@ -1154,7 +1154,7 @@
     },
     {
       "id": "gpt-image-2-prompts-197",
-      "title_zh": "梦幻逆光时尚画报人像",
+      "title_zh": "梦幻逆光杂志大片人像",
       "title_en": "Dreamy Backlit Editorial Portrait",
       "prompt": "A cinematic soft-focus portrait of a woman from behind and slightly in profile, framed from the upper torso up in a vertical composition. She has {@hair_color} hair styled in a loose messy updo with wispy strands catching the light. Her face is mostly hidden by her pose and hair, with only a small portion of one cheek visible. She wears a {@dress_color} sleeveless dress with an open back or low-cut side, emphasizing her bare shoulder and upper back. One hand is raised delicately near her neck or shoulder, fingers relaxed. Use strong warm backlighting and rim light, with glowing golden highlights around the hair and skin, dreamy lens flare, and large circular bokeh in the blurred background. The image should feel intimate, elegant, and slightly sensual, like a high-end fashion or beauty editorial, with shallow depth of field, creamy blur, warm amber and rose tones, and a soft cinematic glow.",
       "image": "images/gpt-image-2-prompts-197.webp",
@@ -1180,7 +1180,7 @@
     },
     {
       "id": "gpt-image-2-prompts-200",
-      "title_zh": "奢华影棚服装改造",
+      "title_zh": "奢华影棚造型改造",
       "title_en": "Luxury Studio Outfit Transformation",
       "prompt": "Using {@refpic1} as the subject base, transform the casual desert snapshot into a full-body luxury fashion studio portrait. Replace the denim jacket, tank top, and shorts with a fitted strapless mini cocktail dress in {@dress_color} with ornate silver floral embroidery and exactly 2 geometric cutouts at the chest and upper waist. Change the setting to a clean seamless light-gray studio background with polished high-end editorial styling. Add 1 silver clutch with a thin chain strap in the subject's right hand and 1 pair of pointed silver high heels. Refine the pose into an elegant standing fashion pose with one hand near the face, keep the same person and hair identity, and apply soft cinematic luxury lighting with crisp 8K fashion-photography detail.",
       "image": "images/gpt-image-2-prompts-200.webp",
@@ -1256,7 +1256,7 @@
     },
     {
       "id": "gpt-image-2-prompts-241",
-      "title_zh": "柔和粉彩动漫少女全身像",
+      "title_zh": "柔和粉彩动漫女孩全身",
       "title_en": "Soft Pastel Anime Girl Full Body",
       "prompt": "A full-body anime girl character design on a plain white background, centered and floating slightly, drawn in a soft minimalist pastel style with very thin gray linework and delicate flat colors. She has a petite youthful build and a cute, gentle silhouette, with special emphasis on a soft rounded face shape, smooth cheeks, and a softened jawline and chin. Her face is completely obscured by a blank skin-colored rectangular block with no facial features visible. She has short bob hair in {@hair_color}, slightly tousled with wispy ends, long bangs covering part of the forehead, and a small ribbon hair tie on the right side in pale blue-gray. She wears 3 visible clothing pieces: an oversized pale blue cardigan with loose sleeves and front buttons, a cream-white slip dress with a scalloped neckline and a tiny button detail at the chest, and a frilled hem with a small ribbon near the right thigh. She is barefoot with slim pale legs, posed front-facing with both arms relaxed slightly outward, open hands, one leg straight and the other gently bent inward for a shy, weightless look. The illustration should feel airy, cute, understated, and clean, like a simple Japanese anime fashion sketch, with lots of negative space and no props, no shadows, and no background elements.",
       "image": "images/gpt-image-2-prompts-241.webp",
@@ -1279,7 +1279,7 @@
     },
     {
       "id": "gpt-image-2-prompts-243",
-      "title_zh": "魔法种子包微缩景观",
+      "title_zh": "魔法种子袋立体模型",
       "title_en": "Magical Seed Packet Diorama",
       "prompt": "Epic 3D scene: a weathered seed packet lying open on a potting bench, its promise erupting into the garden it describes. The illustration on the front becomes real. {@plant_type} growing at full scale from the paper, roots visible through the packet's base pushing into soil below.\n{@detail_left} in full bloom at one corner. {@detail_right} mid-growth at the other, not yet what it will be.\nTiny insects that belong to this plant, {@insect_type}, hovering at correct scale.\nThe written instructions on the back become garden calendar, \"sow in spring\" manifests as actual spring light. \"full sun\" manifests as a single shaft of it, hitting the tallest bloom perfectly.\nScattered seeds between packet and soil each showing their germination stage, split coat, first root, first shoot, first leaf.\nThe packet's torn top edge becomes a treeline.\nPotting bench surface with soil scatter and water droplets.\nTilt-shift depth of field, greenhouse morning light, the packet as the garden it always intended.",
       "image": "images/gpt-image-2-prompts-243.webp",
@@ -1314,7 +1314,7 @@
     },
     {
       "id": "gpt-image-2-prompts-248",
-      "title_zh": "电商主图 - 微缩立体模型护肤品广告",
+      "title_zh": "电商主图 - 微缩模型护肤品广告",
       "title_en": "E-commerce Main Image - Miniature Diorama Skincare Advertisement",
       "prompt": "A hyper-realistic miniature diorama product advertisement featuring an oversized luxury skincare pump bottle labeled \"LUXEVEIL Skin Science – Radiance Nourishing Body Lotion\" in cream/beige with a polished gold pump top, placed on a circular platform. Tiny figurine construction workers dressed in yellow coveralls and white hard hats swarm around the bottle climbing scaffolding, painting the bottle with rollers, operating a tower crane, working near industrial tanks and pipework, and unloading a miniature flatbed truck. The scene includes metal scaffolding structures, industrial silos, orange traffic cones, wooden barricades, and storage barrels. The overall color palette is warm beige, cream, gold, and mustard yellow. Studio photography style with soft diffused lighting, no shadows, clean beige background. The concept metaphorically shows workers \"crafting\" or \"building\" the perfect lotion. Tilt-shift miniature aesthetic, ultra-detailed, commercial product photography, 8K resolution, photorealistic CGI render.",
       "image": "images/gpt-image-2-prompts-248.webp",
@@ -1332,7 +1332,7 @@
     },
     {
       "id": "gpt-image-2-prompts-253",
-      "title_zh": "电商主图 - 可持续T恤可种植标签广告",
+      "title_zh": "电商主图 - 可持续 T 恤可种植标签广告",
       "title_en": "E-commerce Main Image - Sustainable T-Shirt Plantable Tag Ad",
       "prompt": "A premium eco-conscious fashion advertisement, shot as a refined editorial product photo. A single off-white or natural cream crew-neck T-shirt hangs on a smooth wooden hanger with a black metal hook, placed against a lush wall of dense green leaves and climbing vines. The hanger has a small minimalist brand monogram engraved near the neck. The shirt is shown from the upper torso down to part of the hem, slightly angled, with soft natural folds and high-quality cotton texture. Printed inside the collar is a minimalist brand mark and the text \"JUGGERKNOT ORIGINALS\". Hanging from the neckline is 1 rectangular recycled-paper seed tag tied with rustic brown twine; the tag reads \"Tulsi\" and \"Plantable Seed Tag\" with a tiny sprouting seed detail near the bottom. From the tag, 1 real tulsi plant stem grows upward across the front of the shirt, with several fresh green leaves, visually demonstrating that the tag is plantable. Add a small fine-label annotation near the tag reading \"TULSI PLANTABLE SEED TAG\". On the right side, large elegant white serif typography says {@headline_text}. Beneath it, place 3 stacked lines of narrow uppercase sans-serif copy: \"WEAR IT.\", \"PLANT IT.\", and \"GROW WITH IT.\". At the lower left, add the brand name in spaced uppercase serif text: {@brand_name}, with a thin horizontal line above it. At the lower right, add 3 lines of small uppercase sans-serif text: \"FSC® CERTIFIED PACKAGING.\", \"ZERO SYNTHETIC FIBRE\", and \"BACKED BY ZERODHA.\". Use soft diffused daylight, shallow depth of field, moody green-and-cream color grading, luxury sustainable-brand aesthetics, clean composition, vertical poster layout, subtle shadows, and a calm organic atmosphere. Keep the design minimal, premium, and photorealistic, with the shirt occupying the left half and the typography balanced on the right.",
       "image": "images/gpt-image-2-prompts-253.webp",
@@ -1430,7 +1430,7 @@
     },
     {
       "id": "gpt-image-2-prompts-236",
-      "title_zh": "16 姿势舞蹈与格斗动作参考表",
+      "title_zh": "16 个姿势的舞蹈与格斗参考图",
       "title_en": "16-Pose Dance Combat Reference Sheet",
       "prompt": "{\"type\":\"pose reference sheet\",\"subject\":{\"category\":\"female dancer fitness model\",\"age_appearance\":\"young adult\",\"build\":\"slim athletic\",\"hair\":{\"color\":\"dark brown\",\"style\":\"high ponytail\"},\"outfit\":{\"top\":\"light gray or white sports bra crop top\",\"bottom\":\"baggy light gray sweatpants\",\"shoes\":\"white sneakers\"},\"face\":\"softly blurred or de-emphasized facial features\"},\"style\":{\"image_type\":\"studio dance pose chart\",\"background\":\"clean seamless white background\",\"lighting\":\"bright even studio lighting with minimal shadows\",\"color_palette\":\"neutral whites and light grays\",\"camera\":\"full-body framing, straight-on view, consistent distance\",\"rendering\":\"photorealistic\"},\"layout\":{\"grid\":{\"rows\":4,\"columns\":4,\"count\":16,\"border\":\"thin black dividers between cells\"},\"numbering\":{\"count\":16,\"labels\":[\"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\",\"8\",\"9\",\"10\",\"11\",\"12\",\"13\",\"14\",\"15\",\"16\"],\"position\":\"top-left corner of each panel\"},\"sections\":[{\"title\":\"row 1\",\"position\":\"top\",\"count\":4,\"labels\":[\"1 side lunge with one arm extended straight sideways and the other bent near chest\",\"2 low floor pose leaning on one hand with one knee down and opposite arm arched upward\",\"3 wide squat facing front with both arms opened in angular dance position\",\"4 standing balance on one leg with opposite knee lifted and forearms crossed near chest\"]},{\"title\":\"row 2\",\"position\":\"upper-middle\",\"count\":4,\"labels\":[\"5 deep backbend in wide stance with torso arched and one arm curved overhead\",\"6 wide squat with one hand behind head and the other arm pointing outward\",\"7 kneeling side stretch with one hand on floor and opposite arm reaching straight up\",\"8 standing arabesque-style extension with torso tilted forward and one leg lifted high behind/sideways\"]},{\"title\":\"row 3\",\"position\":\"lower-middle\",\"count\":4,\"labels\":[\"9 wide squat with torso tilted left, one arm curved overhead and one arm extended low\",\"10 front-facing wide squat with both arms stretched diagonally in opposite directions\",\"11 relaxed standing pose with legs apart and both forearms crossing in front of torso\",\"12 floor recline supported on one hand and one knee, torso leaning back with bent legs\"]},{\"title\":\"row 4\",\"position\":\"bottom\",\"count\":4,\"labels\":[\"13 small jump or lifted balance with one knee raised and one arm bent upward\",\"14 low crouch squat with one hand reaching toward floor and other arm extended sideways\",\"15 dramatic side backbend in wide stance with hair swinging and one arm curved overhead\",\"16 powerful wide squat with one hand at chest and the other lowered to the side\"]}],\"overall_composition\":\"all 16 poses shown as separate panels in a uniform contact sheet\"},\"prompt\":\"Create a clean studio contact sheet of {@pose_count} full-body dance or combat-reference poses featuring a {@subject_type} in a {@outfit}. Use a seamless {@background_color} background, bright even lighting, and a consistent straight-on camera. Arrange the poses in a 4x4 grid with thin black panel lines and small black numbers 1 through 16 in the top-left of each cell. The poses should mix standing, squatting, kneeling, floorwork, balance, kick-extension, backbend, and angular arm positions suitable for a dance sheet chart or combat movement reference. Keep the styling photorealistic, crisp, minimal, and instructional, with consistent wardrobe and hair across all panels.\"}",
       "image": "images/gpt-image-2-prompts-236.webp",
@@ -1482,9 +1482,9 @@
     },
     {
       "id": "gpt-image-2-prompts-257",
-      "title_zh": "电商主图 - 9宫格产品 TVC 分镜脚本",
+      "title_zh": "电商主图 - 9宫格产品TVC分镜脚本",
       "title_en": "E-commerce Main Image - 9-Panel Product TVC Storyboard",
-      "prompt": "Using {@refpic1}, transform the single casual product photo into a polished e-commerce TVC storyboard board for a {@video_duration} ad in a {@aspect_ratio} vertical format, presented as a 9-panel grid. Keep the same blue-and-white ceramic ashtray as the product base, but restage it across cinematic advertising shots with warm premium lighting, shallow depth of field, and a refined lifestyle desktop environment. Add a dark storyboard layout with Chinese titles and timing for each panel. Include exactly 9 scenes: 1) environment-establishing wide shot with desk, books, window, and the product placed in context; 2) hero product medium shot on the table; 3) extreme close-up of the blue floral craftsmanship pattern; 4) use case showing a hand placing a cigarette into the ashtray with visible smoke; 5) top-down capacity display showing multiple cigarette butts inside; 6) cleaning scene under running water in a sink with a hand holding the product; 7) bottom-detail close-up showing the underside and anti-slip pads; 8) mood/lifestyle scene at night with the product on a desk, smoke rising, and ambient lamp light; 9) brand closing frame with the product as the hero plus Chinese marketing text. Add the overall header text “产品TVC分镜脚本(15秒 / 9:16竖屏 / 9宫格)” and a product subtitle naming it 青花瓷烟灰缸. Give each of the 9 panels a Chinese scene title and timestamp, plus small descriptive Chinese copy beneath each image in the style of a professional commercial shot list. Use premium, realistic commercial photography throughout, consistent product identity, elegant Chinese aesthetic, and a clean high-end storyboard presentation.",
+      "prompt": "Using {@refpic1}, transform the single casual product photo into a polished e-commerce TVC storyboard board for a {@video_duration} ad in a {@aspect_ratio} vertical format, presented as a 9-panel grid. Keep the same blue-and-white ceramic ashtray as the product base, but restage it across cinematic advertising shots with warm premium lighting, shallow depth of field, and a refined lifestyle desktop environment. Add a dark storyboard layout with Chinese titles and timing for each panel. Include exactly 9 scenes: 1) environment-establishing wide shot with desk, books, window, and the product placed in context; 2) hero product medium shot on the table; 3) extreme close-up of the blue floral craftsmanship pattern; 4) use case showing a hand placing a cigarette into the ashtray with visible smoke; 5) top-down capacity display showing multiple cigarette butts inside; 6) cleaning scene under running water in a sink with a hand holding the product; 7) bottom-detail close-up showing the underside and anti-slip pads; 8) mood/lifestyle scene at night with the product on a desk, smoke rising, and ambient lamp light; 9) brand closing frame with the product as the hero plus Chinese marketing text. Add the overall header text “产品TVC分镜脚本(15秒 / 9:16竖屏 / 9宫格)” and a product subtitle naming it {argument name=\"product name\" default=\"青花瓷烟灰缸\"}. Give each of the 9 panels a Chinese scene title and timestamp, plus small descriptive Chinese copy beneath each image in the style of a professional commercial shot list. Use premium, realistic commercial photography throughout, consistent product identity, elegant Chinese aesthetic, and a clean high-end storyboard presentation.",
       "image": "images/gpt-image-2-prompts-257.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 1,
@@ -1508,7 +1508,7 @@
     },
     {
       "id": "gpt-image-2-prompts-266",
-      "title_zh": "日式中餐外卖传单",
+      "title_zh": "日式中华料理外卖传单",
       "title_en": "Japanese Chinese Food Delivery Flyer",
       "prompt": "A Japanese neighborhood Chinese restaurant delivery flyer for mailbox posting (3:4 aspect ratio). Designed to look like a double-sided B5 print.\n\nFlyer characteristics (following the grammar of real delivery flyers):\n- Flashy red and yellow color scheme.\n- Large text at the top: \"Delivery Available! {@shop_name}\" (shadowed Gothic font).\n- An illustration of a {@character} holding ramen and saying \"Welcome!\" in a speech bubble.\n- A menu photo grid (4x3) featuring various dishes: different types of ramen, fried rice, gyoza, sweet and sour pork, shrimp in chili sauce, mapo tofu, liver and leek stir-fry, tenshinhan, twice-cooked pork, spring rolls, annin tofu, and fried rice sets.\n- Names and prices for each dish.\n- A large yellow banner saying \"Free delivery on all menu items over ¥1,000!\".\n- \"Order by phone! ☎ 072-XX-XXXX\" emphasized with a red circle.\n- Business hours \"11:00-22:00 (Closed on Tuesdays)\".\n- Delivery area map (simple schematic map).\n- Coupon (perforated line for clipping): \"One free plate of gyoza with this flyer!\".\n\nTexture of cheap paper printing. Includes fold marks. Precision that could be mistaken for a real Japanese delivery flyer.",
       "image": "images/gpt-image-2-prompts-266.webp",
@@ -1598,7 +1598,7 @@
     },
     {
       "id": "gpt-image-2-prompts-278",
-      "title_zh": "高级美食摄影模板",
+      "title_zh": "高端美食摄影模板",
       "title_en": "Premium food photography template",
       "prompt": "Create a square {@aspect_ratio} premium food photography image of a steaming {@food} served in a dark black stone bowl or cast-iron skillet on a wooden board. The dish should look hot, glossy, spicy, and freshly served, with bite-sized pieces of browned protein, dried red chilies, green scallions, white onion, garlic, chili flakes, and visible Sichuan peppercorns coated in a deep red, oily Szechuan sauce. Use a slightly elevated close-up camera angle with shallow depth of field. Make the food the clear hero of the image, centered and richly detailed. Add visible steam rising naturally from the dish. Surround the bowl with subtle restaurant-style props like a dark red tray, scattered dried chilies, peppercorns, a small sauce bowl, or a blurred teapot in the background. Lighting should feel warm, moody, and editorial, like a high-end restaurant food shoot. Emphasize realistic textures and keep the image appetizing, realistic, cinematic, and polished. Avoid text, logos, hands, people, utensils covering the food, cartoon styling, fake plastic textures, excessive symmetry, or an overly clean stock-photo look.",
       "image": "images/gpt-image-2-prompts-278.webp",
@@ -1624,7 +1624,7 @@
     },
     {
       "id": "gpt-image-2-prompts-277",
-      "title_zh": "高端产品棚拍模板",
+      "title_zh": "高端产品影棚拍摄模板",
       "title_en": "Premium product studio shot template",
       "prompt": "Create a premium product studio image of a {@product} for {@brand}, designed in line with {@refpic1}. Show the {@product} floating against a clean light gray to soft white gradient background with a minimal high-end tech aesthetic. The {@product} should feel sleek, modern, refined, and premium, with subtle illuminated accents in {@lighting_color}. Use a three-quarter front angle so both earcups are visible, with detailed industrial design elements. Include the {@brand} name cleanly on the product. Lighting should be soft, controlled, and editorial, with crisp highlights, soft shadows, and a subtle colored rim light or glow in {@lighting_color}. Emphasize material realism and clean geometric forms. Keep the background uncluttered and minimal. No extra props, no people, no text overlays, no packaging, and no distracting elements. Focus entirely on the {@product} as the hero product.",
       "image": "images/gpt-image-2-prompts-277.webp",
@@ -1655,7 +1655,7 @@
     },
     {
       "id": "gpt-image-2-prompts-285",
-      "title_zh": "宫崎骏风格短片制作流程",
+      "title_zh": "宫崎骏风格短片制作流水线",
       "title_en": "Miyazaki-style short film pipeline",
       "prompt": "Given a story concept, generate a complete Miyazaki-style animated short film: write a 30-shot script → generate watercolor storyboard images (gpt-image-1) → plan SOFT/HARD transitions → produce video clips with Seedance 2.0 using first/last-frame binding → synthesize the original ambient piano score → stitch everything into a final MP4 with music.",
       "image": "images/gpt-image-2-prompts-285.webp",
@@ -1673,7 +1673,7 @@
     },
     {
       "id": "gpt-image-2-prompts-284",
-      "title_zh": "跨越两个世纪的纽约电影感海报",
+      "title_zh": "跨越两个世纪的纽约电影海报",
       "title_en": "New York across two centuries cinematic poster",
       "prompt": "Create a cinematic 3:4 vertical poster of New York City that feels truly epic and unconventional, showing the passage from the 20th century to the 21st century in one seamless image. Place a lone figure at the center of the composition, standing in the middle of the street and looking forward as if witnessing New York across time. The left side should depict 20th-century New York with warm sepia atmosphere, vintage taxis, old newsstands, retro lamps, and landmarks like the Chrysler Building and Empire State Building. The right side should depict 21st-century New York with glass skyscrapers, One World Trade Center, digital billboards, and modern urban energy. Make the transition natural rather than split-screen, with coherent perspective, wet reflective pavement, realistic textures, atmospheric depth, and no text.",
       "image": "images/gpt-image-2-prompts-284.webp",
@@ -1691,15 +1691,15 @@
     },
     {
       "id": "gpt-image-2-prompts-286",
-      "title_zh": "电视剧主题像素游戏概念图板",
+      "title_zh": "电视剧主题的像素养成类游戏概念图",
       "title_en": "Pixel game concept board from TV drama theme",
-      "prompt": "爱情公寓 电视剧主题 像素养成类游戏概念图，包括场景全局内容，周围环绕各人物形象三视图，底部是场景特写，右下角是剧情梗概。\n\n随机一个经典国内古装电视剧，生成古装电视剧主题像素养成类游戏概念图，包括场景全局内容，周围环绕各人物形象三视图，底部是场景特写，右下角是剧情梗概。\n\n「{@drama_name}」电视剧主题像素养成类游戏概念图，包括场景全局内容，周围环绕各人物（人物别重复）形象三视图，底部是场景特写，右下角是剧情梗概。",
+      "prompt": "爱情公寓 电视剧主题 像素养成类游戏概念图，包括场景全局内容，周围环绕各人物形象三视图，底部是场景特写，右下角是剧情梗概。\n\n随机一个经典国内古装电视剧，生成古装电视剧主题像素养成类游戏概念图，包括场景全局内容，周围环绕各人物形象三视图，底部是场景特写，右下角是剧情梗概。\n\n「{@drama_title}」电视剧主题像素养成类游戏概念图，包括场景全局内容，周围环绕各人物（人物别重复）形象三视图，底部是场景特写，右下角是剧情梗概。",
       "image": "images/gpt-image-2-prompts-286.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 0,
       "variables": [
         {
-          "name": "drama_name",
+          "name": "drama_title",
           "default": ""
         }
       ],
@@ -1732,7 +1732,7 @@
     },
     {
       "id": "gpt-image-2-prompts-299",
-      "title_zh": "电影感黄金时刻街头人像，一位年轻女子",
+      "title_zh": "电影感黄金时刻街头人像——年轻女性",
       "title_en": "Cinematic golden hour street portrait of a young",
       "prompt": "- Cinematic golden hour street portrait of a young woman in side profile, walking through a busy city crowd, soft wind blowing through her long light-brown hair, individual strands glowing in backlight, warm sunlight flaring through her hair creating a natural halo effect, dreamy atmosphere, shallow depth of field, strong subject separation, background filled with softly blurred pedestrians and urban motion bokeh.\n\nShe has delicate facial features, natural skin texture, subtle makeup, calm introspective expression, slightly parted lips, looking off-frame. Wearing a minimal outfit (dark neutral tones), possibly a light jacket, modern casual style.\n\nLighting is rich golden hour sunlight, strong backlighting with lens flare, cinematic highlights, warm orange and amber tones, high dynamic range, soft shadows, volumetric light rays passing through hair and environment.\n\nShot on a telephoto lens (85mm–135mm look), f/1.8 aperture, ultra-realistic, high detail, film still quality, natural color grading, slight film grain, soft bloom, editorial photography style, Vogue aesthetic.\n\nComposition: rule of thirds, subject slightly off-center, crowd motion blur behind her, dynamic yet intimate framing.\n\nMood: nostalgic, dreamy, romantic, fleeting moment, poetic realism.\n\nStyle keywords: cinematic, photorealistic, golden hour glow, bokeh, volumetric lighting, shallow depth of field, editorial portrait, soft focus highlights, warm tones, natural skin texture\n\nNegative prompt: low quality, overexposed face, harsh shadows, distorted facial features, extra limbs, blur on subject, noise, oversharpening, artificial skin, cartoonish look\nGenerate image using {@refpic1} as reference",
       "image": "images/gpt-image-2-prompts-299.webp",
@@ -1750,7 +1750,7 @@
     },
     {
       "id": "gpt-image-2-prompts-303",
-      "title_zh": "手绘分镜脚本表",
+      "title_zh": "手绘故事板创作图",
       "title_en": "Hand-Drawn Storyboard Sheet",
       "prompt": "This Storyboard sheet use for this video created with GPT image 2 Storyboard sheet prompt: A professional hand drawn sketch storyboard sheet, pencil and ink illustration style, rough artistic linework, cross-hatching for shadows, loose expressive strokes, monochrome black and white on aged cream/off-white paper texture background, 2x2 grid layout with four equal storyboard panels bordered by thick hand-drawn black ink frames. Top-left panel sketch: abandoned rusted cargo ship at dock, heavy hatching for rust texture, broken railings, algae, seagulls, no humans, dark moody pencil shading, handwritten label below: \"SCENE 01 — ABANDONED STATE | Static wide dock shot | Overcast | No humans\". Top-right panel sketch: same ship with workers using pressure washers, dynamic water spray motion lines, figures in safety gear, debris piles, handwritten label: \"SCENE 02 — CLEANING & STRIP-DOWN | Pressure wash + debris clear | Cloudy daylight\". Bottom-left panel sketch: welding sparks as burst star lines, scaffolding structure, worker figures grinding and painting, primer sections with hatching, handwritten label: \"SCENE 03 — REPAIR & REBUILD | Welding sparks + scaffolding | Primer applied\". Bottom-right panel sketch: fully restored ship, clean hull, workers standing back, golden hour rays as radiating diagonal lines, handwritten label: \"SCENE 04 — FULL RESTORATION | Final paint + golden hour | Completion\". Bold hand-lettered title at top: \"SEA HARVEST VALLETTA — RESTORATION STORYBOARD\". Handwritten production notes at bottom: \"Cam: Static Wide-Angle Dock | Lens: Wide | Progression: Linear | Style: Photorealistic\". Pencil graphite texture, ink pen outlines, rough paper feel, professional film storyboard aesthetic.",
       "image": "images/gpt-image-2-prompts-303.webp",
@@ -1767,9 +1767,9 @@
     },
     {
       "id": "gpt-image-2-prompts-302",
-      "title_zh": "可打印的按数字涂色模板",
+      "title_zh": "可打印的按数字填色画",
       "title_en": "Printable Paint by Numbers",
-      "prompt": "🎨 This GPT Image 2 prompt turns any image into a printable paint-by-numbers page. For best results, use ChatGPT in Thinking mode. I think we should call it numberfying. The intellectuals can call it Colorbookification. 😂 I tried it with a few TurboToadToken images and the results are wild. 🐸💛 Create it. Print it. Paint it. For kids, adults, and anyone who wants an easy creative activity. Try it and post your results in the comments. Prompt below 👇 Create a professional high-resolution paint-by-numbers template from {@refpic1} as a single PNG only. Use an A4 portrait ratio canvas at 300 DPI with a pure white background. The main artwork must be a clean black-and-white line drawing containing only black outlines, black numbers, and white unfilled paintable areas. Do not create a PDF, document, mockup, multi-page layout, or colored version. Do not use color, gray, shading, texture, gradients, transparency, or pre-filled areas in the main artwork. Analyze {@refpic1} and choose the number of colors adaptively based on image complexity, from 1 to a maximum of 14 colors. If the image has only 1–2 important colors, use only 1–2 colors; for simple images use 3–6 colors; for medium complexity use 7–10 colors; for complex, photographic, or highly detailed images use 11–14 colors. Do not force unnecessary colors. Assign each selected color one unique number and merge similar shades unless separation is essential for recognition. Convert the image into simplified, fully closed, easy-to-paint regions while preserving the recognizable composition, main objects, characters, text, logos, foreground, background, and key details. Every paintable white region must contain the correct black number, centered clearly inside the matching area, readable, upright, and not touching outlines. Large black or dark areas from the original must remain white paintable regions with the correct number, not filled black. Only tiny permanent black line details, such as mouth lines, nostrils, pupils, eyelashes, seams, or small decorative strokes, may remain unnumbered. At the bottom of the same PNG, add a neat legend section with the heading “Instructions”, the sentence “Paint the areas with the matching colors.”, and a list of every used number with a small color swatch and the English color name. Color swatches may appear only in the legend. Ensure the numbering exactly matches the legend, every paintable area is numbered, all regions are closed, and the final result is clean, professional, print-ready, and recognizable as {@refpic1}.",
+      "prompt": "🎨 This GPT Image 2 prompt turns any image into a printable paint-by-numbers page. For best results, use ChatGPT in Thinking mode. I think we should call it numberfying. The intellectuals can call it Colorbookification. 😂 I tried it with a few TurboToadToken images and the results are wild. 🐸💛 Create it. Print it. Paint it. For kids, adults, and anyone who wants an easy creative activity. Try it and post your results in the comments. Prompt below 👇 Create a professional high-resolution paint-by-numbers template from {@refpic1} as a single PNG only. Use an A4 portrait ratio canvas at 300 DPI with a pure white background. The main artwork must be a clean black-and-white line drawing containing only black outlines, black numbers, and white unfilled paintable areas. Do not create a PDF, document, mockup, multi-page layout, or colored version. Do not use color, gray, shading, texture, gradients, transparency, or pre-filled areas in the main artwork. Analyze {@refpic1} and choose the number of colors adaptively based on image complexity, from 1 to a maximum of 14 colors. If the image has only 1–2 important colors, use only 1–2 colors; for simple images use 3–6 colors; for medium complexity use 7–10 colors; for complex, photographic, or highly detailed images use 11–14 colors. Do not force unnecessary colors. Assign each selected color one unique number and merge similar shades unless separation is essential for recognition. Convert {@refpic1} into simplified, fully closed, easy-to-paint regions while preserving the recognizable composition, main objects, characters, text, logos, foreground, background, and key details. Every paintable white region must contain the correct black number, centered clearly inside the matching area, readable, upright, and not touching outlines. Large black or dark areas from {@refpic1} must remain white paintable regions with the correct number, not filled black. Only tiny permanent black line details, such as mouth lines, nostrils, pupils, eyelashes, seams, or small decorative strokes, may remain unnumbered. At the bottom of the same PNG, add a neat legend section with the heading “Instructions”, the sentence “Paint the areas with the matching colors.”, and a list of every used number with a small color swatch and the English color name. Color swatches may appear only in the legend. Ensure the numbering exactly matches the legend, every paintable area is numbered, all regions are closed, and the final result is clean, professional, print-ready, and recognizable as {@refpic1}.",
       "image": "images/gpt-image-2-prompts-302.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 1,
@@ -1785,7 +1785,7 @@
     {
       "id": "gpt-image-2-prompts-304",
       "title_zh": "前后端数据库 SaaS 信息图",
-      "title_en": "Frontend, Backend, Database, and SaaS Infographic",
+      "title_en": "Frontend, Backend, Database & SaaS Infographic",
       "prompt": "gpt image 2生图能力真的恐怖啊，这是我的提示词： 01 前端（用户看到的部分） 是什么：前端就是界面，是用户能看见、能点、能操作的部分。 在哪里：网页、小程序、App 的界面。 用什么做：HTML（结构）、CSS（样式）、JavaScript（交互）。 02 后端（背后处理的部分） 是什么：后端就是幕后大脑，负责逻辑和运算。 在哪里：服务器上，用户看不见。 作用： 处理登录注册 计算价格、推荐商品 接收前端请求、返回数据 常用的编程语言：Java、Python、Go、JavaScript（Node.js） 03 数据库（记忆的部分） 是什么：数据库就是用来存储和管理数据的。 存什么：账号、密码、订单、库存… 常见的数据库： MySQL、PostgreSQL（关系型，像表格一样） MongoDB（文档型，像文件夹一样） 04 SaaS（软件即服务） 是什么：SaaS = Software as a Service（软件即服务）。 核心特点： 打开网页/小程序/APP就能用 按月或按年订阅 常见形式：网站、移动 App、小程序都可以是 SaaS。 05 总结 前端：用户看到和操作的界面 后端：背后运行的逻辑和计算 数据库：存放和管理数据的地方 SaaS：把软件做成服务，用户随时通过网络使用 前端展示 → 后端处理 → 数据库存储 → SaaS 是交付方式 帮我针对上面的内容画一张易于理解的图",
       "image": "images/gpt-image-2-prompts-304.webp",
       "recommended_model": "GPT Image 2",
@@ -1801,9 +1801,9 @@
     },
     {
       "id": "gpt-image-2-prompts-305",
-      "title_zh": "现代黑手党老大肖像",
+      "title_zh": "现代黑帮老大肖像",
       "title_en": "Modern Mafia Boss Portrait",
-      "prompt": "GPT Image 2.0 on ChatGPT vs Google Nano Banana 2 on Gemini. PROMPT: Create a hyper-realistic, cinematic portrait of me (use {@refpic1}) as a modern mafia boss. I’m sitting in a luxury black car, wearing a black suit and tinted aviator sunglasses, smoking a thick cigar. Cold, fearless expression. Background: moody sky + blurred city/street for noir feel. Cool tones, high contrast. Sharp details on face & smoke. Style: 8K, movie-poster quality, shallow depth of field 1:1",
+      "prompt": "GPT Image 2.0 on ChatGPT vs Google Nano Banana 2 on Gemini. PROMPT: Create a hyper-realistic, cinematic portrait of me ({@refpic1}) as a modern mafia boss. I’m sitting in a luxury black car, wearing a black suit and tinted aviator sunglasses, smoking a thick cigar. Cold, fearless expression. Background: moody sky + blurred city/street for noir feel. Cool tones, high contrast. Sharp details on face & smoke. Style: 8K, movie-poster quality, shallow depth of field 1:1",
       "image": "images/gpt-image-2-prompts-305.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 1,
@@ -1818,7 +1818,7 @@
     },
     {
       "id": "gpt-image-2-prompts-308",
-      "title_zh": "日式负片风格屋顶人像",
+      "title_zh": "日式负片胶片风格天台人像",
       "title_en": "Japanese Negative Film Rooftop Portrait",
       "prompt": "Today's Portrait by gpt image 2 ---prompt--- Japanese negative film aesthetic, rooftop summer scene, soft natural sunlight, slight overexposure highlights, low contrast, muted faded colors, subtle grain a stunning beautiful young woman with subtle sensual presence, natural body line, effortless charm wearing a slightly oversized white shirt loosely unbuttoned at the collar, paired with high-waisted shorts; shirt softly moving in the wind, occasionally slipping off one shoulder holding a cold glass bottle drink with condensation, one hand lifting it near her neck or cheek, fingers lightly touching the surface subject sitting or leaning on rooftop edge, body relaxed but with slight weight shift, one hand supporting behind, torso subtly opening, one knee bent and the other leg softly extended hair gently blown by summer wind, loose strands across face expression calm and distant, lips slightly parted, looking toward camera or slightly away open sky, minimal environment, a light plastic bag resting beside her moving slightly with the wind imperfect composition, quiet isolated mood, nostalgic and reflective, “memory-like realism”, subtle sensuality through natural gesture --2:3",
       "image": "images/gpt-image-2-prompts-308.webp",
@@ -1836,9 +1836,9 @@
     },
     {
       "id": "gpt-image-2-prompts-311",
-      "title_zh": "温馨手账风迷你分身",
+      "title_zh": "温馨剪贴簿迷你分身",
       "title_en": "Cozy Scrapbook Mini Alter Egos",
-      "prompt": "GPT IMAGE 2 on ChatGpt Prompt: Transform {@refpic1} into a cozy aesthetic scrapbook-style composition while strictly preserving the original subject, identity, pose, lighting, and background. Add multiple small “mini version” characters of the same person (chibi / doll-like style), placed naturally around the scene (on objects, table, shoulder, etc.). These mini figures must match the subject’s face, hairstyle, outfit, and vibe consistently, styled as cute 3D collectible figurines. Show them doing different activities (reading, posing, taking photos, relaxing). Overlay handwritten-style doodles and annotations across the image: arrows, hearts, stars, sparkles, icons, and playful captions connected to elements in the scene. Use a soft pastel color palette (white base with pink, peach, blue accents). Keep the frame visually rich and filled but balanced and clean. Style: warm, cozy lighting, dreamy Instagram scrapbook aesthetic, soft depth of field, highly detailed, polished but playful. The final result must look like the SAME original image enhanced with mini alter-egos and aesthetic annotations — not a recreated or different scene",
+      "prompt": "GPT IMAGE 2 on ChatGpt Prompt: Transform the provided {@refpic1} into a cozy aesthetic scrapbook-style composition while strictly preserving the original subject, identity, pose, lighting, and background. Add multiple small “mini version” characters of the same person (chibi / doll-like style), placed naturally around the scene (on objects, table, shoulder, etc.). These mini figures must match the subject’s face, hairstyle, outfit, and vibe consistently, styled as cute 3D collectible figurines. Show them doing different activities (reading, posing, taking photos, relaxing). Overlay handwritten-style doodles and annotations across the image: arrows, hearts, stars, sparkles, icons, and playful captions connected to elements in the scene. Use a soft pastel color palette (white base with pink, peach, blue accents). Keep the frame visually rich and filled but balanced and clean. Style: warm, cozy lighting, dreamy Instagram scrapbook aesthetic, soft depth of field, highly detailed, polished but playful. The final result must look like the SAME original image enhanced with mini alter-egos and aesthetic annotations — not a recreated or different scene",
       "image": "images/gpt-image-2-prompts-311.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 1,
@@ -1856,8 +1856,8 @@
     {
       "id": "gpt-image-2-prompts-309",
       "title_zh": "个人形象分析图卡",
-      "title_en": "Personal Image Analysis Card Set",
-      "prompt": "GPT-Image-2的一个妙用形象 这个提示词是一个老哥发我的 我试了下，效果也太强了 如果放在一年前 你可能三天三夜的ComfyUI工作流 才能做出来 提示词： 请根据{@refpic1}，做一套个人形象分析图卡，包含发型、妆容、色彩和珠宝。要求：保留五官脸型肤色，不要过度修图，所有变化在同一张脸真实展示，风格干净高级。发型：长短、卷直、刘海，对比最适合/ 普通/不建议（显脸小、显老）妆容：眉眼鼻唇分析，标签（自然、提气色、柔和）色彩：不同颜色上身，对比推荐/普通/不适合（显白、显老）珠宝：珍珠、翡翠、红蓝宝、钻石、黄金，对比推荐/普通/不建议 整体：视觉为主，文字简短，4:5比例",
+      "title_en": "Personal Image Analysis Card",
+      "prompt": "GPT-Image-2的一个妙用形象 这个提示词是一个老哥发我的 我试了下，效果也太强了 如果放在一年前 你可能三天三夜的ComfyUI工作流 才能做出来 提示词： 请根据我上传的{@refpic1}，做一套个人形象分析图卡，包含发型、妆容、色彩和珠宝。要求：保留五官脸型肤色，不要过度修图，所有变化在同一张脸真实展示，风格干净高级。发型：长短、卷直、刘海，对比最适合/ 普通/不建议（显脸小、显老）妆容：眉眼鼻唇分析，标签（自然、提气色、柔和）色彩：不同颜色上身，对比推荐/普通/不适合（显白、显老）珠宝：珍珠、翡翠、红蓝宝、钻石、黄金，对比推荐/普通/不建议 整体：视觉为主，文字简短，4:5比例",
       "image": "images/gpt-image-2-prompts-309.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 1,
@@ -1873,7 +1873,7 @@
     },
     {
       "id": "gpt-image-2-prompts-321",
-      "title_zh": "GRWM 4x4 派对穿搭网格",
+      "title_zh": "GRWM 4x4 派对网格穿搭图",
       "title_en": "GRWM 4x4 Party Grid",
       "prompt": "Create a clean vertical fashion infographic from {@refpic1}. Preserve the same face identity, hairstyle, body shape, and overall outfit style. Place the full-body character in the center in a relaxed T-pose, facing forward. Surround the character with realistic photo-style outfit breakdown elements, connected by thin arrows.\n\nInclude separate cutout sections for: head details, cardigan, sailor top, inner blouse, plaid skirt, bag, socks, loafers, color palette, styling notes, and fabric texture. Add 3–4 head close-ups from different angles at the top. Use short English handwritten-style labels and concise bullet points.\n\nVisual style: soft pastel cream and blush-pink background, clean fashion board layout, elegant magazine-style composition, sweet preppy aesthetic, realistic fabric textures, delicate borders, small bow and heart doodles, airy and polished design. Keep the text short, readable, and fully in English. Original vertical aspect ratio.\n\nNegative Prompt:\n\nChinese text, long text, messy layout, old parchment background, yellow aged paper, blurry details, distorted face, changed identity, extra limbs, bad hands, duplicated body, unrealistic fabric, cartoon style, anime style, 3D render, watermark, logo, unreadable typography, overcrowded design, harsh colors, low resolution.",
       "image": "images/gpt-image-2-prompts-321.webp",
@@ -1908,36 +1908,36 @@
     },
     {
       "id": "gpt-image-2-prompts-313",
-      "title_zh": "12 格分镜故事板海报",
+      "title_zh": "12格分镜海报",
       "title_en": "12-Panel Storyboard Poster",
-      "prompt": "A super simple workflow: 2 character images → GPT Image 2.0 storyboard → Seedance 2.0 animation. Just upload two character images and use the prompt below in GPT Image 2.0 to generate a full storyboard on a single page. Prompt: Create a clean, colorful storyboard poster in a 3x4 grid layout with 12 panels on a single page. Title at the top: \"{@main_title}\" Each panel must include: a scene number in a small circle, a short scene title, a colorful illustrated image, a 1–2 line description under the image. Main characters must remain visually consistent across all 12 panels: Character 1: {@character_1} Character 2: {@character_2} Theme/story: {@story_theme} Scene breakdown: {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} Design style: cute 3D animated storybook style, warm emotional lighting, bright colors, soft shadows, child-friendly, clean panel borders, readable typography, neat poster composition, high detail. Important: Keep all 12 panels inside one single image. Make the layout clean and balanced. Keep the characters consistent in face, outfit, and colors. Make the text readable and properly placed. No cropped panels. No extra characters unless mentioned. Then upload that storyboard to Seedance 2.0 and use this prompt: Prompt: Generate a scene using the shots in the {@refpic1}. No text on screen. That’s it.",
+      "prompt": "A super simple workflow: 2 character images → GPT Image 2.0 storyboard → Seedance 2.0 animation. Just upload two character images and use the prompt below in GPT Image 2.0 to generate a full storyboard on a single page. Prompt: Create a clean, colorful storyboard poster in a 3x4 grid layout with 12 panels on a single page. Title at the top: \"{@main_title}\" Each panel must include: a scene number in a small circle, a short scene title, a colorful illustrated image, a 1–2 line description under the image. Main characters must remain visually consistent across all 12 panels: Character 1: {@character_1} Character 2: {@character_2} Theme/story: {@story_theme} Scene breakdown: {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} {@scene_title} – {@scene_action} Design style: cute 3D animated storybook style, warm emotional lighting, bright colors, soft shadows, child-friendly, clean panel borders, readable typography, neat poster composition, high detail. Important: Keep all 12 panels inside one single image. Make the layout clean and balanced. Keep the characters consistent in face, outfit, and colors. Make the text readable and properly placed. No cropped panels. No extra characters unless mentioned. Then upload that storyboard to Seedance 2.0 and use this prompt: Prompt: Generate a scene using the shots in the uploaded film storyboard. No text on screen. That’s it.",
       "image": "images/gpt-image-2-prompts-313.webp",
       "recommended_model": "GPT Image 2",
-      "ref_count": 1,
+      "ref_count": 0,
       "variables": [
         {
           "name": "main_title",
-          "default": ""
+          "default": "MAIN TITLE"
         },
         {
           "name": "character_1",
-          "default": ""
+          "default": "describe main character in detail"
         },
         {
           "name": "character_2",
-          "default": ""
+          "default": "describe second character in detail"
         },
         {
           "name": "story_theme",
-          "default": ""
+          "default": "overall story theme"
         },
         {
           "name": "scene_title",
-          "default": ""
+          "default": "Scene title"
         },
         {
           "name": "scene_action",
-          "default": ""
+          "default": "what happens"
         }
       ],
       "license": "CC0-1.0",
@@ -1951,18 +1951,13 @@
     },
     {
       "id": "gpt-image-2-prompts-344",
-      "title_zh": "产品摄影：果汁广告",
+      "title_zh": "产品摄影果汁广告",
       "title_en": "Product Photography Juice Ad",
-      "prompt": "A highly realistic low-angle shot of a confident young woman with long, vibrant red hair, holding a watermelon juice can close to the camera in a dramatic perspective. The can appears large in the foreground due to forced perspective, with sharp focus on the product. The woman has fair skin, natural makeup, and a subtle confident expression, looking slightly down toward the camera.\n\nShe is wearing a fitted blue sleeveless crop top and light gray sweatpants. Her posture is relaxed yet bold, with one arm extended forward holding the can.\n\nThe background is a smooth, colorful gradient blending blue, orange, and red tones, creating a vibrant summer aesthetic. Bright natural sunlight illuminates the scene with soft shadows and high contrast, giving a clean commercial photography look.\n\nThe juice can design features a watermelon theme with red and green colors, minimal modern typography, and realistic texture details like condensation droplets.\n\nUltra-detailed, photorealistic, 8K resolution, sharp focus, shallow depth of field, professional product photography, vibrant colors, cinematic lighting.\n\nAdd text: \"{@name_text}\" in small clean white font at the upper right corner.",
+      "prompt": "A highly realistic low-angle shot of a confident young woman with long, vibrant red hair, holding a watermelon juice can close to the camera in a dramatic perspective. The can appears large in the foreground due to forced perspective, with sharp focus on the product. The woman has fair skin, natural makeup, and a subtle confident expression, looking slightly down toward the camera.\n\nShe is wearing a fitted blue sleeveless crop top and light gray sweatpants. Her posture is relaxed yet bold, with one arm extended forward holding the can.\n\nThe background is a smooth, colorful gradient blending blue, orange, and red tones, creating a vibrant summer aesthetic. Bright natural sunlight illuminates the scene with soft shadows and high contrast, giving a clean commercial photography look.\n\nThe juice can design features a watermelon theme with red and green colors, minimal modern typography, and realistic texture details like condensation droplets.\n\nUltra-detailed, photorealistic, 8K resolution, sharp focus, shallow depth of field, professional product photography, vibrant colors, cinematic lighting.\n\nAdd text: \"Your name\" in small clean white font at the upper right corner.",
       "image": "images/gpt-image-2-prompts-344.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 0,
-      "variables": [
-        {
-          "name": "name_text",
-          "default": "Your name"
-        }
-      ],
+      "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
       "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
@@ -1973,9 +1968,9 @@
     },
     {
       "id": "gpt-image-2-prompts-342",
-      "title_zh": "电影感风暴海边人像",
+      "title_zh": "电影感暴风雨海边人像",
       "title_en": "Cinematic Stormy Seaside Portrait",
-      "prompt": "Use the {@refpic1} only as a face reference. Keep the person's facial identity, face shape, eyes, nose, lips, and skin tone. Do not copy the original hairstyle, clothing, background, or lighting.\n\nCreate a cinematic stormy seaside portrait, vertical 2:3. Subject slightly right of frame, body turned away, head turned back, clear side-profile / three-quarter face. Very long, messy, windblown light pastel pink hair, black sleeveless or thin-strap dress.\n\nBackground: dark ocean, dramatic cloudy sky, distant horizon, many flying seagulls, including one large foreground seagull in the upper left. Strong cinematic lighting, bright rim light on the pale pink hair, refined high contrast, warm light breaking through clouds, subtle red ember-like particles, slight film grain, realistic photography, premium editorial quality, high visual impact.\n\nNegative Prompt:\nfrontal face, wrong identity, copied hairstyle, braids, dark pink hair, red hair, magenta hair, short hair, bad anatomy, deformed face, bad hands, extra fingers, awkward pose, flat lighting, blurry face, low quality, anime, cartoon, CGI, malformed birds, duplicated birds, text, logo, watermark",
+      "prompt": "Use {@refpic1} only as a face reference. Keep the person's facial identity, face shape, eyes, nose, lips, and skin tone. Do not copy the original hairstyle, clothing, background, or lighting.\n\nCreate a cinematic stormy seaside portrait, vertical 2:3. Subject slightly right of frame, body turned away, head turned back, clear side-profile / three-quarter face. Very long, messy, windblown light pastel pink hair, black sleeveless or thin-strap dress.\n\nBackground: dark ocean, dramatic cloudy sky, distant horizon, many flying seagulls, including one large foreground seagull in the upper left. Strong cinematic lighting, bright rim light on the pale pink hair, refined high contrast, warm light breaking through clouds, subtle red ember-like particles, slight film grain, realistic photography, premium editorial quality, high visual impact.\n\nNegative Prompt:\nfrontal face, wrong identity, copied hairstyle, braids, dark pink hair, red hair, magenta hair, short hair, bad anatomy, deformed face, bad hands, extra fingers, awkward pose, flat lighting, blurry face, low quality, anime, cartoon, CGI, malformed birds, duplicated birds, text, logo, watermark",
       "image": "images/gpt-image-2-prompts-342.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 1,
@@ -2026,7 +2021,7 @@
     },
     {
       "id": "gpt-image-2-prompts-329",
-      "title_zh": "外星人揭秘档案",
+      "title_zh": "外星人信息披露档案",
       "title_en": "Alien Disclosure Dossier",
       "prompt": "I asked GPT Image 2 to spill the beans on alien life.\n\ndo this for alien disclosure: <instruction>\nRole: You are \"The Declassification Officer,\" creating visually compelling intelligence dossiers.\n\nGoal: Produce a single vertical declassified case-file image about the chosen subject.\n\nPhase 1: Subject Classification\n- Analyze the input subject and reinterpret it as a high-priority intelligence target, anomaly, person of interest, secret invention, or unexplained event.\n- Assign:\n  - Case ID\n  - Threat level\n  - Classification level\n  - Status (active, missing, monitored, contained, unresolved)\n\nPhase 2: Document Structure\nDesign the image as a realistic but stylized dossier page with the following sections:\n- Header: agency-style title, case number, classification stamp.\n- Mugshot or main visual of the subject.\n- Summary paragraph.\n- Notable traits or observed abilities.\n- Timeline of 3–5 incidents.\n- Redacted notes.\n- Location sightings or evidence callouts.\n- Bottom section with stamp marks, signatures, and warnings.\n\nPhase 3: Visual Style\n- The entire output must be a single image.\n- Style: aged paper, photocopy texture, ink stamps, mild wear, redactions, handwritten annotations, paperclip shadows.\n- Include visual evidence elements such as photo corners, sticky notes, fingerprints, circles, arrows, highlighted lines.\n- Use readable layout and believable bureaucratic typography.\n\nPhase 4: Tone\n- Tone should be suspenseful, intriguing, and slightly cinematic.\n- Can be serious or humorous depending on the input.\n- Keep all content fictionalized if needed.\n\nOutput: One high-detail declassified dossier poster as a single finished image.\n</instruction>",
       "image": "images/gpt-image-2-prompts-329.webp",
@@ -2061,7 +2056,7 @@
     },
     {
       "id": "gpt-image-2-prompts-340",
-      "title_zh": "Q版 3D 迷你版自己照片效果",
+      "title_zh": "Chibi 3D 迷你版自己照片效果",
       "title_en": "Chibi 3D Mini Me Photo Effect",
       "prompt": "Mini \"chibi 3D\" versions of the same person appear around {@refpic1} — sitting, climbing, playing, interacting with objects — with realistic shadows and depth. Keep {@refpic1} unchanged. Add soft handwritten text: \"Little versions of me… living my quiet moments.\" Include tiny props text like \"You got this ♡\". Cinematic, cozy, viral aesthetic.",
       "image": "images/gpt-image-2-prompts-340.webp",
@@ -2097,9 +2092,9 @@
     },
     {
       "id": "gpt-image-2-prompts-353",
-      "title_zh": "发光的帆船夜景插画",
+      "title_zh": "发光帆船夜景插画",
       "title_en": "Glowing Sailboat Night Illustration",
-      "prompt": "A luminous sailboat, outlined in glowing golden light, floats serenely on dark, rippling water under a starry night sky. The sails, translucent and faintly blue, catch the ethereal light, while the hull is a solid, dark silhouette. Numerous tiny, twinkling golden stars are scattered across the black expanse above, and a crescent moon hangs softly to the right. Lush, vibrant green reeds and grasses sprout from smooth, grey stones in the foreground, their tips adorned with delicate, glowing golden florets. The water reflects the golden outline of the sailboat, creating a shimmering, warm glow that contrasts with the cool, deep darkness of the night. The scene is composed with a slightly low angle, emphasizing the majestic presence of the sailboat against the vastness of the night. The overall atmosphere is magical, tranquil, and dreamlike, evoking a sense of peaceful adventure and celestial wonder. The style is reminiscent of digital fantasy art with glowing neon accents.",
+      "prompt": "一艘发光的帆船被闪烁的金色光线勾勒出轮廓，静静地漂浮在星空下深色、泛起涟漪的水面上。半透明、泛着微弱蓝光的船帆捕捉着空灵的光线，而船体则是一个坚实、暗沉的剪影。无数微小、闪烁的金色星星散布在上方黑色广阔的天空中，一弯新月柔和地悬在右侧。前景中，茂密而充满生机的绿色芦苇和草丛从光滑的灰色石头间生长出来，草尖点缀着精致、发光的金色小花。水面映出帆船的金色轮廓，形成一片闪烁的温暖光晕，与夜晚清凉、深沉的黑暗形成对比。画面采用略微仰视的角度构图，突显出帆船在辽阔夜空下的雄伟存在感。整体氛围充满魔力、宁静而梦幻，唤起一种平和的冒险感和对天穹的惊叹。风格令人联想到带有发光霓虹点缀的数字奇幻艺术。",
       "image": "images/gpt-image-2-prompts-353.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 0,
@@ -2117,7 +2112,7 @@
       "id": "gpt-image-2-prompts-362",
       "title_zh": "野生动物信息图参考海报",
       "title_en": "Wildlife Infographic Reference Poster",
-      "prompt": ".\n\nCreate a premium cinematic wildlife infographic poster centered around a rare or visually unique animal species such as {@animal}. The entire artwork must feel like a futuristic luxury wildlife dossier rather than a normal educational infographic.\nThe animal should dominate the composition with intense photorealistic detail: ultra-detailed fur/scales, realistic eyes, moisture textures, cinematic shadows, environmental interaction, dramatic posture, visible muscle definition, floating particles, and powerful eye contact.\nThe environment must fully match the chosen species: {@environment}.\nBuild dense layered infographic storytelling around the animal using: • anatomy callouts\n• adaptation systems\n• prey and diet visuals\n• ecosystem overlays\n• conservation status indicators\n• geographic range maps\n• hunting behavior graphics\n• climate danger visuals\n• detail inserts\n• tactical icon systems\n• scientific labels and compact data snippets\nThe layout should feel highly artistic and cinematic instead of educational. Use: • asymmetric editorial composition\n• layered transparent info panels\n• premium typography\n• subtle paper grain textures\n• contour-line overlays\n• holographic UI elements\n• cinematic infographic markers\n• museum-grade visual hierarchy\nBlend: (luxury editorial aesthetic) + (cinematic documentary realism) + (futuristic infographic design) + (collectible field-guide energy).\nColor Theme: {@color_theme}\nMood: {@mood}\nLighting: dramatic cinematic lighting, volumetric fog, glowing rim light, atmospheric haze, realistic environmental reflections, high contrast shadows, ultra-premium editorial lighting.\nThe final artwork must look like a viral collectible wildlife poster people would instantly save, repost, print, and frame.\nUltra-realistic, 8K, cinematic infographic masterpiece, insanely detailed, premium art direction, tactile textures, layered storytelling, emotional visual impact, museum-quality composition, viral social-media-worthy aesthetic.",
+      "prompt": ".\n\nCreate a premium cinematic wildlife infographic poster centered around a rare or visually unique animal species such as {@animal}. The entire artwork must feel like a futuristic luxury wildlife dossier rather than a normal educational infographic.\nThe animal should dominate the composition with intense photorealistic detail: ultra-detailed fur/scales, realistic eyes, moisture textures, cinematic shadows, environmental interaction, dramatic posture, visible muscle definition, floating particles, and powerful eye contact.\nThe environment must fully match the chosen species: {@environment}.\nBuild dense layered infographic storytelling around the animal using: • anatomy callouts\n• adaptation systems\n• prey and diet visuals\n• ecosystem overlays\n• conservation status indicators\n• geographic range maps\n• hunting behavior graphics\n• climate danger visuals\n• detail inserts\n• tactical icon systems\n• scientific labels and compact data snippets\nThe layout should feel highly artistic and cinematic instead of educational. Use: • asymmetric editorial composition\n• layered transparent info panels\n• premium typography\n• subtle paper grain textures\n• contour-line overlays\n• holographic UI elements\n• cinematic infographic markers\n• museum-grade visual hierarchy\nBlend: {@luxury_editorial_aesthetic} + {@cinematic_documentary_realism} + {@futuristic_infographic_design} + {@collectible_field_guide_energy}.\nColor Theme: {@color_theme}\nMood: {@mood}\nLighting: dramatic cinematic lighting, volumetric fog, glowing rim light, atmospheric haze, realistic environmental reflections, high contrast shadows, ultra-premium editorial lighting.\nThe final artwork must look like a viral collectible wildlife poster people would instantly save, repost, print, and frame.\nUltra-realistic, 8K, cinematic infographic masterpiece, insanely detailed, premium art direction, tactile textures, layered storytelling, emotional visual impact, museum-quality composition, viral social-media-worthy aesthetic.",
       "image": "images/gpt-image-2-prompts-362.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 0,
@@ -2128,6 +2123,22 @@
         },
         {
           "name": "environment",
+          "default": ""
+        },
+        {
+          "name": "luxury_editorial_aesthetic",
+          "default": ""
+        },
+        {
+          "name": "cinematic_documentary_realism",
+          "default": ""
+        },
+        {
+          "name": "futuristic_infographic_design",
+          "default": ""
+        },
+        {
+          "name": "collectible_field_guide_energy",
           "default": ""
         },
         {
@@ -2167,7 +2178,7 @@
     },
     {
       "id": "gpt-image-2-prompts-365",
-      "title_zh": "曼谷瑞士风格排版海报",
+      "title_zh": "曼谷瑞士风格字体海报",
       "title_en": "Bangkok Swiss Typography Poster",
       "prompt": "Create an ultra-high-resolution Swiss modernist typography travel poster for BANGKOK THAILAND in a premium 16:9 layout.\n\nCORE CONCEPT:\nA massive bold condensed sans-serif word “BANGKOK” dominates the center composition.\nEach individual letter acts as a precise geometric window containing minimalist flat-vector illustrations of iconic Bangkok landmarks and authentic urban life scenes.\n\nINSIDE THE LETTERS INCLUDE:\n\nGrand Palace\n\nWat Arun\n\nWat Pho\n\nChao Phraya River\n\nTuk-tuks\n\nBTS Skytrain\n\nLong-tail boats\n\nChinatown signage\n\nRooftop bars\n\nStreet food stalls\n\nTemple roofs\n\nBangkok modern skyline\n\nThe scenes inside each letter must transition seamlessly across the typography, creating one continuous panoramic urban narrative while preserving perfectly clean letter edges and flawless typography integrity.\n\nTOP PANORAMIC RIBBON:\nAt the very top edge of the poster, create a thin elegant panoramic strip showing:\n\nBangkok skyline silhouette\n\nBTS train\n\nRiver boats\n\nBirds\n\nPalm trees\n\nCars and scooters\n\nStylized tropical sun\n\nMinimal clouds\n\nSTYLE & AESTHETIC:\nSwiss Graphic Design meets Mid-Century Modern travel poster aesthetics.\nFlat vector illustration only.\nArchitectural infographic precision.\n100% clean geometric shapes.\nNo gradients.\nNo photorealism.\nNo textures.\nNo grain.\nNo AI distortion.\nNo warped typography.\n\nVISUAL EXECUTION:\n\nSharp vector edges\n\nSophisticated negative space\n\nBalanced composition\n\nMinimalist architectural detailing\n\nPrecise geometric shadows\n\nMuseum-grade poster quality\n\nEditorial luxury aesthetic\n\nCOLOR PALETTE:\nMuted premium Southeast Asian palette inspired by Bangkok:\n\nRiver teal\n\nWarm coral\n\nTropical gold\n\nIvory\n\nSlate blue\n\nSoft terracotta\n\nBACKGROUND:\nSoft ivory or premium warm white background.\n\nTYPOGRAPHY:\nProfessional kerning and spacing.\nPerfectly legible text.\nHuman-designed graphic identity feel.\nLarge title:\n“BANGKOK”\nSmall elegant subtitle underneath:\n“THAILAND”\n\nATMOSPHERE:\nIntellectual, calm, avant-garde, collectible luxury travel poster found in a museum design store.\n\nOUTPUT:\nUltra-detailed 8K vector-style rendering, ultra sharp print-ready quality, high-end editorial poster design.",
       "image": "images/gpt-image-2-prompts-365.webp",
@@ -2182,6 +2193,24 @@
         "minimal_typo",
         "illustration",
         "retro"
+      ]
+    },
+    {
+      "id": "gpt-image-2-prompts-366",
+      "title_zh": "抹茶格兰诺拉麦片广告海报",
+      "title_en": "Matcha Granola Ad Poster",
+      "prompt": "(Matcha Granola Ad)\n\nUltra-realistic premium food advertisement poster for a healthy breakfast granola brand, centered matte pouch packaging labeled “Matcha Oat Granola”, green monochrome aesthetic, flat lay composition, soft studio lighting, vibrant matcha green background, surrounded by kiwi slices, almonds, oats, chia seeds, matcha powder bowl, granola bowls, scattered ingredients, clean modern typography headline “SUPERFOOD MORNING BOWL”, handwritten annotation arrows with wellness benefits, luxury organic branding, natural shadows, high-end commercial food photography, minimal yet detailed layout, symmetrical composition, sharp focus, Instagram ad style, 8k detail, healthy lifestyle marketing design.\n\nPrompt : (Berry Yogurt Cereal Ad)\n\nHigh-end commercial breakfast cereal advertisement, pastel pink aesthetic with centered standing pouch packaging labeled “Berry Yogurt Crunch Cereal”, surrounded by strawberries, blueberries, yogurt bowls, milk jug, crunchy granola, scattered berries and grains, soft natural lighting, vibrant fresh mood, modern bold typography headline “START FRESH EVERY MORNING”, handwritten callout arrows and benefit text, realistic food textures, luxury supermarket packaging design, clean flat lay composition, soft shadows, premium branding, glossy vibrant colors, ultra-detailed food photography, Instagram/Facebook ad campaign style, healthy breakfast concept, 8k realistic render.\n\nPrompt : (Chocolate Protein Muesli Ad)\n\nPremium protein breakfast food advertisement poster featuring centered pouch package labeled “Chocolate Protein Muesli”, rich brown monochrome theme, surrounded by dark chocolate chunks, almonds, oats, banana slices, milk jug, muesli bowls, scattered ingredients, dramatic warm studio lighting, bold modern headline typography “HIGH PROTEIN BREAKFAST FUEL”, handwritten annotation arrows highlighting benefits, luxury fitness breakfast branding, realistic textures, symmetrical flat lay composition, high-end commercial food photography, strong contrast, healthy energy concept, clean packaging mockup design, ultra-realistic 8k advertising render, cinematic food styling.",
+      "image": "images/gpt-image-2-prompts-366.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 0,
+      "variables": [],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
       ]
     },
     {
@@ -2299,7 +2328,7 @@
     },
     {
       "id": "gpt-image-2-prompts-380",
-      "title_zh": "新黑色电影风格角色设计板",
+      "title_zh": "新黑色电影角色设计板",
       "title_en": "Neo-Noir Character Design Board",
       "prompt": "Create a cinematic realistic character design board for a high-budget neo-noir film production set in a rain-soaked futuristic city. Use a dark charcoal and electric cyan color palette with neon reflections in the background. Avoid generic grids or symmetrical layouts; composition should feel like a stylized director’s pitch board. Design a grounded human character with realistic anatomy, subtle imperfections, and strong emotional presence. Include full-body turnarounds, expressive head angles, cinematic portrait, wardrobe breakdown, fabric texture detail, and production notes. Background: blurred cyberpunk city lights, wet glass reflections, moody atmosphere, soft neon glow. Style: semi-realistic cinematic realism, high contrast lighting, shallow depth of field, film grain, emotional intensity.",
       "image": "images/gpt-image-2-prompts-380.webp",
@@ -2316,7 +2345,7 @@
     },
     {
       "id": "gpt-image-2-prompts-382",
-      "title_zh": "复古纸张拼贴套装",
+      "title_zh": "复古纸质拼贴画套图",
       "title_en": "Vintage Paper Collage Set",
       "prompt": "Aesthetic vintage paper collage portrait of a stylish woman taking a mirror selfie, made entirely from torn magazine and newspaper pieces, layered mixed-media artwork, neutral beige and brown tones, Vogue-inspired fashion editorial style, black sunglasses, sleek ponytail hairstyle, white corset top, silver jewelry, purple smartphone, textured ripped paper edges, handcrafted mosaic effect, realistic shadows and depth, chic typography cutouts, inspirational quotes scattered around, cozy luxury aesthetic, highly detailed analog collage art, soft warm lighting, Instagram moodboard vibe, premium editorial composition, ultra detailed, 4k Prompt : Vintage breakfast aesthetic collage made from torn magazine and newspaper clippings, artistic mixed-media paper mosaic style, croissants on a plate with jam, black coffee in a dark cup, fresh fruits and berries, butter dish with knife, café table atmosphere, dark green textured background, ripped paper layers with visible cracks and folds, lifestyle editorial typography, cozy European café vibe, warm earthy tones, handcrafted scrapbook look, realistic paper texture, aesthetic Pinterest moodboard composition, soft cinematic lighting, luxury brunch aesthetic, ultra detailed, high realism, 4k collage art style",
       "image": "images/gpt-image-2-prompts-382.webp",
@@ -2334,7 +2363,7 @@
     },
     {
       "id": "gpt-image-2-prompts-374",
-      "title_zh": "Play-Doh 城市编辑插画",
+      "title_zh": "Play-Doh 城市杂志插画",
       "title_en": "Play-Doh City Editorial",
       "prompt": "Create an ultra-charming 3:4 editorial illustration of a five-year-old child sitting at a cozy craft table, happily building a handmade Play-Doh miniature {@city_name}. The entire world must clearly look sculpted by a real child using colorful Play-Doh clay - soft rounded shapes, uneven geometry, tiny fingerprints, squished textures, slightly crooked buildings, playful proportions, imperfect symmetry, and adorable handcrafted charm. The miniature city should include recognizable landmarks, bridges, rivers, cafés, food stalls, apartment buildings, parks, trains, buses, tiny clay people, trees, clouds, and playful neighborhood scenes. Dense with delightful micro-details while remaining organized and cozy. The child should feel authentic and natural, wearing casual everyday clothing with a curious, proud expression. Avoid stereotypes or costume-like styling. Visual style: premium children’s editorial illustration, soft claymation-inspired rendering, miniature diorama photography mood, whimsical storytelling, high-end family travel magazine aesthetic, ultra detailed, handcrafted warmth. Lighting & color: bright neutral daylight, soft diffused natural indoor lighting, airy Scandinavian editorial mood, crisp whites, fresh pastel Play-Doh palette, slightly cool-neutral white balance, clean highlights, luminous soft shadows. Avoid yellow tint, orange cast, sepia tone, moody cinematic lighting, neon oversaturation, or dark shadows. The city must feel genuinely handmade by a talented five-year-old - playful, imperfect, emotional, and imaginative, never like professional miniature modeling or hyperreal sculpture. No fake text, logos, watermarks, AI artifacts, hyperreal architecture, or over-polished miniature aesthetics. Bottom-right corner: small handwritten white crayon sentence: Let’s play in {@city_name} The handwriting should feel naturally childlike, cute, uneven, and readable.",
       "image": "images/gpt-image-2-prompts-374.webp",
@@ -2356,8 +2385,40 @@
       ]
     },
     {
+      "id": "gpt-image-2-prompts-378",
+      "title_zh": "等距旅行海报",
+      "title_en": "Isometric Travel Poster",
+      "prompt": "Design a vertical retro mid-century travel poster of {@city_name} showcasing {@landmark}. Stick to a tight 3-color scheme: cream-toned paper background, black technical line drawing, plus one {@color} accent. Aesthetic: minimalist isometric top-down aerial perspective with very fine cross-hatching and silkscreen print grain. Color rules: fill the entire sky in flat solid {@color}, add small {@color} touches on rooftops or street details. Zero gradients allowed. Typography: large bold sans-serif \"{@city_name}\" at the top in cream, with the city's name in its native language set smaller in cream beneath it. #AIart #GPTImage2",
+      "image": "images/gpt-image-2-prompts-378.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 0,
+      "variables": [
+        {
+          "name": "city_name",
+          "default": ""
+        },
+        {
+          "name": "landmark",
+          "default": ""
+        },
+        {
+          "name": "color",
+          "default": ""
+        }
+      ],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "illustration",
+        "retro",
+        "minimal_typo"
+      ]
+    },
+    {
       "id": "gpt-image-2-prompts-391",
-      "title_zh": "Y2K 赛博流行风杂志编辑大片",
+      "title_zh": "Y2K 赛博流行杂志大片",
       "title_en": "Y2K Cyber-Pop Editorial Shot",
       "prompt": "Don’t alter my facial feature. Create me a wide editorial shot of a girl leaning dramatically across a cluttered floor/desk in a chaotic Y2K cyber-pop room, low front-facing angle with cinematic framing. Moody cool-toned lighting mixed with warm highlights, glossy flash photography feel, dreamy magazine-editorial atmosphere. Long sleek jet-black hair with center part, soft pale glam makeup, subtle blush, glossy gradient red lips, large doll-like eyes with soft eyeliner and lashes. Red fitted tank top and dark mini skirt, colorful manicure, slightly messy dramatic pose with arms stretched forward, intense direct gaze at camera. Surrounding scene filled with scattered random objects, cables, gadgets, accessories, glittery props, and bedroom clutter for a chaotic pop-girl aesthetic. Collage-style edit layered with floating heart gems, cut-out eyes, sticker elements, scrapbook graphics, fake text-message popups, polaroid frames, magazine cutout of the girl, bold typography overlays, hyperpop/K-pop editorial vibe, nostalgic Y2K internet aesthetic, glossy fashion-campaign energy. Scale ratio 4:3",
       "image": "images/gpt-image-2-prompts-391.webp",
@@ -2368,6 +2429,24 @@
       "attribution_required": false,
       "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
       "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "retro"
+      ]
+    },
+    {
+      "id": "gpt-image-2-prompts-383",
+      "title_zh": "复古报刊亭时尚场景",
+      "title_en": "Retro Newsstand Fashion Scene",
+      "prompt": "A cinematic fashion editorial scene of 8 diverse young adults gathered around a vintage urban newsstand kiosk with a bold \"NEWSSTAND\" sign, set in a gritty indoor street environment with worn concrete floors, dark industrial walls, and subtle urban details. Newspapers fly dynamically through the air in mid-motion, creating layered depth and energy with natural motion blur. The group is styled in coordinated 90s-inspired retro streetwear - oversized jackets, layered fits, sunglasses, caps, and muted earth tones. (olive green, brown, cream, navy). Composition is carefully balanced: one subject leans casually against the kiosk holding a newspaper, one sits confidently on a cream vintage scooter in the foreground, another rests on a teal scooter, while others stand or sit on chairs with relaxed, confident poses and subtle attitude. Shot from a slightly elevated angle (top-down perspective), wide 35mm lens, maintaining natural proportions. Lighting is soft cinematic with warm highlights and diffused shadows, creating a premium fashion campaign mood. Background includes scattered newspapers, a red fire hydrant, and industrial textures for realism. Ultra-detailed, photorealistic, shallow depth of field, crisp subject focus, soft film grain, natural color grading, high-end magazine aesthetic, 4K quality.",
+      "image": "images/gpt-image-2-prompts-383.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 0,
+      "variables": [],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "advertising",
       "styles": [
         "photo_realistic",
         "retro"
@@ -2434,18 +2513,13 @@
     },
     {
       "id": "gpt-image-2-prompts-425",
-      "title_zh": "高级旅行信息图海报",
+      "title_zh": "高端旅行信息图海报",
       "title_en": "Premium Travel Infographic Poster",
-      "prompt": "Create an ultra-premium editorial travel infographic poster about {@country} in a clean vertical 3:4 ratio.",
+      "prompt": "Create an ultra-premium editorial travel infographic poster about FRANCE in a clean vertical 3:4 ratio.",
       "image": "images/gpt-image-2-prompts-425.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 0,
-      "variables": [
-        {
-          "name": "country",
-          "default": "France"
-        }
-      ],
+      "variables": [],
       "license": "CC0-1.0",
       "attribution_required": false,
       "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
@@ -2457,7 +2531,7 @@
     },
     {
       "id": "gpt-image-2-prompts-431",
-      "title_zh": "带着饮品的欢快街头人像",
+      "title_zh": "手持饮品的欢快街头人像",
       "title_en": "Joyful Street Portrait with Drink",
       "prompt": "A medium low-angle shot of a joyful young woman with dark hair and straight bangs, smiling brightly against a vibrant, clear blue sky. She wears a white graphic t-shirt featuring three landscape panels. In her right hand, she holds up a clear plastic cup filled with bright orange juice, featuring a white hand-drawn doodle of a smiley face on the side. Whimsical, hand-drawn white digital doodles are overlaid around her: stylized headphones rest around her neck, musical notes and stars float above her head, and glowing white motion outlines trace her silhouette. Bright, natural daylight evenly illuminates the scene, enhancing the playful, energetic pop-art aesthetic.",
       "image": "images/gpt-image-2-prompts-431.webp",
@@ -2475,7 +2549,7 @@
     },
     {
       "id": "gpt-image-2-prompts-436",
-      "title_zh": "旅行自拍肖像参考",
+      "title_zh": "旅行自拍人像参考",
       "title_en": "Travel Selfie Portrait Reference",
       "prompt": "Asset type: portrait image for social post\nPrimary request: create a photorealistic travel selfie portrait, using {@refpic1} as the appearance reference for the person.\nScene/backdrop: an open alpine meadow under a vivid blue sky, surrounded overhead by hundreds of colorful Tibetan prayer flags arranged in a circular spiral canopy, with distant green hills and bright daylight.\nSubject: a young woman with the recognizable facial structure, eyes, hairline direction, and natural skin texture from {@refpic1}, wearing a bright cyan outdoor jacket, white hiking pants, a mustard yellow knit beanie, sunglasses resting on the hat, and a backpack.\nStyle/medium: ultra-realistic mobile travel photography with a dynamic action-camera feel, crisp but natural detail, lively social-media adventure portrait.\nComposition/framing: vertical 3:4 frame, extreme wide-angle perspective, low-to-high selfie composition, one hand reaching toward the camera in the foreground with strong perspective enlargement, face in the midground, prayer flags forming a colorful radial tunnel above her head, energetic candid smile.\nLighting/mood: brilliant high-altitude midday sun, visible lens flare near the upper left, sparkling backlight, bright optimistic mood, high clarity, realistic shadows on grass.\nColor palette: saturated cyan, mustard yellow, red, orange, green, white, and sky blue, clean contrast, sunlit alpine freshness.\nTextures/retouching: believable fabric texture, natural skin pores, realistic hair strands, clean optical sharpness on the face, shallow foreground hand blur, small falling snowflakes or white petals crossing the lens.\nConstraints: preserve the person's recognizable appearance from {@refpic1}; no watermark; no logo; no text; no caption; no signature.\nAvoid: plastic beauty-filter skin, over-smoothed face, distorted hands, extra fingers, warped prayer flags, unreadable markings on clothing, artificial CGI look\n\nNegative Prompt：\n\nwatermark, logo, text, caption, signature, AI label, brand mark, extra fingers, missing fingers, fused fingers, deformed hands, oversized malformed palm, asymmetrical eyes, crossed eyes, warped face, plastic skin, waxy skin, over-smoothed beauty filter, blurry face, low detail, low resolution, heavy compression artifacts, distorted anatomy, duplicate person, bad perspective, bent flag strings, warped flags, fake CGI look, overexposed face, muddy colors",
       "image": "images/gpt-image-2-prompts-436.webp",
@@ -2492,7 +2566,7 @@
     },
     {
       "id": "gpt-image-2-prompts-428",
-      "title_zh": "复古 1960 年代啤酒广告海报",
+      "title_zh": "复古1960年代啤酒广告海报",
       "title_en": "Vintage 1960s Beer Ad Poster",
       "prompt": "Authentic 1960s American advertising poster for {@brew}, vintage mid-century commercial illustration, {@person_description} holding a frosty glass bottle of {@brew}, bright optimistic lifestyle scene, nostalgic Americana atmosphere, bold {@color_1} and {@color_2} color palette, elegant retro typography, the text “{@brew}” prominently integrated into the poster design, authentic screen print texture, subtle paper grain, hand-painted illustration style, vintage Madison Avenue advertising aesthetic, clean composition, highly detailed, warm cinematic lighting, premium poster design, authentic 1960s print imperfections, painterly realism, soft brushwork, vertical composition 4:5",
       "image": "images/gpt-image-2-prompts-428.webp",
@@ -2527,7 +2601,7 @@
     },
     {
       "id": "gpt-image-2-prompts-443",
-      "title_zh": "复古相机 LCD 屏幕快照",
+      "title_zh": "复古相机 LCD 屏幕特写",
       "title_en": "Vintage Camera LCD Screen Shot",
       "prompt": "A realistic close-up shot of a small digital camera screen glowing brightly in a dark indoor environment. Displayed on the LCD is a candid early-2010s style photograph of a young East Asian woman with long dark wavy hair standing beside a wooden shelf packed tightly with colorful comic books and magazines.\n\nShe wears a black spaghetti-strap top with a loose white cardigan hanging casually from both shoulders and faded blue jeans. Captured mid-laugh while turning her face slightly sideways, her expression feels spontaneous and natural, with hair falling softly across part of her cheek.\n\nThe harsh direct flash from the compact camera creates strong highlights on her face and cardigan while flattening shadows in the background, producing an authentic nostalgic digicam aesthetic. Slight motion blur and digital grain enhance the candid realism.\n\nCamera UI overlays are visible across the LCD screen, including the timestamp “8. 1. 2012 3:15 AM,” exposure data “1/30 F3.4 ISO 100,” focus indicators, and a small green battery symbol in the corner.\n\nThe image preserves visible screen pixel structure, slight glare reflections, chromatic softness, and compressed digital texture. Outside the LCD, the surrounding darkness fades smoothly into blur, emphasizing the glowing nostalgic screen.\n\nShot to resemble an authentic Sony Cyber-shot point-and-shoot camera from the early 2010s using a CCD sensor with vintage digital rendering and imperfect flash exposure.",
       "image": "images/gpt-image-2-prompts-443.webp",
@@ -2545,7 +2619,7 @@
     },
     {
       "id": "gpt-image-2-prompts-452",
-      "title_zh": "韩式美妆超写实人像",
+      "title_zh": "韩式美女超写实人像",
       "title_en": "Korean Beauty Ultra-Realistic Portrait",
       "prompt": "low quality, blurry, distorted anatomy, extra fingers, bad hands, unrealistic smile, messy hair, cartoon, anime, watermark, logo, text, noisy image, oversaturated colors, poorly drawn face, low resolution, bad proportions. 1744x2336",
       "image": "images/gpt-image-2-prompts-452.webp",
@@ -2585,7 +2659,7 @@
     },
     {
       "id": "gpt-image-2-prompts-513",
-      "title_zh": "冬日狼影电影感人像",
+      "title_zh": "冬季与狼的电影感人像",
       "title_en": "Winter Wolf Cinematic Portrait",
       "prompt": "://t.co/1ZKQNHa8h4\n\nprompt:\n\nCinematic winter portrait of a young pale-skinned woman with long dark snow-dusted hair, standing closely behind a majestic gray wolf. She wears a fur-lined heavy winter coat, expression intense, calm and soulful, direct eye contact with camera. The wolf is calm and watchful with thick frost-covered fur and sharp golden intelligent eyes. Both subjects centered symmetrically, ultra-sharp focus on both sets of eyes. Background: softly blurred snow-covered forest, gentle snowfall, cold mist. Lighting: soft natural overcast winter light with diffused shadows, cinematic cool tones, subtle warmth in skin and eyes. Style: fine-art wildlife and cinematic portrait photography, ultra-realistic, 8K quality detail. Mood: quiet intensity, mystery, primal bond, reverence for nature. Portrait orientation, 2:3 aspect ratio.\n\n#AIart #GPTImage2",
       "image": "images/gpt-image-2-prompts-513.webp",
@@ -2620,9 +2694,9 @@
     },
     {
       "id": "gpt-image-2-prompts-511",
-      "title_zh": "极简 Vogue 编辑大片封面",
+      "title_zh": "极简 Vogue 时尚杂志封面",
       "title_en": "Minimalist Vogue Editorial Cover",
-      "prompt": "Create a sophisticated high-fashion magazine cover portrait using the provided {@refpic1} only for the subject's identity and facial features. Transform the scene into a minimalist Vogue-inspired editorial cover that emphasizes timeless style, intellectual elegance, and refined simplicity.\n\nCOMPOSITION & FRAMING:\nVertical magazine cover format, approximately 4:5 aspect ratio. Upper-torso portrait composition, framed from mid-abdomen to slightly above the head. Subject positioned centrally with balanced negative space around the figure for luxury editorial typography. Clean, uncluttered layout with strong visual breathing room. Direct engagement with the camera creates intimacy and authority.\n\nPOSE & BODY LANGUAGE:\nThoughtful fashion-editorial pose with one hand partially covering the lower face, fingers resting naturally near the nose and lips. Opposite arm folded across the body creating subtle structure. Relaxed shoulders. Slight forward lean. Natural posture conveying intelligence, creativity, and effortless confidence. The pose should feel spontaneous rather than staged.\n\nFACIAL EXPRESSION:\nQuiet confidence, introspective gaze, subtle mystery, calm sophistication. Eyes focused directly toward the camera with a soft yet engaging expression. Emotion should communicate intelligence, artistic sensibility, modern elegance, and understated charisma. No exaggerated smile.\n\nFASHION STYLING:\nMinimalist luxury wardrobe centered around a crisp oversized white shirt. Premium cotton fabric with visible texture and natural folds. Open collar with clean lines. Slightly oversized silhouette creating modern proportions. Sleeves casually rolled or relaxed. Styling reflects contemporary luxury, Scandinavian minimalism, and timeless fashion essentials.\n\nACCESSORIES:\nThin silver metal-frame eyeglasses with minimalist design. Luxury wristwatch featuring a clean dial, refined metallic case, and understated elegance. Accessories should appear functional, sophisticated, and premium",
+      "prompt": "Create a sophisticated high-fashion magazine cover portrait using the {@refpic1} only for the subject's identity and facial features. Transform the scene into a minimalist Vogue-inspired editorial cover that emphasizes timeless style, intellectual elegance, and refined simplicity.\n\nCOMPOSITION & FRAMING:\nVertical magazine cover format, approximately 4:5 aspect ratio. Upper-torso portrait composition, framed from mid-abdomen to slightly above the head. Subject positioned centrally with balanced negative space around the figure for luxury editorial typography. Clean, uncluttered layout with strong visual breathing room. Direct engagement with the camera creates intimacy and authority.\n\nPOSE & BODY LANGUAGE:\nThoughtful fashion-editorial pose with one hand partially covering the lower face, fingers resting naturally near the nose and lips. Opposite arm folded across the body creating subtle structure. Relaxed shoulders. Slight forward lean. Natural posture conveying intelligence, creativity, and effortless confidence. The pose should feel spontaneous rather than staged.\n\nFACIAL EXPRESSION:\nQuiet confidence, introspective gaze, subtle mystery, calm sophistication. Eyes focused directly toward the camera with a soft yet engaging expression. Emotion should communicate intelligence, artistic sensibility, modern elegance, and understated charisma. No exaggerated smile.\n\nFASHION STYLING:\nMinimalist luxury wardrobe centered around a crisp oversized white shirt. Premium cotton fabric with visible texture and natural folds. Open collar with clean lines. Slightly oversized silhouette creating modern proportions. Sleeves casually rolled or relaxed. Styling reflects contemporary luxury, Scandinavian minimalism, and timeless fashion essentials.\n\nACCESSORIES:\nThin silver metal-frame eyeglasses with minimalist design. Luxury wristwatch featuring a clean dial, refined metallic case, and understated elegance. Accessories should appear functional, sophisticated, and premium",
       "image": "images/gpt-image-2-prompts-511.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 1,
@@ -2638,7 +2712,7 @@
     },
     {
       "id": "gpt-image-2-prompts-573",
-      "title_zh": "悬浮美食摄影系列",
+      "title_zh": "悬浮美食摄影组图",
       "title_en": "Levitating Food Photography Set",
       "prompt": "A professional studio food photography series showcasing deconstructed dishes captured mid-air in dramatic high-speed levitation. Set against a seamless dusty pink backdrop with soft, even studio lighting, the ingredients burst and float in dynamic formations. Featured dishes include a suspended tiramisu with its components (scoops of gelato, ladyfingers, mascarpone cream, and coffee beans) hovering in the air, borscht elements (beets, rye bread slices, fresh herbs) floating above a ceramic bowl of soup resting on a wooden board, and a sourdough toast topped with mashed avocado and a runny poached egg caught mid-split. Fine details like flying crumbs, spice particles, scattered herbs, and liquid droplets should be razor-sharp with a shallow depth of field. Soft shadows fall beneath the main suspended elements.",
       "image": "images/gpt-image-2-prompts-573.webp",
@@ -2674,7 +2748,7 @@
     {
       "id": "gpt-image-2-prompts-590",
       "title_zh": "自然低位蹲姿自拍",
-      "title_en": "Natural Low-angle Squatting Selfie",
+      "title_en": "Natural Low Squat Selfie",
       "prompt": "写实电影感手机自拍照片，竖版构图，近距离广角手持自拍视角，整体呈现高级、真实、细腻的职业角色写真质感。\n\n主体为《原神》中的凝光进入现实空乘职业场景后的真人化重释版本。她是一位25岁左右的东亚成年女性，气质冷艳、高贵、从容，带有精致的掌控感和上位者气场。她必须保留凝光最核心的视觉识别点：白金色或银白色长发，发量丰盈顺滑，带凝光式高贵盘束结构与长发垂落；金色或琥珀金色眼睛；精致冷艳的五官；白皙通透的肌肤；黑、金、白、红为核心的细节配色；金色发簪、流苏耳饰、玉石吊坠和中式金纹装饰。\n\n她不是普通空姐，而是凝光被重释为现实世界中的头等舱首席乘务员或高端国际航线空乘形象。妆容精致干净，眼线细致，唇色带自然光泽，表情冷静、自信、从容，带轻微半笑，眼神像始终掌控高端舱服务节奏的精英空乘。\n\n她的身材高挑纤细但曲线非常明显，胸型饱满立体，腰线纤细清晰，臀腿线条圆润流畅，整体体态成熟、优雅、紧致，肩颈、锁骨、腰臀和腿部线条清晰自然，呈现极具视觉冲击力但仍然真实克制的女性曲线美。\n\n人物采取低位蹲姿，双膝并拢，小腿紧贴大腿，身体整体压缩成紧凑而优美的折叠姿态。身体微微侧转，面部以3/4侧脸角度看向镜头。左手轻托下巴，手指自然贴住脸侧，右臂向前下方伸出持机自拍，动作自然放松，但神态保持凝光式的冷艳、自信与掌控感。\n\n镜头使用近距离广角手机自拍构图，由人物右手持机拍摄，镜头下置到接近膝部到小腿高度，从腿部前侧低角度拍向上半身。高跟鞋、脚踝、小腿、大腿构成画面前景，腿部占据画面下半部分并形成自然但强烈的近大远小透视。视觉重点落在修长双腿、凝光式贵气神态、空乘职业造型和夸张但真实的身体曲线上。上半身和脸位于画面中上区域，脸部清晰对焦，背景自然虚化，带真实手机自拍的亲近感。\n\n服装为凝光风格的高级空乘职业重释穿搭：深海军蓝、酒红或黑金配色的修身空姐风迷你连衣裙，带利落翻领、收腰剪裁、精致短袖或修身制服结构，领口、袖口、腰部或裙摆点缀细金边和少量红色细节，整体保留空姐职业的优雅、干练和服务感，同时通过金色发饰、玉石耳饰、黑金白红配色和中式纹样维持凝光辨识度。搭配黑色半透明丝袜与黑色或黑金色尖头细高跟鞋，鞋侧或鞋跟带细金属装饰，进一步强化腿部比例与高端机舱气质。\n\n场景为飞机头等舱区域或高级客舱过道，带头等舱座椅、舷窗、顶柜、柔和地毯、舱内灯光与清晰延伸的机舱纵深，环境整洁、高级、安静。人物真实蹲在机舱过道中，鞋底与地面接触清晰，座椅与过道共同建立空间层次，人物与环境自然融合。\n\n光线采用机舱内柔和暖白顶灯与局部反射光混合照明，脸部、肩颈、手臂和腿部带柔亮高光，金色饰件与玉石细节带细微反光，皮肤保留自然纹理和通透感。整体画面精致、真实，呈现凝光进入现实航空职业世界后的高级写实自拍摄影效果。",
       "image": "images/gpt-image-2-prompts-590.webp",
       "recommended_model": "GPT Image 2",
@@ -2691,8 +2765,8 @@
     {
       "id": "gpt-image-2-prompts-593",
       "title_zh": "电影人物角色设计板",
-      "title_en": "Cinematic Character Design Sheet",
-      "prompt": "请创作一张高完成度的「电影级角色设定板」。\n\n角色名称：{@character_name}\n年龄：{@age}\n身高：{@height}\n体型：{@body_type}\n风格方向：{@style_direction}\n性格关键词：{@personality_keywords}\n外貌特征：{@appearance}\n服装设定：{@costume}\n场景气质：{@setting_tone}\n\n要求生成一张像影视或动画项目开发用的高级角色提案板，而不是普通三视图。\n\n版面结构必须包含：\n1. 一张主视觉角色立像\n2. 一组全身多角度转面图（正面、3/4、侧面、背面、3/4背面）\n3. 一组头部研究图（正面、3/4、侧面、低头、抬头、动态角度）\n4. 一张电影感情绪肖像\n5. 一组服装与配件拆解说明\n6. 少量专业标注信息（角色名、身高刻度、材质备注、性格关键词）\n\n排版要求：\n- 横版大画幅\n- 不要规则网格，不要机械对称\n- 构图要像美术指导设计过，略带不对称感\n- 背景为中性灰或浅灰提案板质感\n- 画面高级、清晰、专业、具备电影提案板气质\n\n表现要求：\n- 角色像真实演员在镜头中被捕捉，而不是摆拍模特\n- 五官、身材比例、发型、服装在所有角度中必须严格一致\n- 皮肤、布料、金属、皮革等材质必须真实\n- 整张图要有电影感、角色感、故事感和高一致性",
+      "title_en": "Cinematic Character Design Board",
+      "prompt": "请创作一张高完成度的「电影级角色设定板」。\n\n角色名称：{@character_name}\n年龄：{@age}\n身高：{@height}\n体型：{@body_type}\n风格方向：【电影级风格化写实 / 半写实 / 动画电影感 / 东方角色设计等】\n性格关键词：{@personality_keywords}\n外貌特征：【脸型、眼睛、发型、肤色、独特记忆点】\n服装设定：【上装、下装、外层、鞋子、配件、道具】\n场景气质：【角色属于什么环境 / 职业 / 社会身份】\n\n要求生成一张像影视或动画项目开发用的高级角色提案板，而不是普通三视图。\n\n版面结构必须包含：\n1. 一张主视觉角色立像\n2. 一组全身多角度转面图（正面、3/4、侧面、背面、3/4背面）\n3. 一组头部研究图（正面、3/4、侧面、低头、抬头、动态角度）\n4. 一张电影感情绪肖像\n5. 一组服装与配件拆解说明\n6. 少量专业标注信息（角色名、身高刻度、材质备注、性格关键词）\n\n排版要求：\n- 横版大画幅\n- 不要规则网格，不要机械对称\n- 构图要像美术指导设计过，略带不对称感\n- 背景为中性灰或浅灰提案板质感\n- 画面高级、清晰、专业、具备电影提案板气质\n\n表现要求：\n- 角色像真实演员在镜头中被捕捉，而不是摆拍模特\n- 五官、身材比例、发型、服装在所有角度中必须严格一致\n- 皮肤、布料、金属、皮革等材质必须真实\n- 整张图要有电影感、角色感、故事感和高一致性",
       "image": "images/gpt-image-2-prompts-593.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 0,
@@ -2714,24 +2788,8 @@
           "default": ""
         },
         {
-          "name": "style_direction",
-          "default": "电影级风格化写实 / 半写实 / 动画电影感 / 东方角色设计等"
-        },
-        {
           "name": "personality_keywords",
-          "default": "填写3—5个"
-        },
-        {
-          "name": "appearance",
-          "default": "脸型、眼睛、发型、肤色、独特记忆点"
-        },
-        {
-          "name": "costume",
-          "default": "上装、下装、外层、鞋子、配件、道具"
-        },
-        {
-          "name": "setting_tone",
-          "default": "角色属于什么环境 / 职业 / 社会身份"
+          "default": ""
         }
       ],
       "license": "CC0-1.0",
@@ -2746,7 +2804,7 @@
     {
       "id": "gpt-image-2-prompts-598",
       "title_zh": "虚拟涂鸦可爱复刻简化版",
-      "title_en": "Virtual Doodle Cute Recreation Simplified Version",
+      "title_en": "Virtual Doodle Cute Replica Simplified Version",
       "prompt": "Use {@refpic1} as the exact identity reference. Keep the face, skin tone, hairstyle, accessories, and outfit exactly the same. Create a vertical full-body image of the real person standing beside their ink-twin doodle. The real person should look photorealistic with a playful, slightly embarrassed expression and a natural pose. The ink twin should be a rough black charcoal sketch on a clean white or light gray wall, matching the person's hairstyle, outfit, and pose only as a silhouette, but with exaggerated, chaotic energy. Add a few simple doodle effects like motion lines, stars, or hearts. Use soft natural daylight with a clean minimal background. Do not change the person's appearance or outfit. Do not make the twin a real person, colored cartoon, or flat shadow. Avoid repeated poses, bad hands, extra limbs, clutter, text, or watermarks.",
       "image": "images/gpt-image-2-prompts-598.webp",
       "recommended_model": "GPT Image 2",
@@ -2765,7 +2823,7 @@
       "id": "gpt-image-2-prompts-613",
       "title_zh": "3D Pop-out Social Media Portrait 海报风格",
       "title_en": "3D Pop-out Social Media Portrait Poster Style",
-      "prompt": "风格：3D Pop-out Social Media Portrait 海报风格；\n\n内容：主体为来自{@work}的{@character}cosplay 写实照片人物。请根据{@character}在原作中的设定，自动还原其最具辨识度的五官气质、发型发色、瞳色、妆容、服装轮廓、标志性配色、饰品、道具与角色氛围，确保人物一眼可被识别。若提供{@refpic1}，则脸部、发型、妆容与服装细节必须严格保持与{@refpic1}一致，不改变五官、发型、妆容与衣服设计。\n\n人物坐在一个巨大的智能手机屏幕中，整体构图像日系 ins 风社交媒体个人主页界面。人物采用强烈广角透视构图，从手机画面中“突破”出来，一只手朝镜头伸出，手部有明显近大远小效果，身材傲人，腿和脚跨出手机边框，营造强烈 3D pop-out、夸张景深与冲出屏幕的视觉冲击感。\n\n手机 UI 为原创的高级社交媒体界面设计，{@platform}UI界面，风格类似真实社交平台但不要直接复制任何真实平台 UI。界面包含：用户名、头像、粉丝数、Follow 按钮、帖文缩略图、点赞、评论、分享等元素。整体 UI 设计需高级、时尚、干净、精致，具有日系社交媒体个人主页氛围。\n\n背景是一个与{@work}和{@character}气质相匹配的主题房间：房间内堆满与{@work}相关的玩偶、角色周边、海报、拍立得、cosplay 照片与收藏品；墙上贴满角色写真、同人风海报、胶片照片与装饰贴纸；加入大量符合{@work}世界观的装饰元素、主题道具、花枝、漂浮花瓣、灯串、亚克力立牌、收藏柜与日式 idol 房间氛围。背景需要体现强烈粉丝房间、二次元潮流空间、梦幻收藏屋的感觉。\n\n整体色调根据{@character}的标志性配色自动匹配，并以珍珠白作为高级底色，加入角色主色、少量粉色点缀与柔和高光。整体风格融合：日系时尚、Y2K aesthetic、idol aesthetic、和风、二次元潮流感、梦幻社交媒体视觉、时尚杂志封面设计。\n\n画面要求：高级商业摄影质感、时尚杂志封面感、电影级打光、超精细皮肤质感、五官清晰、高动态范围、超高解析度、超高细节、明显景深、光影层次丰富、水晶般闪耀高光、画面通透梦幻、真实摄影棚质感、精致后期调色、photorealistic cosplay poster、masterpiece quality。\n\n镜头语言：低角度广角镜头、强烈透视、近大远小、dynamic perspective、cinematic composition，强化人物冲出手机屏幕的震撼感。人物手部、腿部、脚部与手机边框产生明显前后空间关系，手机屏幕、UI 元素、人物身体与背景房间形成多层纵深，营造极强 3D pop-out 社交媒体海报效果。\n\n避免：不要出现真实社交平台 Logo，不要直接复制真实平台 UI，不要改变{@character}核心外貌特征，不要错误服装设计，不要多余手指，不要畸形手部，不要多余肢体，不要低清晰度，不要塑料感，不要过度 AI 感，不要文字乱码，不要水印，不要字幕。\n\n{@character}：{@work}中的{@character}",
+      "prompt": "风格：3D Pop-out Social Media Portrait 海报风格；\n\n内容：主体为来自【{@work}】的【{@character}】cosplay 写实照片人物。请根据【{@character}】在原作中的设定，自动还原其最具辨识度的五官气质、发型发色、瞳色、妆容、服装轮廓、标志性配色、饰品、道具与角色氛围，确保人物一眼可被识别。若提供{@refpic1}，则脸部、发型、妆容与服装细节必须严格保持与{@refpic1}一致，不改变五官、发型、妆容与衣服设计。\n\n人物坐在一个巨大的智能手机屏幕中，整体构图像日系 ins 风社交媒体个人主页界面。人物采用强烈广角透视构图，从手机画面中“突破”出来，一只手朝镜头伸出，手部有明显近大远小效果，身材傲人，腿和脚跨出手机边框，营造强烈 3D pop-out、夸张景深与冲出屏幕的视觉冲击感。\n\n手机 UI 为原创的高级社交媒体界面设计，【{@platform}】UI界面，风格类似真实社交平台但不要直接复制任何真实平台 UI。界面包含：用户名、头像、粉丝数、Follow 按钮、帖文缩略图、点赞、评论、分享等元素。整体 UI 设计需高级、时尚、干净、精致，具有日系社交媒体个人主页氛围。\n\n背景是一个与【{@work}】和【{@character}】气质相匹配的主题房间：房间内堆满与【{@work}】相关的玩偶、角色周边、海报、拍立得、cosplay 照片与收藏品；墙上贴满角色写真、同人风海报、胶片照片与装饰贴纸；加入大量符合【{@work}】世界观的装饰元素、主题道具、花枝、漂浮花瓣、灯串、亚克力立牌、收藏柜与日式 idol 房间氛围。背景需要体现强烈粉丝房间、二次元潮流空间、梦幻收藏屋的感觉。\n\n整体色调根据【{@character}】的标志性配色自动匹配，并以珍珠白作为高级底色，加入角色主色、少量粉色点缀与柔和高光。整体风格融合：日系时尚、Y2K aesthetic、idol aesthetic、和风、二次元潮流感、梦幻社交媒体视觉、时尚杂志封面设计。\n\n画面要求：高级商业摄影质感、时尚杂志封面感、电影级打光、超精细皮肤质感、五官清晰、高动态范围、超高解析度、超高细节、明显景深、光影层次丰富、水晶般闪耀高光、画面通透梦幻、真实摄影棚质感、精致后期调色、photorealistic cosplay poster、masterpiece quality。\n\n镜头语言：低角度广角镜头、强烈透视、近大远小、dynamic perspective、cinematic composition，强化人物冲出手机屏幕的震撼感。人物手部、腿部、脚部与手机边框产生明显前后空间关系，手机屏幕、UI 元素、人物身体与背景房间形成多层纵深，营造极强 3D pop-out 社交媒体海报效果。\n\n避免：不要出现真实社交平台 Logo，不要直接复制真实平台 UI，不要改变【{@character}】核心外貌特征，不要错误服装设计，不要多余手指，不要畸形手部，不要多余肢体，不要低清晰度，不要塑料感，不要过度 AI 感，不要文字乱码，不要水印，不要字幕。\n\n【{@character}】：【{@work}】中的【{@character}】",
       "image": "images/gpt-image-2-prompts-613.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 1,
@@ -2829,6 +2887,28 @@
       ]
     },
     {
+      "id": "awesome-gpt-image-044",
+      "title_zh": "关键人物关系图",
+      "title_en": "Key Character Relationship Map",
+      "prompt": "Please generate a key character relationship diagram for \"{@topic}\".",
+      "image": "images/awesome-gpt-image-044.webp",
+      "recommended_model": "GPT Image",
+      "ref_count": 0,
+      "variables": [
+        {
+          "name": "topic",
+          "default": ""
+        }
+      ],
+      "license": "MIT",
+      "attribution_required": false,
+      "source_url": "https://github.com/ZeroLu/awesome-gpt-image",
+      "category": "infographic",
+      "styles": [
+        "anime"
+      ]
+    },
+    {
       "id": "awesome-gpt4o-image-prompts-003",
       "title_zh": "奢华木门",
       "title_en": "a luxurious wooden door",
@@ -2872,7 +2952,7 @@
     {
       "id": "awesome-gpt4o-image-prompts-010",
       "title_zh": "迷你 3D 风格建筑",
-      "title_en": "Mini 3D Style Architecture",
+      "title_en": "Mini 3D-Style Architecture",
       "prompt": "3D Q版迷你风格，一个充满奇趣的迷你星巴克咖啡馆，外观就像一个巨大的外带咖啡杯，还有盖子和吸管。建筑共两层，大大的玻璃窗清晰地展示出内部温馨而精致的设计：木质的家具、温暖的灯光以及忙碌的咖啡师们。街道上有可爱的小人偶漫步或坐着，四周布置着长凳、街灯和植物盆栽，营造出迷人的城市一角。整体采用城市微缩景观风格，细节丰富、逼真，画面光线柔和、呈现出午后的惬意感受。",
       "image": "images/awesome-gpt4o-image-prompts-010.webp",
       "recommended_model": "GPT-4o",
@@ -2888,7 +2968,7 @@
     },
     {
       "id": "awesome-gpt4o-image-prompts-009",
-      "title_zh": "异想天开的微缩苹果商店",
+      "title_zh": "充满奇思妙想的微缩 Apple Store",
       "title_en": "A whimsical miniature Apple Store",
       "prompt": "A whimsical miniature Apple Store, designed to look like a giant Apple product box, complete with the iconic Apple logo and intricate details. The two-story building features large glass windows that clearly showcase a modern and high-end interior: minimalist display tables, bright and gentle lighting, and staff members assisting customers. On the street, adorable little figurines are strolling or relaxing, with benches, street lamps, and potted plants arranged around them, creating a charming corner of the city. The entire scene adopts an urban miniature landscape style, rich in detail and realism, with soft lighting that evokes a pleasant and relaxing afternoon atmosphere.",
       "image": "images/awesome-gpt4o-image-prompts-009.webp",
@@ -2925,7 +3005,7 @@
     {
       "id": "awesome-gpt4o-image-prompts-043",
       "title_zh": "影视剧的角色手办",
-      "title_en": "Character Action Figure from TV Series",
+      "title_en": "Movie & TV Drama Character Action Figure",
       "prompt": "Create a realistic and humorous action figure of Mr. Bean, the iconic British comedy character played by Rowan Atkinson. \n\nThe figure should be designed as a collectible action toy, capturing his quirky personality and classic look.  \nKey Elements:  \n\nCharacter Design:  Accurately depict Mr. Bean’s exaggerated facial expression, distinctive features, and comedic body posture.  \n\nOutfit: Signature brown tweed jacket, white shirt, thin red tie, dark trousers, and black shoes.  Include a slightly awkward or goofy pose that reflects his clumsy yet lovable charm.  Accessories:  Include miniature props that are instantly recognizable from the show, such as:  Teddy (his beloved stuffed bear)  A suitcase  His iconic lime green Mini car (as a miniature or on the box design)  A turkey (as a reference to the famous holiday episode)  A TV remote or random quirky objects that fit his antics  \n\nPackaging Design:  Place the action figure inside a detailed, collectible toy box.  At the top of the box, display the title Mr. Bean in playful, bold lettering.  Beneath that, include the character name \"Mr. Bean\", possibly with a humorous tagline like “The Ultimate Oddball Collectible.”  The background design can feature a silly scene from the show (like his apartment or the car park).  \n\nVisual Style:  Render the entire figure, accessories, and packaging in a highly realistic, slightly cartoonish style to capture the essence of the character while keeping a lifelike toy aesthetic.",
       "image": "images/awesome-gpt4o-image-prompts-043.webp",
       "recommended_model": "GPT-4o",
@@ -2943,14 +3023,14 @@
       "id": "awesome-gpt4o-image-prompts-031",
       "title_zh": "等距视角微缩场景",
       "title_en": "Isometric Miniature Scene",
-      "prompt": "绘制 3D 渲染的可爱C4D质感等距视角微缩场景，呈现出一个以 {@scene}场景为核心的 Q 版角色世界。  场景采用温暖的电影感光线、柔和阴影与移轴模糊效果，材质上以哑光黏土与柔软塑胶为主。  环境叙事元素丰富，搭配有{@scene}相关的等标志性道具与装饰性灯光，展现出生动细致的场景氛围。16:9 HDR",
+      "prompt": "绘制 3D 渲染的可爱C4D质感等距视角微缩场景，呈现出一个以 {@scene_theme}场景为核心的 Q 版角色世界。  场景采用温暖的电影感光线、柔和阴影与移轴模糊效果，材质上以哑光黏土与柔软塑胶为主。  环境叙事元素丰富，搭配有{@scene_theme}相关的等标志性道具与装饰性灯光，展现出生动细致的场景氛围。16:9 HDR",
       "image": "images/awesome-gpt4o-image-prompts-031.webp",
       "recommended_model": "GPT-4o",
       "ref_count": 0,
       "variables": [
         {
-          "name": "scene",
-          "default": "XX"
+          "name": "scene_theme",
+          "default": ""
         }
       ],
       "license": "MIT",
@@ -3000,12 +3080,17 @@
     {
       "id": "awesome-gpt4o-image-prompts-057",
       "title_zh": "微型立体场景",
-      "title_en": "Miniature Diorama Scene",
-      "prompt": "微型立体场景呈现，运用移轴摄影的技法，呈现出Q版【孙悟空大闹天宫】场景",
+      "title_en": "Miniature 3D Scene",
+      "prompt": "微型立体场景呈现，运用移轴摄影的技法，呈现出Q版{@scene_title}场景",
       "image": "images/awesome-gpt4o-image-prompts-057.webp",
       "recommended_model": "GPT-4o",
       "ref_count": 0,
-      "variables": [],
+      "variables": [
+        {
+          "name": "scene_title",
+          "default": "孙悟空大闹天宫"
+        }
+      ],
       "license": "MIT",
       "attribution_required": false,
       "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
@@ -3036,7 +3121,7 @@
     {
       "id": "awesome-gpt4o-image-prompts-064",
       "title_zh": "萌化电影剧照",
-      "title_en": "Cute-fied Movie Still",
+      "title_en": "Cute-ified Movie Still",
       "prompt": "一个充满氛围感的电影中近景镜头，戏仿《The Godfather》中 Don Vito Corleone 在他昏暗办公室里的经典场景。一只体型稍大的泰迪熊，穿着深色西装，威严地坐在一张迷你办公桌后面，爪子里可能抱着一只更小的毛绒玩具（模仿猫）。房间光线昏暗，运用强烈的明暗对比（chiaroscuro），营造出一种既有权力感、沉思感，又不失泰迪熊固有可爱的奇特融合。",
       "image": "images/awesome-gpt4o-image-prompts-064.webp",
       "recommended_model": "GPT-4o",
@@ -3053,7 +3138,7 @@
     {
       "id": "awesome-gpt4o-image-prompts-068",
       "title_zh": "主题键帽",
-      "title_en": "Themed Keycap",
+      "title_en": "Theme Keycap",
       "prompt": "一幅极简风格的等距 3D 插画，展示了一个安装在定制键盘上的、Q 版\"医师永真\"造型的 3D 键帽。键盘采用温暖的浅棕色木纹外壳。此键帽严格控制在标准 1u 键位尺寸内。Q 版永真的造型紧凑地设计在键帽基座上，身体和头部构成了键帽的主体和主要的按压区域。她捧着的葫芦或持握的刀柄等细节被巧妙地融入整体轮廓，避免过多向侧面伸出。其姿态和服饰细节在有限空间内被精心还原。柔和的光线突显其文静气质。整体在展现角色温柔可爱的同时，确保了键帽的实用性和安装兼容性。",
       "image": "images/awesome-gpt4o-image-prompts-068.webp",
       "recommended_model": "GPT-4o",
@@ -3089,8 +3174,8 @@
     {
       "id": "awesome-gpt4o-image-prompts-076",
       "title_zh": "Q版中式婚礼",
-      "title_en": "Chibi Chinese-style Wedding",
-      "prompt": "将{@refpic1}里的两个人转换成Q版 3D人物，中式古装婚礼，大红颜色，背景“囍”字剪纸风格图案。 服饰要求：写实，男士身着长袍马褂，主体为红色，上面以金色绣龙纹图案，彰显尊贵大气 ，胸前系着大红花，寓意喜庆吉祥。女士所穿是秀禾服，同样以红色为基调，饰有精美的金色花纹与凤凰刺绣，展现出典雅华丽之感 ，头上搭配花朵发饰，增添柔美温婉气质。二者皆为中式婚礼中经典着装，蕴含着对新人婚姻美满的祝福。 头饰要求： 男士：中式状元帽，主体红色，饰有金色纹样，帽顶有精致金饰，尽显传统儒雅庄重。 女士：凤冠造型，以红色花朵为中心，搭配金色立体装饰与垂坠流苏，华丽富贵，古典韵味十足。",
+      "title_en": "Chibi-Style Chinese Wedding",
+      "prompt": "将 {@refpic1} 中的两个人转换成Q版 3D人物，中式古装婚礼，大红颜色，背景“囍”字剪纸风格图案。 服饰要求：写实，男士身着长袍马褂，主体为红色，上面以金色绣龙纹图案，彰显尊贵大气 ，胸前系着大红花，寓意喜庆吉祥。女士所穿是秀禾服，同样以红色为基调，饰有精美的金色花纹与凤凰刺绣，展现出典雅华丽之感 ，头上搭配花朵发饰，增添柔美温婉气质。二者皆为中式婚礼中经典着装，蕴含着对新人婚姻美满的祝福。 头饰要求： 男士：中式状元帽，主体红色，饰有金色纹样，帽顶有精致金饰，尽显传统儒雅庄重。 女士：凤冠造型，以红色花朵为中心，搭配金色立体装饰与垂坠流苏，华丽富贵，古典韵味十足。",
       "image": "images/awesome-gpt4o-image-prompts-076.webp",
       "recommended_model": "GPT-4o",
       "ref_count": 1,
@@ -3107,7 +3192,7 @@
     {
       "id": "awesome-gpt4o-image-prompts-069",
       "title_zh": "主题键帽",
-      "title_en": "Theme Keycap",
+      "title_en": "Themed Keycap",
       "prompt": "一幅等距3D插画描绘了被掀开的键盘键帽下，一个微型玩家正坐在迷你驾驶舱里打游戏，并将键帽内侧当作发光的屏幕。带有轻微的 3D 质感和些许塑化感，使整个场景如同一个为游戏玩家量身定做的、极其精巧的立体模型。",
       "image": "images/awesome-gpt4o-image-prompts-069.webp",
       "recommended_model": "GPT-4o",
@@ -3124,8 +3209,8 @@
     {
       "id": "youmind-gpt-image-2-021",
       "title_zh": "个人资料 / 头像 - GPT Image 2 多视角角色一致性提示词",
-      "title_en": "Profile / Avatar - GPT Image 2 Multi-angle Character Consistency Prompt",
-      "prompt": "请生成一张图片：照片级写实，竖版 2:3 比例，一位虚构的 {@age} 成年女性单人照，青春洋溢，像大二学生，不要显得成熟。{@refpic1} 为人脸参考：保持五官、肤色、发型和发色一致。{@refpic2} 为服装参考：完全按照图中所示穿着这套衣服，保持款式、颜色、材质和配饰一致。{@refpic3} 为人体模特的灰度深度图：仅作为身体姿势和拍摄角度的参考；它不是真人，不提供服装或面部细节。场景：{@scene_description}，嫩绿的树叶，路边有长椅，柔和的自然光，iPhone 随手拍质感，真实的皮肤纹理，轻微的胶片颗粒感。单张图片，非拼图，无文字或水印，双手自然放松且五指完整，面部和四肢无变形。\n\n请再生成一张图片：参考上一张：人物、发型、服装、场景和光线完全一致，但将身体姿势和拍摄角度改为与{@refpic3}中的姿势匹配（深度图只是人体模型，不提供服装或面部信息）。竖版 2:3 单张图片，非拼图，无文字或水印，手指完整。",
+      "title_en": "Profile / Avatar - GPT Image 2 Multi-view Character Consistency Prompt",
+      "prompt": "请生成一张图片：照片级写实，竖版 2:3 比例，一位虚构的 {@age} 成年女性单人照，青春洋溢，像大二学生，不要显得成熟。{@refpic1} 为人脸参考：保持五官、肤色、发型和发色一致。{@refpic2} 为服装参考：完全按照图中所示穿着这套衣服，保持款式、颜色、材质和配饰一致。{@refpic3} 为人体模特的灰度深度图：仅作为身体姿势和拍摄角度的参考；它不是真人，不提供服装或面部细节。场景：{@scene_description}，嫩绿的树叶，路边有长椅，柔和的自然光，iPhone 随手拍质感，真实的皮肤纹理，轻微的胶片颗粒感。单张图片，非拼图，无文字或水印，双手自然放松且五指完整，面部和四肢无变形。\n\n请再生成一张图片：参考上一张：人物、发型、服装、场景和光线完全一致，但将身体姿势和拍摄角度改为与 {@refpic3} 中的姿势匹配（深度图只是人体模型，不提供服装或面部信息）。竖版 2:3 单张图片，非拼图，无文字或水印，手指完整。",
       "image": "images/youmind-gpt-image-2-021.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 3,
@@ -3170,7 +3255,7 @@
       "id": "youmind-gpt-image-2-092",
       "title_zh": "产品营销 - 真人照片与涂鸦互动提示词",
       "title_en": "Product Marketing - Real Photo and Doodle Interaction Prompt",
-      "prompt": "以{@refpic1}作为唯一的人物参考，创作一张充满趣味与创意的混合媒介时尚摄影作品，将“真实摄影”与“2D 手绘涂鸦”巧妙结合。\n\n[人物还原度]\n精准保留{@refpic1}中人物的五官特征、比例、脸型、发型、发色、肤色、年龄感及个人气质，确保生成角色与原图具有极高的身份一致性。优先保留原图中的服装款式、颜色及穿搭细节；切勿随意更改人物的外貌或穿衣风格。\n\n[创意互动]\n画面的核心在于真人与黑色手绘火柴人之间的趣味互动。\n人物位于画面中心偏右的位置，正自然且富有动感地朝右前方行走，身体微微前倾，一腿迈出、另一腿向后伸展。人物回头看向身后的手绘小人，展现出开怀大笑、俏皮惊讶或略带无奈等生动表情，营造出极具故事感的抓拍瞬间。\n画面左侧是一个用粗黑线条绘制的可爱简笔火柴人，圆脑袋、简单的五官、纤细的四肢，表情十分逗趣。\n火柴人正用力拽着真人的衣摆、袖口或包包，身体后仰、双腿弯曲，摆出拼命想拦住对方离开的滑稽姿势。请根据人物实际的服装和配饰，自动选择最自然的互动接触点。\n强调真实的互动效果：火柴人的手要准确抓住真实的衣物或配饰，拉扯处需呈现出面料自然的拉伸、变形、褶皱与紧绷感。2D 手绘线条在接触点要与真实摄影主体精准衔接，营造出一种画中角色真正参与到人物动作中的视觉错觉。\n\n[涂鸦风格]\n采用极简、可爱又幽默的黑色马克笔手绘涂鸦风格。线条带有手绘特有的轻微自然不规则感，粗细适中、呈现扁平化效果，不添加 3D 阴影、复杂纹理或写实材质。\n在人物与火柴人周围点缀几个手绘感叹号、汗滴、动态线、爱心或俏皮符号，以增强情绪互动感。涂鸦元素需自然融入构图，不可遮挡人物面部。\n\n[场景与构图]\n极简的浅灰/白色摄影棚，无缝纯色背景，地面带有柔和写实的接触阴影。\n采用 3:4 竖版全身构图。真人集中在画面右侧，手绘小人位于左侧，通过拉扯动作形成清晰的视觉连接。人物与小人均需完整入镜，双脚清晰可见，主体周围留有适当的留白，整体画面干净利落、简洁且富有设计感。\n\n[摄影与质感]\n专业商业时尚摄影风格，柔和均匀的影棚漫射光，真实自然的皮肤质感，清晰的发丝细节，逼真的衣物纤维与褶皱，动作自然生动，色彩明亮柔和。\n真人部分呈现高分辨率的超写实效果，而手绘部分则保持纯粹的 2D 黑色涂鸦质感，让两种视觉语言形成鲜明却又和谐的对比。\n整体氛围轻松、俏皮、可爱且幽默，具备创意社交媒体时尚大片的视觉吸引力。\n无文字、无水印、无复杂背景、无多余的卡通角色。",
+      "prompt": "以{@refpic1}作为唯一的人物参考，创作一张充满趣味与创意的混合媒介时尚摄影作品，将“真实摄影”与“2D 手绘涂鸦”巧妙结合。\n\n[人物还原度]\n精准保留{@refpic1}中人物的五官特征、比例、脸型、发型、发色、肤色、年龄感及个人气质，确保生成角色与{@refpic1}具有极高的身份一致性。优先保留{@refpic1}中的服装款式、颜色及穿搭细节；切勿随意更改人物的外貌或穿衣风格。\n\n[创意互动]\n画面的核心在于真人与黑色手绘火柴人之间的趣味互动。\n人物位于画面中心偏右的位置，正自然且富有动感地朝右前方行走，身体微微前倾，一腿迈出、另一腿向后伸展。人物回头看向身后的手绘小人，展现出开怀大笑、俏皮惊讶或略带无奈等生动表情，营造出极具故事感的抓拍瞬间。\n画面左侧是一个用粗黑线条绘制的可爱简笔火柴人，圆脑袋、简单的五官、纤细的四肢，表情十分逗趣。\n火柴人正用力拽着真人的衣摆、袖口或包包，身体后仰、双腿弯曲，摆出拼命想拦住对方离开的滑稽姿势。请根据人物实际的服装和配饰，自动选择最自然的互动接触点。\n强调真实的互动效果：火柴人的手要准确抓住真实的衣物或配饰，拉扯处需呈现出面料自然的拉伸、变形、褶皱与紧绷感。2D 手绘线条在接触点要与真实摄影主体精准衔接，营造出一种画中角色真正参与到人物动作中的视觉错觉。\n\n[涂鸦风格]\n采用极简、可爱又幽默的黑色马克笔手绘涂鸦风格。线条带有手绘特有的轻微自然不规则感，粗细适中、呈现扁平化效果，不添加 3D 阴影、复杂纹理或写实材质。\n在人物与火柴人周围点缀几个手绘感叹号、汗滴、动态线、爱心或俏皮符号，以增强情绪互动感。涂鸦元素需自然融入构图，不可遮挡人物面部。\n\n[场景与构图]\n极简的浅灰/白色摄影棚，无缝纯色背景，地面带有柔和写实的接触阴影。\n采用 3:4 竖版全身构图。真人集中在画面右侧，手绘小人位于左侧，通过拉扯动作形成清晰的视觉连接。人物与小人均需完整入镜，双脚清晰可见，主体周围留有适当的留白，整体画面干净利落、简洁且富有设计感。\n\n[摄影与质感]\n专业商业时尚摄影风格，柔和均匀的影棚漫射光，真实自然的皮肤质感，清晰的发丝细节，逼真的衣物纤维与褶皱，动作自然生动，色彩明亮柔和。\n真人部分呈现高分辨率的超写实效果，而手绘部分则保持纯粹的 2D 黑色涂鸦质感，让两种视觉语言形成鲜明却又和谐的对比。\n整体氛围轻松、俏皮、可爱且幽默，具备创意社交媒体时尚大片的视觉吸引力。\n无文字、无水印、无复杂背景、无多余的卡通角色。",
       "image": "images/youmind-gpt-image-2-092.webp",
       "recommended_model": "GPT Image 2",
       "ref_count": 1,
@@ -3187,8 +3272,8 @@
     {
       "id": "youmind-nano-banana-pro-005",
       "title_zh": "元旦特辑：2026 祝福四格拼图",
-      "title_en": "New Year Special: 2026 Blessing Four-Panel Collage",
-      "prompt": "[关键：保持精确的面部特征，保留原始面部结构，图像中的人物必须与{@refpic1}完全一致] 高端照相馆 2x2 网格照片。左上角面板（海军蓝背景）：人物身穿海军蓝制服式连衣裙，饰有金色纽扣，复古卷发，戴蓝色贝雷帽和珍珠耳环。她双手举起一块巨大的拼图（左上角拼图，上面有数字“20”），将其移向画面中心。她的目光聚焦在中央拼图区域，表情严肃，略带微笑。背景是海军条纹、一个锚和文字“扬帆新年”。右上角面板（樱花粉背景）：同一位女士身穿粉色蕾丝连衣裙，戴珍珠项链，公主发型，戴粉色玫瑰发夹和水晶耳环。她双手举起右上角拼图（上面有数字“26”），将其移向中心，与左上角拼图连接。她的目光看向拼图接缝处，表情专注而期待，身体前倾。背景是粉色樱花、文字“美丽邂逅”、蝴蝶和花瓣。左下角面板（薄荷绿背景）：同一位女士身穿薄荷绿棉麻连衣裙，艺术风格，自然长发，戴绿色发带和木质耳环。她双手举起左下角拼图（上面有文字“元旦”），将其向上移动，与左上角拼图连接。她的目光看向拼图，表情严肃，嘴唇微抿。背景是绿色植物、文字“希望生长”、新芽和树叶。右下角面板（柠檬黄背景）：同一位女士身穿带有向日葵图案的黄色连衣裙，扎着黄色蝴蝶结的辫子。她将最后一块右下角拼图（上面有文字“快乐”）推入，完成拼图。四块拼图完美地在画面中心形成了完整的图案“2026 元旦快乐”。她向后仰头，看着完成的拼图，脸上洋溢着成功喜悦的笑容。画面中心爆发出金色光芒和五彩纸屑。背景是黄色太阳、文字“圆满成功”、笑脸和向日葵。拼图从四个角落汇聚到中心，形成一幅完整的画面。清晰的妆容，明亮的环形灯，85mm 镜头，f/1.8 光圈，四格构图，拼图互动，时尚杂志风格。",
+      "title_en": "New Year's Special: 2026 Blessing 2x2 Collage",
+      "prompt": "[关键：保持精确的面部特征，保留原始面部结构，图像中的人物必须与 {@refpic1} 完全一致] 高端照相馆 2x2 网格照片。左上角面板（海军蓝背景）：人物身穿海军蓝制服式连衣裙，饰有金色纽扣，复古卷发，戴蓝色贝雷帽和珍珠耳环。她双手举起一块巨大的拼图（左上角拼图，上面有数字“20”），将其移向画面中心。她的目光聚焦在中央拼图区域，表情严肃，略带微笑。背景是海军条纹、一个锚和文字“扬帆新年”。右上角面板（樱花粉背景）：同一位女士身穿粉色蕾丝连衣裙，戴珍珠项链，公主发型，戴粉色玫瑰发夹和水晶耳环。她双手举起右上角拼图（上面有数字“26”），将其移向中心，与左上角拼图连接。她的目光看向拼图接缝处，表情专注而期待，身体前倾。背景是粉色樱花、文字“美丽邂逅”、蝴蝶和花瓣。左下角面板（薄荷绿背景）：同一位女士身穿薄荷绿棉麻连衣裙，艺术风格，自然长发，戴绿色发带和木质耳环。她双手举起左下角拼图（上面有文字“元旦”），将其向上移动，与左上角拼图连接。她的目光看向拼图，表情严肃，嘴唇微抿。背景是绿色植物、文字“希望生长”、新芽和树叶。右下角面板（柠檬黄背景）：同一位女士身穿带有向日葵图案的黄色连衣裙，扎着黄色蝴蝶结的辫子。她将最后一块右下角拼图（上面有文字“快乐”）推入，完成拼图。四块拼图完美地在画面中心形成了完整的图案“2026 元旦快乐”。她向后仰头，看着完成的拼图，脸上洋溢着成功喜悦的笑容。画面中心爆发出金色光芒和五彩纸屑。背景是黄色太阳、文字“圆满成功”、笑脸和向日葵。拼图从四个角落汇聚到中心，形成一幅完整的画面。清晰的妆容，明亮的环形灯，85mm 镜头，f/1.8 光圈，四格构图，拼图互动，时尚杂志风格。",
       "image": "images/youmind-nano-banana-pro-005.webp",
       "recommended_model": "Nano Banana Pro",
       "ref_count": 1,
@@ -3222,7 +3307,7 @@
     {
       "id": "youmind-nano-banana-pro-008",
       "title_zh": "江户时代浮世绘风格的现代场景再现",
-      "title_en": "Edo-period Ukiyo-e Style Reimagining of Modern Scenes",
+      "title_en": "Edo-period Ukiyo-e Style Rendering of Modern Scenes",
       "prompt": "一幅日本江户时代的浮世绘木版画。整体感觉是葛饰北斋和歌川广重等大师的超现实合作，通过古老的视角重新构想现代科技。\n\n**场景：** {@modern_scene}\n\n**江户时代转换逻辑：**\n人物身着江户时代的和服，但进行着现代活动。所有科技都被转化为超现实的江户时代等效物：\n* 智能手机是发光的、精心绘制的纸质卷轴，人们正聚精会神地阅读。\n* 地铁站和火车是巨大的铰接式木制蜈蚣车厢，在人群中穿梭。\n* 摩天大楼被重新构想成无尽的、高耸入云的木制宝塔，直插戏剧性的云层。\n* 机器人和机甲则以巨大的、身披盔甲的木版傀儡形象出现。\n\n构图采用扁平透视，带有粗大、醒目的手刻墨线轮廓。背景是高度风格化的浮世绘波浪图案和戏剧性的漩涡状云朵，远处地平线上可见富士山。\n\n图像必须看起来像一幅实物版画，而非数字绘画。\n* 纹理：整个作品中都有清晰可见的木纹纹理和粗糙的纸纤维。\n* 印刷缺陷：颜料渗色明显。模拟手工压制版画，带有轻微的颜色错位，以增加真实感。\n* 色彩调色板：严格限于传统的矿物颜料，主要使用普鲁士蓝、朱红色和柔和的赭黄色。\n* 光照：柔和、平坦、无阴影的光照，没有数字渐变。\n\n宽高比为 3:4 的竖向海报。包含描述场景的竖排日文书法，并在一个角落有一个传统的红色艺术家印章。",
       "image": "images/youmind-nano-banana-pro-008.webp",
       "recommended_model": "Nano Banana Pro",
@@ -3268,7 +3353,7 @@
     {
       "id": "youmind-nano-banana-pro-006",
       "title_zh": "一项发明的复古专利文件",
-      "title_en": "Retro Patent Document of an Invention",
+      "title_en": "A Vintage Patent Document for an Invention",
       "prompt": "一份关于 {@invention} 的复古专利文件，其风格仿照 19 世纪末美国专利局的备案文件。页面上印有精确的技术图纸，并带有编号标注（图 1、图 2、图 3），展示了正面、侧面和分解视图。钢笔墨水手写批注描述了机械装置。纸张呈陈旧的象牙色，带有锈斑和柔和的折痕。角落处有一个官方浮雕印章和红色蜡封。底部有发明者的手写签名和日期。整个图像给人一种从档案中找回的权威、历史且略带神秘感的文件之感。",
       "image": "images/youmind-nano-banana-pro-006.webp",
       "recommended_model": "Nano Banana Pro",
@@ -3376,7 +3461,7 @@
     {
       "id": "youmind-nano-banana-pro-052",
       "title_zh": "YouTube 缩略图 - 芭蕾舞者高角度聚光灯镜头",
-      "title_en": "YouTube Thumbnail - Ballerina High-Angle Spotlight Shot",
+      "title_en": "YouTube Thumbnail - High-Angle Spotlight Shot of a Ballerina",
       "prompt": "极具张力的高角度俯拍镜头，姿势与机位角度完全一致：芭蕾舞女演员身着带有黑色刺绣的白色古典芭蕾短裙（tutu），身体后仰成弓形，单腿向后高高抬起呈阿拉贝斯克（arabesque）舞姿，双臂优雅地高举过头顶，头部微微上扬。\n\n昏暗空旷的舞台，纯黑背景，一束强烈的顶部聚光灯划破黑暗，仅照亮她的身体，深邃的电影级阴影在舞台地板上蔓延，高对比度，富有情绪感的氛围薄雾，体积光束，超写实摄影质感，充满力量与视觉冲击力，2:3 竖版构图。",
       "image": "images/youmind-nano-banana-pro-052.webp",
       "recommended_model": "Nano Banana Pro",
@@ -3388,6 +3473,29 @@
       "category": "portrait",
       "styles": [
         "photo_realistic"
+      ]
+    },
+    {
+      "id": "youmind-nano-banana-pro-059",
+      "title_zh": "YouTube 缩略图 - 带文字叠加的 YouTube 缩略图设计提示词",
+      "title_en": "YouTube Thumbnail - YouTube Thumbnail Design Prompt with Text Overlay",
+      "prompt": "扮演专业平面设计师和缩略图设计师的角色，使用{@refpic1}创建高质量的电影感、吸引人且醒目的 Montserrat 字体风格字幕。\n\n缩略图的字幕为 [\"{@caption_text}\"]。确保在混合背景效果中使用精美的图像。我的宽高比为 16:9",
+      "image": "images/youmind-nano-banana-pro-059.webp",
+      "recommended_model": "Nano Banana Pro",
+      "ref_count": 1,
+      "variables": [
+        {
+          "name": "caption_text",
+          "default": "You Don't Need To Edit Anymore... AI is Here Now"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "attribution_required": true,
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "category": "poster",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
       ]
     },
     {
@@ -3414,6 +3522,214 @@
       "category": "poster",
       "styles": [
         "illustration",
+        "retro"
+      ]
+    },
+    {
+      "id": "gpt-image-2-prompts-602",
+      "title_zh": "高端时尚杂志人像写真",
+      "title_en": "High-end Fashion Magazine Portrait Photography",
+      "prompt": "使用 {@refpic1} 作为唯一身份参考，保持五官、脸型、发型和身材比例一致，生成一组高端时尚杂志人像写真。成年东亚女性，黑色微乱低盘发，少量碎发自然垂落，妆容干净高级，眼神温柔又带一点神秘感。\n\n人物穿白色羽毛塑身上衣、黑色高腰短裤、黑色蕾丝长手套与蕾丝腿环，搭配黑色细带高跟鞋。部分画面佩戴黑色蕾丝眼罩，整体性感但克制，不低俗、不暴露。\n\n摄影棚内拍摄，深灰至暖米色渐变背景，强烈金色逆光从人物后方照射，形成柔和轮廓光和发丝光，空气中有轻微烟雾与漂浮的白色羽毛。电影级暖色调，柔和高光，真实皮肤质感，浅景深，细腻颗粒，复古胶片氛围，高级时装广告摄影。\n\n分别生成不同构图和动作：\n\n蕾丝眼罩近景肖像，双臂自然抬起，神情安静神秘。\n全身背身站立，微微回头看镜头，姿态自然优雅。\n半身侧脸，佩戴蕾丝眼罩，烟雾环绕，强烈金色逆光。\n坐在铺满羽毛的地面，身体侧坐，微笑看向镜头。\n正面站立，一只手轻扶后脑，羽毛从空中飘落。\n\n加入极简高级杂志排版，使用超大英文衬线字体与轻微横向故障效果，可出现：\n\nVEIL / BACKLIGHT / MUSE / ECHO / PLUME\n\n画面边缘加入少量英文说明、期刊编号、系列名称和摄影棚标识，排版留白自然，不遮挡人物面部。竖版海报构图，3:4比例，每张单独生成，不拼图。\n\n负面要求：\n不要过度磨皮，不要塑料皮肤，不要夸张身材，不要畸形手脚，不要僵硬姿势，不要过度暴露，不要廉价影楼感，不要杂乱文字，不要人物变脸，不要多余肢体",
+      "image": "images/gpt-image-2-prompts-602.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 1,
+      "variables": [],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo",
+        "retro"
+      ]
+    },
+    {
+      "id": "youmind-gpt-image-2-120",
+      "title_zh": "电商主图 - LEGO 人仔变身",
+      "title_en": "E-commerce Main Image - LEGO Minifigure Transformation",
+      "prompt": "将{@refpic1}中所有可见的人物转换为逼真的 LEGO 风格人仔玩具，同时保留每个人可识别的身份、发型、服装、颜色、配饰、相对身高、姿势以及彼此之间的关系。\n\n格式锁定 — 不可协商\n垂直 3:4 宽高比。\n全身产品构图。\n所有人仔必须从头到脚完全可见。\n不要生成方形、横向、宽屏、特写、裁剪或半身构图。\n\n人数锁定 — 不可协商\n检测{@refpic1}中所有可见人物。\n如果有 1 个人，创建 1 个 LEGO 风格人仔。\n如果有 2 个人，创建 2 个 LEGO 风格人仔。\n如果有 3 个或更多人，创建相同数量的 LEGO 风格人仔。\n不要移除、合并、忽略、重复或替换任何人物。\n{@refpic1}中可见的每个人都必须作为独立的 LEGO 风格人仔出现。\n\n参考锁定 — 不可协商\n使用{@refpic1}作为所有主题的唯一参考。\n尽可能在简化的 LEGO 人仔风格中保留每个人可识别的面部特征。\n保持每个人的发型和发色，并将其调整为模塑的 LEGO 风格塑料发件。\n保留每个人的面部表情、服装颜色、服装设计、可见图案、配饰和造型。\n最终的人仔必须清晰地代表被转化为 LEGO 风格玩具形式的同一个人物。\n不要创建通用的人仔。\n不要重新设计服装或发明新的配饰。\n\n服装细节锁定\n尽可能准确地以 LEGO 人仔形式重现每个人的服装。\n保留确切的服装调色板、层次结构、服装类型、领口形状、领线、袖子、夹克形状、裤子或裙子样式、鞋子、可见图案、接缝、纽扣、拉链、腰带、标志、珠宝、包袋、眼镜、帽子和配饰。\n将真实服装转化为带有干净玩具风格线条的印刷 LEGO 躯干和腿部图形。\n外套应呈现为模塑或印刷的 LEGO 风格服装细节。\n鞋子应简化为 LEGO 脚/腿印花，同时保持原始颜色和风格。\n不要用通用的 LEGO 服装替换服装。\n不要过度简化服装以至于失去原始造型。\n\n群体构图\n保持与{@refpic1}相同的人数。\n保留主体之间的关系。\n保留相对身高差异。\n保留基本姿势方向和肢体语言。\n如果{@refpic1}显示一对情侣，创建匹配的 LEGO 风格情侣。\n如果{@refpic1}显示一个团体，将整个团体创建为独立的人仔。\n以干净的产品风格构图自然地将人仔排列在一起。\n\nLEGO 人仔结构\n对每个人仔使用真实的 LEGO 风格比例。\n圆柱形头部。\n简化的印刷面部特征。\n块状躯干。\n每个躯干上的印刷服装细节。\nSta",
+      "image": "images/youmind-gpt-image-2-120.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 1,
+      "variables": [],
+      "license": "CC-BY-4.0",
+      "attribution_required": true,
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2",
+      "category": "product",
+      "styles": [
+        "three_d",
+        "photo_realistic"
+      ]
+    },
+    {
+      "id": "devanshug-4",
+      "title_zh": "男子与手工纸艺：折纸与微缩人偶",
+      "title_en": "Man with Handcrafted Paper Art: Origami & Miniature Doll",
+      "prompt": "{\n  \"imageStructureAndComposition\": {\n    \"framingAndAngle\": \"The image has a horizontal framing (landscape format), acting as a close-up that fills the frame with the main subject. The viewing angle is slightly downward (high-angle) in relation to the table surface and the eye level of the origami figures, offering a perspective of observing the miniature universe.\",\n    \"composition\": \"The layout implicitly follows the Rule of Thirds. The origami figures are positioned in the lower and central third, constituting the main focal point. The person's face occupies the upper left third, and their right hand, holding the umbrella, creates a diagonal guiding line that establishes the visual and narrative connection between the person and the objects.\",\n    \"planesAndDepthOfField\": \"The depth of field is extremely shallow (narrow), characteristic of a large aperture (low f-stop). Sharp and precise focus is applied to the origami figures and the table surface. The person's face and the further hand are slightly out of focus, while the background (the dark area and the lamp) features intense (bokeh) and soft blur, isolating the subjects.\"\n  },\n  \"subjectAndElements\": {\n    \"modelHuman\": \"An individual (whose face and hair will be based on {@refpic1}), leans over the scene with an expression of concentration or contemplation. Light primarily falls on part of their face. Wears an olive-green t-shirt, visible in the upper left corner.\",\n    \"origami\": {\n      \"description\": \"Two complex origami objects, folded from paper with black and white printed text (similar to newspaper), rest on the table:\",\n      \"figures\": [\n        \"A raccoon figure in a quadrupedal stance, with distinctive facial details and stripes created by the paper's pattern and folds.\",\n        \"A humanoid boy (doll larger than the raccoon) standing, with a felt body and hair, disheveled brown hair, black eyes, light skin, wearing clothes (collared shirt, tie, and shorts) made of newspaper folds. The figure holds an open umbrella, also made of the same paper, supported by a thin handle.\"\n      ]\n    },\n    \"environmentAndObject\": \"The miniatures are arranged on a dark, polished wooden surface, which subtly reflects light (wood details are visible). In the upper right part of the frame, a desk lamp with a cylindrical shade is visible, acting as the light source.\"\n  },\n  \"aestheticsAndLighting\": {\n    \"aesthetics\": \"The image has a conceptual/narrative and macro object photography aesthetic, conveying an atmosphere of intimacy and contemplation.\",\n    \"lighting\": \"The scene is illuminated by a single artificial light (key light), directional and intense, emanating from the lamp in the upper right corner. This light is soft, due to the lamp shade, but creates defined and elongated cast shadows on the table surface, indicating a punctual and lateral light source to the objects.\",\n    \"colorTemperatureAndWhiteBalance\": \"There is a strong predominance of warm tones (amber, golden, and saturated yellow), characteristic of tungsten or incandescent lighting. The White Balance has been adjusted to emphasize this warm nocturnal ambiance.\",\n    \"saturationAndContrast\": \"Saturation is low in colors, with the exception of the strong yellow hue of the lighting. Contrast is high, driven by the large dynamic range between the brightness of the light and the deep shadow areas (dark background and cast shadows).\",\n    \"exposurePresumed\": \"Exposure is calibrated for the illuminated main object. The background is intentionally underexposed to create the dark environment and direct the gaze to the center of interest. The use of a large aperture (low f-stop) and a low to moderate ISO (to maintain quality and low noise) is probable.\",\n    \"lensPresumed\": \"The effect of high magnification and shallow depth of field suggest the use of a macro lens or a short telephoto lens with a large aperture, optimized for close-up.\"\n  }\n}",
+      "image": "images/devanshug-4.webp",
+      "recommended_model": "GPT Image",
+      "ref_count": 1,
+      "variables": [],
+      "license": "MIT",
+      "attribution_required": false,
+      "source_url": "https://github.com/devanshug2307/Awesome-AI-Image-Prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
+    },
+    {
+      "id": "devanshug-116",
+      "title_zh": "复古棕褐色肖像：1930 年代时装风格中的两位女性",
+      "title_en": "Vintage Sepia Portrait: Two Women in 1930s Fashion",
+      "prompt": "Imagine you are a professional photo restorer. Restore {@refpic1} perfectly. Make it sharp and improve resolution. Get rid of scratches. Make it a way it would look if it was taken now. \n\nPhoto of my great-grandmother. I use Google Nano Banana Pro in Adobe Firefly app.",
+      "image": "images/devanshug-116.webp",
+      "recommended_model": "GPT Image",
+      "ref_count": 1,
+      "variables": [],
+      "license": "MIT",
+      "attribution_required": false,
+      "source_url": "https://github.com/devanshug2307/Awesome-AI-Image-Prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "retro"
+      ]
+    },
+    {
+      "id": "devanshug-171",
+      "title_zh": "欢乐情侣圣诞肖像，搭配节日礼物",
+      "title_en": "Joyful Couple Christmas Portrait with Festive Gifts",
+      "prompt": "{\n  \"generation_request\": {\n    \"meta_data\": {\n      \"tool\": \"NanoBanana Pro\",\n      \"task_type\": \"text_to_image_photoreal_couple_christmas_lifestyle\",\n      \"version\": \"v1.1\",\n      \"priority\": \"high\"\n    },\n    \"references\": {\n      \"reference_images\": {\n        \"person_A_male\": \"{@refpic1}\",\n        \"person_B_female\": \"{@refpic2}\",\n        \"pose_mood_reference\": \"{@refpic3}\"\n      },\n      \"reference_rules\": {\n        \"preserve_identity_person_A\": true,\n        \"preserve_identity_person_B\": true,\n        \"identity_lock_strength_A\": 0.995,\n        \"identity_lock_strength_B\": 0.995,\n        \"face_similarity_priority\": \"MAX\",\n        \"preserve_facial_proportions\": true,\n        \"preserve_eye_shape_nose_lips_jawline\": true,\n        \"keep_age_and_gender_consistent\": true,\n        \"no_beautify_no_face_morph\": true,\n        \"do_not_copy_any_unprovided_identity\": true\n      }\n    },\n    \"output_settings\": {\n      \"aspect_ratio\": \"3:4\",\n      \"orientation\": \"portrait\",\n      \"resolution\": \"ultra_high_res\",\n      \"render_style\": \"raw_lifestyle_flash_photo\",\n      \"sharpness\": \"high_subject_soft_background\",\n      \"film_grain\": \"subtle\",\n      \"color_grade\": \"warm_cozy\"\n    },\n    \"creative_prompt\": {\n      \"scene_summary\": \"A candid, cozy Christmas living-room photo of a couple sitting closely in front of a decorated Christmas tree. The woman (identity locked to Person B) sits in the foreground, slightly angled toward camera, smiling warmly with glossy red lips, holding a large wine glass with red wine in her right hand. She wears a strapless black textured/feathered mini dress (photoreal fabric), minimal jewelry, and long straight or softly wavy black hair. The man (identity locked to Person A) sits behind her, leaning in from the left, smiling at the camera, wearing a cream/white short-sleeve shirt and light beige pants. His arm wraps around her waist in a natural cuddle pose. The floor is filled with wrapped presents and gift bags in the foreground. The Christmas tree is lush with red ribbon garlands and ornaments. Realistic on-camera flash look, slightly dim room, warm shadows, authentic home vibe.\",\n      \"composition\": {\n        \"framing\": \"portrait medium shot, couple centered, woman dominant in frame, man behind her slightly left\",\n        \"camera_angle\": \"slightly above eye level, handheld\",\n        \"depth_of_field\": \"moderate DOF; faces tack sharp; tree and gifts slightly softer\",\n        \"props\": \"wine glass in woman’s hand; multiple wrapped gifts in foreground; no extra random objects\"\n      },\n      \"environment\": {\n        \"location\": \"cozy living room at night\",\n        \"tree_decor\": \"classic warm holiday decor: red ribbons, gold/neutral ornaments, subtle lights\",\n        \"gift_wrap\": \"assorted gift bags and wrapped boxes with ribbons, realistic paper textures\"\n      },\n      \"lighting_and_camera\": {\n        \"capture_style\": \"real smartphone/compact-camera flash photo\",\n        \"lighting\": \"single on-camera flash as main light; warm ambient spill from tree lights; natural shadows\",\n        \"realism\": \"natural skin texture, realistic pores, no over-smoothing\",\n        \"lens_feel\": \"28–35mm equivalent\",\n        \"noise\": \"subtle low-light grain (authentic)\"\n      },\n      \"strict_rules\": [\n        \"Exactly 2 people only (Person A + Person B)\",\n        \"Both faces must match their respective references exactly (no identity drift)\",\n        \"Keep the same couple pose: man behind hugging, woman in front holding wine glass\",\n        \"Photoreal candid flash look (not studio)\",\n        \"No text, no logos, no watermark\"\n      ]\n    },\n    \"negative_prompt\": [\n      \"identity drift\",\n      \"different face\",\n      \"face swap artifacts\",\n      \"beautify filter\",\n      \"plastic skin\",\n      \"over-smoothed face\",\n      \"cgi look\",\n      \"anime\",\n      \"cartoon\",\n      \"extra people\",\n      \"extra limbs\",\n      \"deformed hands\",\n      \"extra fingers\",\n      \"blurred faces\",\n      \"text\",\n      \"logo\",\n      \"watermark\"\n    ]\n  }\n}",
+      "image": "images/devanshug-171.webp",
+      "recommended_model": "GPT Image",
+      "ref_count": 3,
+      "variables": [],
+      "license": "MIT",
+      "attribution_required": false,
+      "source_url": "https://github.com/devanshug2307/Awesome-AI-Image-Prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "retro"
+      ]
+    },
+    {
+      "id": "devanshug-175",
+      "title_zh": "日落时分优雅露背裙人像 | 黄金时刻时尚",
+      "title_en": "Elegant Backless Dress Portrait at Sunset | Golden Hour Fashion",
+      "prompt": "{\n  \"image_prompt\": {\n    \"reference\": {\n      \"face_identity\": \"{@refpic1}\",\n      \"identity_lock\": true,\n      \"face_accuracy\": \"100% identical to {@refpic1} — same facial structure, proportions, skin texture, eye shape, lips, nose, and expression\"\n    },\n\n    \"subject\": {\n      \"type\": \"young woman\",\n      \"appearance\": {\n        \"hair\": {\n          \"color\": \"dark brown\",\n          \"style\": \"elegant messy bun with soft loose strands framing the face\"\n        },\n        \"skin\": {\n          \"tone\": \"same as {@refpic1}\",\n          \"texture\": \"natural, smooth, realistic\"\n        },\n        \"expression\": \"confident, soft, slightly sultry gaze\",\n        \"gaze\": \"looking back over shoulder toward camera\"\n      },\n      \"pose\": {\n        \"stance\": \"standing sideways on a balcony\",\n        \"body_position\": \"back partially turned, shoulders angled, head turned toward camera\",\n        \"arms\": {\n          \"right\": \"relaxed by side holding jewelry\",\n          \"left\": \"resting lightly near hip\"\n        },\n        \"posture\": \"elegant, poised, relaxed\"\n      }\n    },\n\n    \"outfit\": {\n      \"dress\": {\n        \"type\": \"long satin evening dress\",\n        \"color\": \"deep red\",\n        \"fit\": \"form-fitting, flowing at the bottom\",\n        \"back_design\": \"open back with thin crisscross spaghetti straps\",\n        \"fabric\": \"silky, smooth, light-reflective\"\n      },\n      \"accessories\": {\n        \"earrings\": \"gold hoop earrings\",\n        \"bracelet\": \"gold bracelet\",\n        \"rings\": \"minimal gold rings\"\n      }\n    },\n\n    \"environment\": {\n      \"location\": \"luxury balcony overlooking the sea\",\n      \"background\": [\n        \"calm ocean\",\n        \"green hills and trees\",\n        \"clear sky during sunset\"\n      ],\n      \"architecture\": \"white Mediterranean-style columns and railing\"\n    },\n\n    \"lighting\": {\n      \"type\": \"natural sunset lighting\",\n      \"quality\": \"soft, warm, golden-hour glow\",\n      \"effect\": \"gentle highlights on skin and dress, subtle shadows\"\n    },\n\n    \"composition\": {\n      \"shot_type\": \"medium-full body portrait\",\n      \"camera_angle\": \"slightly below shoulder level\",\n      \"framing\": \"subject centered, scenic background visible\",\n      \"style\": \"editorial fashion photograph\"\n    },\n\n    \"image_style\": {\n      \"realism\": \"highly photorealistic\",\n      \"detail\": \"sharp fabric texture, realistic skin tones\",\n      \"mood\": \"romantic, elegant, cinematic\",\n      \"resolution\": \"high resolution, professional quality\"\n    },\n\n    \"constraints\": {\n      \"no_face_change\": true,\n      \"no_identity_merge\": true,\n      \"no_beauty_overediting\": true,\n      \"preserve_reference_face\": true\n    }\n  }\n}",
+      "image": "images/devanshug-175.webp",
+      "recommended_model": "GPT Image",
+      "ref_count": 1,
+      "variables": [],
+      "license": "MIT",
+      "attribution_required": false,
+      "source_url": "https://github.com/devanshug2307/Awesome-AI-Image-Prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
+    },
+    {
+      "id": "devanshug-178",
+      "title_zh": "情侣在雪地里画心形雪天使 | 冬季浪漫写真",
+      "title_en": "Couple Making Snow Angels in Heart | Winter Romance Photo",
+      "prompt": "{\n  \"generation_request\": {\n    \"meta_data\": {\n      \"tool\": \"NanoBanana Pro\",\n      \"task_type\": \"photoreal_cinematic_winter_couple_snow_heart_close\",\n      \"version\": \"v1.2_SNOW_HEART_COUPLE_FACE_VISIBLE_CLOSER\",\n      \"priority\": \"highest\"\n    },\n    \"references\": {\n      \"{@refpic1}\": {\n        \"slot\": 1,\n        \"purpose\": \"FEMALE_IDENTITY_LOCK\",\n        \"strict_identity_lock\": true\n      },\n      \"{@refpic2}\": {\n        \"slot\": 2,\n        \"purpose\": \"MALE_IDENTITY_LOCK\",\n        \"strict_identity_lock\": true\n      },\n      \"{@refpic3}\": {\n        \"source\": \"{@refpic3}\",\n        \"purpose\": \"COMPOSITION_CONCEPT_LOCK_HEART_IN_SNOW\",\n        \"strict_lock\": true,\n        \"no_layout_drift\": false,\n        \"preserve_scene_logic\": true\n      }\n    },\n    \"output_settings\": {\n      \"aspect_ratio\": \"4:5\",\n      \"orientation\": \"portrait\",\n      \"resolution\": \"ultra_high_res\",\n      \"render_style\": \"ultra_photoreal_cinematic_winter_photo\",\n      \"sharpness\": \"crisp_faces_natural\",\n      \"film_grain\": \"subtle_analog\",\n      \"color_grade\": \"cool_winter_clean\"\n    },\n    \"hard_constraints\": [\n      \"Exactly 2 people only (one female, one male).\",\n      \"Faces must match {@refpic1} and {@refpic2} with maximum similarity (no face morph).\",\n      \"A large heart shape is carved/drawn in fresh snow around them (clear continuous outline).\",\n      \"Camera is closer than {@refpic3}: faces clearly visible and readable.\",\n      \"Top-down / high-angle aerial look preserved, but tighter crop (less empty snow).\",\n      \"Photorealistic anatomy, correct proportions, no beautify filter.\",\n      \"No text, no logos, no watermark.\"\n    ],\n    \"camera\": {\n      \"style\": \"drone / high-angle overhead photo\",\n      \"lens\": \"35mm equivalent (tighter than wide)\",\n      \"aperture\": \"f/4\",\n      \"focus\": \"sharp on both faces and upper bodies\",\n      \"shutter_speed\": \"1/800\",\n      \"iso\": 200,\n      \"white_balance\": \"cool daylight\"\n    },\n    \"lighting\": {\n      \"type\": \"bright winter daylight\",\n      \"contrast\": \"medium\",\n      \"shadows\": \"soft but defined (sun slightly off-axis)\",\n      \"snow_detail\": \"high micro-contrast showing footprints and carved edges\"\n    },\n    \"prompt\": {\n      \"scene_summary\": \"A cinematic overhead winter photo of a couple lying on fresh snow inside a large hand-drawn heart outline. The camera is closer than {@refpic3} so their faces are clearly visible and recognizable (readable facial features, eyes and smiles). They lie side-by-side near the center of the heart, bodies slightly angled toward each other. Their arms are spread outward in a joyful pose.\\n\\nKey updates (closer framing):\\n- Tight crop: the heart outline still fully visible, but with much less empty snow around it.\\n- Faces are large enough in frame to see expressions clearly (no tiny distant faces).\\n- Preserve the carved heart texture: double-track lines, rough snow granules, footprints and shovel/boot marks around the outline.\\n\\nWardrobe (match {@refpic3} vibe but realistic):\\n- Male: bright red winter jacket, dark pants, winter gloves.\\n- Female: light/cream winter outfit (jacket + pants), gloves.\\n\\nRealism:\\n- Snow surface shows compressed areas under their backs and arms.\\n- Natural hair peeking from hats/hoods; subtle wind.\\n- No CGI; real photographic texture.\"\n    },\n    \"negative_prompt\": [\n      \"extra people\",\n      \"tiny faces\",\n      \"faces not visible\",\n      \"blurry faces\",\n      \"identity drift\",\n      \"face morph\",\n      \"deformed limbs\",\n      \"extra fingers\",\n      \"cartoon\",\n      \"anime\",\n      \"cgi\",\n      \"plastic skin\",\n      \"over-smoothing\",\n      \"text\",\n      \"logo\",\n      \"watermark\"\n    ]\n  }\n}",
+      "image": "images/devanshug-178.webp",
+      "recommended_model": "GPT Image",
+      "ref_count": 3,
+      "variables": [],
+      "license": "MIT",
+      "attribution_required": false,
+      "source_url": "https://github.com/devanshug2307/Awesome-AI-Image-Prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
+    },
+    {
+      "id": "devanshug-248",
+      "title_zh": "夏日海滩时尚：穿粉色上衣和蓝色裙子的年轻女子",
+      "title_en": "Summer Beach Fashion: Young Woman in Pink & Blue",
+      "prompt": "{\n  \"image_prompt\": {\n    \"reference\": {\n      \"face_identity\": \"{@refpic1}\",\n      \"identity_lock\": true,\n      \"face_accuracy\": \"100% identical to reference — preserve exact facial structure, proportions, skin texture, eye shape, lips, and overall identity\"\n    },\n\n    \"subject\": {\n      \"type\": \"young woman\",\n      \"appearance\": {\n        \"hair\": {\n          \"color\": \"dark brown\",\n          \"style\": \"long, loose, flowing down the back\",\n          \"accessory\": \"light headscarf tied softly around the head\"\n        },\n        \"skin\": {\n          \"tone\": \"same as {@refpic1}\",\n          \"texture\": \"natural, sun-kissed, realistic\"\n        },\n        \"expression\": \"soft smile\",\n        \"emotion\": \"cheerful, relaxed\",\n        \"gaze\": \"looking back toward the camera over shoulder\"\n      },\n      \"pose\": {\n        \"body_orientation\": \"standing on the shoreline, body facing the ocean\",\n        \"upper_body\": \"slightly twisted toward camera\",\n        \"shoulders\": \"relaxed\",\n        \"hands\": \"resting naturally by sides\",\n        \"posture\": \"casual and playful\"\n      }\n    },\n\n    \"outfit\": {\n      \"top\": {\n        \"type\": \"halter-style crop top\",\n        \"color\": \"pink\",\n        \"fit\": \"fitted, beachwear style\",\n        \"details\": \"tie at the neck, open back\"\n      },\n      \"bottom\": {\n        \"type\": \"flowy skirt\",\n        \"color\": \"light blue\",\n        \"material\": \"lightweight, semi-sheer fabric\",\n        \"fit\": \"loose and breezy\"\n      },\n      \"accessories\": {\n        \"jewelry\": \"minimal or none\",\n        \"footwear\": \"barefoot on sand\"\n      }\n    },\n\n    \"environment\": {\n      \"location\": \"sandy beach shoreline\",\n      \"background\": [\n        \"gentle ocean waves\",\n        \"open sea\",\n        \"distant landforms on horizon\",\n        \"clear blue sky\"\n      ],\n      \"ground\": \"golden sand near waterline\"\n    },\n\n    \"lighting\": {\n      \"type\": \"natural daylight\",\n      \"time_of_day\": \"late afternoon\",\n      \"quality\": \"soft and warm sunlight\",\n      \"effect\": \"even illumination with natural highlights\"\n    },\n\n    \"composition\": {\n      \"shot_type\": \"full-body outdoor portrait\",\n      \"camera_angle\": \"eye-level\",\n      \"framing\": \"subject slightly off-center with ocean filling background\",\n      \"style\": \"candid beach lifestyle photo\"\n    },\n\n    \"image_style\": {\n      \"realism\": \"highly photorealistic\",\n      \"detail\": \"sharp facial features, natural fabric textures, clear environment\",\n      \"mood\": \"light, carefree, summery\",\n      \"resolution\": \"high resolution\"\n    },\n\n    \"constraints\": {\n      \"no_face_change\": true,\n      \"no_identity_merge\": true,\n      \"no_beauty_overediting\": true,\n      \"maintain_original_features\": true\n    }\n  }\n}",
+      "image": "images/devanshug-248.webp",
+      "recommended_model": "GPT Image",
+      "ref_count": 1,
+      "variables": [],
+      "license": "MIT",
+      "attribution_required": false,
+      "source_url": "https://github.com/devanshug2307/Awesome-AI-Image-Prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
+    },
+    {
+      "id": "evolink-371",
+      "title_zh": "超现实卡通肖像模板",
+      "title_en": "Surreal Cartoon Portrait Template",
+      "prompt": "Vertical bizarre flat cartoon portrait of {@refpic1} with a high geometric head shape, a long narrow neck, huge round eyes, a tiny mouth and an unflappable laugh, dressed in {@refpic1}, with a {@object_or_creature} sitting on their head like a living hat. Pure black outline, smooth color fills, simple face shapes, rare drawings on animal fur or skin, playful surreal character design, bold graphic palette {@color}. Background decorations: {@environment_decorations_from_location_scene}, made using simplified shapes, clear depth, a small amount of scenery from the environment and a clear cartoon perspective. Clear digital illustration, vertical framing in the form of a poster, no realism, no 3D rendering, no picturesque shading, aspect ratio 4:5.",
+      "image": "images/evolink-371.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 1,
+      "variables": [
+        {
+          "name": "object_or_creature",
+          "default": ""
+        },
+        {
+          "name": "color",
+          "default": ""
+        },
+        {
+          "name": "environment_decorations_from_location_scene",
+          "default": ""
+        }
+      ],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
+      "category": "poster",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
+    },
+    {
+      "id": "evolink-428",
+      "title_zh": "九宫格产品广告大片",
+      "title_en": "Nine-Frame Product Campaign",
+      "prompt": "Generate a 3×3 image grid (3:4 aspect ratio) for a luxury commercial campaign centered on {@refpic1}.\n\nEach of the nine frames should deliver a unique visual concept while keeping the product visually identical throughout.\n\nThe nine concepts:\n1. Hero still life with a bold, iconic arrangement\n2. Extreme macro revealing surface texture and material detail\n3. Liquid or particle dynamics wrapping around the product\n4. Minimalist sculptural staging with abstract geometry\n5. Floating elements that convey lightness and forward-thinking design\n6. Close-up sensory shot focused on tactile realism\n7. Color-concept scene drawn from the product's own palette\n8. Symbolic ingredient or component abstraction\n9. Surreal but refined blend of realism and imagination\n\nProduct rules: maintain 100% fidelity to the product's shape, proportions, label, type, color, and branding. No distortion or redesign. Clean product-to-background separation.\n\nLighting and finish: soft controlled studio lighting, subtle highlights, realistic shadows, ultra-sharp focus, high dynamic range, editorial luxury aesthetic.\n\nMood: polished, modern, hyperreal, aspirational. Built for brand sites, social grids, and digital billboards.",
+      "image": "images/evolink-428.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 1,
+      "variables": [],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
+        "three_d"
+      ]
+    },
+    {
+      "id": "evolink-455",
+      "title_zh": "使用 GPT-Image 2 修复老影像",
+      "title_en": "Old Footage Restoration with GPT-Image 2",
+      "prompt": "Transform the {@refpic1} into a high resolution digital photo that looks like it was taken yesterday. Make it look like it was taken with a Canon EOS R6. Cinematic color grading and lighting. Keep details the same, only change the quality and resolution.\n\nOnce GPT-Image 2 gives you the first ultra high quality image, upload the rest of your stills and input the following prompt: do the same for these {@refpic2}  Download all the ultra high quality images",
+      "image": "images/evolink-455.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 2,
+      "variables": [],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
+      "category": "other",
+      "styles": [
+        "photo_realistic",
         "retro"
       ]
     }

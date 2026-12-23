@@ -1,6 +1,6 @@
 # Image Prompt Templates
 
-一组用于 AI 图像生成的**提示词模板**（162 条），带示例图、参考图槽位与文本变量占位。
+一组用于 AI 图像生成的**提示词模板**（178 条），带示例图、参考图槽位与文本变量占位。
 数据全部放在这个仓库里：客户端只需拉 `index.json`，图片是仓库里的 `images/` 下的 webp。
 
 ## 文件
@@ -17,7 +17,7 @@ NOTICE.md         来源与授权
 {
   "schema": "image-prompt-templates",
   "schemaVersion": 1,
-  "count": 162,
+  "count": 178,
   "imageFormat": "webp",
   "templates": [
     {

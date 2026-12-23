@@ -4,17 +4,19 @@
 
 ## 协议分布
 
-- CC0-1.0: 130
-- MIT: 17
-- CC-BY-4.0: 15
+- CC0-1.0: 137
+- MIT: 24
+- CC-BY-4.0: 17
 
 ## 来源仓库
 
-- https://github.com/tigerowo/awesome-gpt-image-2-prompts (130)
-- https://github.com/ZeroLu/awesome-gpt-image (1)
+- https://github.com/tigerowo/awesome-gpt-image-2-prompts (134)
+- https://github.com/ZeroLu/awesome-gpt-image (2)
 - https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts (16)
-- https://github.com/YouMind-OpenLab/awesome-gpt-image-2 (3)
-- https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts (12)
+- https://github.com/YouMind-OpenLab/awesome-gpt-image-2 (4)
+- https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts (13)
+- https://github.com/devanshug2307/Awesome-AI-Image-Prompts (6)
+- https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts (3)
 
 ## 说明
 
