@@ -1,8 +1,8 @@
 {
   "schema": "image-prompt-templates",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T10:52:49.137Z",
-  "count": 148,
+  "updatedAt": "2026-12-23T03:33:48.648Z",
+  "count": 162,
   "imageFormat": "webp",
   "imageMaxSide": 1280,
   "placeholderSyntax": {
@@ -1313,6 +1313,24 @@
       ]
     },
     {
+      "id": "gpt-image-2-prompts-248",
+      "title_zh": "电商主图 - 微缩立体模型护肤品广告",
+      "title_en": "E-commerce Main Image - Miniature Diorama Skincare Advertisement",
+      "prompt": "A hyper-realistic miniature diorama product advertisement featuring an oversized luxury skincare pump bottle labeled \"LUXEVEIL Skin Science – Radiance Nourishing Body Lotion\" in cream/beige with a polished gold pump top, placed on a circular platform. Tiny figurine construction workers dressed in yellow coveralls and white hard hats swarm around the bottle climbing scaffolding, painting the bottle with rollers, operating a tower crane, working near industrial tanks and pipework, and unloading a miniature flatbed truck. The scene includes metal scaffolding structures, industrial silos, orange traffic cones, wooden barricades, and storage barrels. The overall color palette is warm beige, cream, gold, and mustard yellow. Studio photography style with soft diffused lighting, no shadows, clean beige background. The concept metaphorically shows workers \"crafting\" or \"building\" the perfect lotion. Tilt-shift miniature aesthetic, ultra-detailed, commercial product photography, 8K resolution, photorealistic CGI render.",
+      "image": "images/gpt-image-2-prompts-248.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 0,
+      "variables": [],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "product",
+      "styles": [
+        "three_d",
+        "photo_realistic"
+      ]
+    },
+    {
       "id": "gpt-image-2-prompts-253",
       "title_zh": "电商主图 - 可持续T恤可种植标签广告",
       "title_en": "E-commerce Main Image - Sustainable T-Shirt Plantable Tag Ad",
@@ -2315,6 +2333,29 @@
       ]
     },
     {
+      "id": "gpt-image-2-prompts-374",
+      "title_zh": "Play-Doh 城市编辑插画",
+      "title_en": "Play-Doh City Editorial",
+      "prompt": "Create an ultra-charming 3:4 editorial illustration of a five-year-old child sitting at a cozy craft table, happily building a handmade Play-Doh miniature {@city_name}. The entire world must clearly look sculpted by a real child using colorful Play-Doh clay - soft rounded shapes, uneven geometry, tiny fingerprints, squished textures, slightly crooked buildings, playful proportions, imperfect symmetry, and adorable handcrafted charm. The miniature city should include recognizable landmarks, bridges, rivers, cafés, food stalls, apartment buildings, parks, trains, buses, tiny clay people, trees, clouds, and playful neighborhood scenes. Dense with delightful micro-details while remaining organized and cozy. The child should feel authentic and natural, wearing casual everyday clothing with a curious, proud expression. Avoid stereotypes or costume-like styling. Visual style: premium children’s editorial illustration, soft claymation-inspired rendering, miniature diorama photography mood, whimsical storytelling, high-end family travel magazine aesthetic, ultra detailed, handcrafted warmth. Lighting & color: bright neutral daylight, soft diffused natural indoor lighting, airy Scandinavian editorial mood, crisp whites, fresh pastel Play-Doh palette, slightly cool-neutral white balance, clean highlights, luminous soft shadows. Avoid yellow tint, orange cast, sepia tone, moody cinematic lighting, neon oversaturation, or dark shadows. The city must feel genuinely handmade by a talented five-year-old - playful, imperfect, emotional, and imaginative, never like professional miniature modeling or hyperreal sculpture. No fake text, logos, watermarks, AI artifacts, hyperreal architecture, or over-polished miniature aesthetics. Bottom-right corner: small handwritten white crayon sentence: Let’s play in {@city_name} The handwriting should feel naturally childlike, cute, uneven, and readable.",
+      "image": "images/gpt-image-2-prompts-374.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 0,
+      "variables": [
+        {
+          "name": "city_name",
+          "default": ""
+        }
+      ],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "poster",
+      "styles": [
+        "three_d",
+        "illustration"
+      ]
+    },
+    {
       "id": "gpt-image-2-prompts-391",
       "title_zh": "Y2K 赛博流行风杂志编辑大片",
       "title_en": "Y2K Cyber-Pop Editorial Shot",
@@ -2329,6 +2370,24 @@
       "category": "portrait",
       "styles": [
         "photo_realistic",
+        "retro"
+      ]
+    },
+    {
+      "id": "gpt-image-2-prompts-400",
+      "title_zh": "插画风 2027 年桌面日历",
+      "title_en": "Illustrated 2027 Desktop Calendar",
+      "prompt": "use {@refpic1} to create a desktop calendar for January-December 2027. Format: A4 vertical. Features: Korean illustration style, distinct character features, natural expressions, full-body composition, dynamic poses, exquisite clothing details, hand-drawn doodle style, splatter brushstrokes, free lines, a mix of pastels and ink, comic sketch texture, simple white background, symbolic elements around the edges, strong atmosphere, high detail, high quality.",
+      "image": "images/gpt-image-2-prompts-400.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 1,
+      "variables": [],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "other",
+      "styles": [
+        "illustration",
         "retro"
       ]
     },
@@ -2502,6 +2561,99 @@
       ]
     },
     {
+      "id": "gpt-image-2-prompts-504",
+      "title_zh": "折纸食物海报",
+      "title_en": "Origami Food Poster",
+      "prompt": "INPUT: {@dish}\n\nSYSTEM: Render the input as a master-folded origami and paper-craft architectural sculpture. Do not hardcode paper types unless inevitable. Infer the fold-geometry logic, structural load-bearing creases, layer-separation mechanics, color-blocking strategy, and the tactile grain direction of the materials.\n\nSEMANTIC SOLVE: ORIGAMI_FOOD_AUTOPSY =\n  (INFER(fold_geometry FROM mountain_valley_ratio + structural_crease_load + interlocking_tabs + negative_space_utilization) ::5) +\n  (INFER(material_logic FROM paper_grain_direction + GSM_weight + surface_coating + edge_burnishing + adhesive_visibility) ::4) +\n  (INFER(color_blocking FROM ingredient_color_mapping + contrast_hierarchy + gradient_paper_layering + visual_weight_distribution) ::4) +\n  (INFER(hidden_craft FROM fold_sequence_complexity + tolerance_margins + tool_marks + humidity_warping_prevention) ::3) -\n  (messy torn paper + realistic food textures + digital 3D paper shaders + cluttered craft desk + childish simple folds) ::-4\n\nCOMPOSITION: One central food item completely reconstructed as an intricate, multi-layered paper-craft sculpture. The \"ingredients\" are represented by distinct, beautifully colored paper layers, cut and folded with razor-sharp precision. Show the \"exploded\" floating layers hovering above the base, revealing the internal fold structure and interlocking tabs.\n\nSTYLE DNA: Intricate paper cutting art ::0.35 high-end origami photography ::0.25 flat-shaded C4D stylization ::0.20 crisp vector-like edges ::0.15 soft directional macro lighting ::0.05\n\nOUTPUT: Soft off-white or pastel background, elegant minimalist typography, razor-sharp crisp edges, flawless flat-shaded colors with subtle paper grain textures, premium negative space.\n\nNEGATIVE: no holograms, no bioluminescent glows, no VR/AR elements, no realistic food photography, no messy torn paper edges, no visible digital 3D artifacts, no cluttered backgrounds, no watermark.",
+      "image": "images/gpt-image-2-prompts-504.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 0,
+      "variables": [
+        {
+          "name": "dish",
+          "default": "layered dish"
+        }
+      ],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "three_d",
+        "minimal_typo"
+      ]
+    },
+    {
+      "id": "gpt-image-2-prompts-513",
+      "title_zh": "冬日狼影电影感人像",
+      "title_en": "Winter Wolf Cinematic Portrait",
+      "prompt": "://t.co/1ZKQNHa8h4\n\nprompt:\n\nCinematic winter portrait of a young pale-skinned woman with long dark snow-dusted hair, standing closely behind a majestic gray wolf. She wears a fur-lined heavy winter coat, expression intense, calm and soulful, direct eye contact with camera. The wolf is calm and watchful with thick frost-covered fur and sharp golden intelligent eyes. Both subjects centered symmetrically, ultra-sharp focus on both sets of eyes. Background: softly blurred snow-covered forest, gentle snowfall, cold mist. Lighting: soft natural overcast winter light with diffused shadows, cinematic cool tones, subtle warmth in skin and eyes. Style: fine-art wildlife and cinematic portrait photography, ultra-realistic, 8K quality detail. Mood: quiet intensity, mystery, primal bond, reverence for nature. Portrait orientation, 2:3 aspect ratio.\n\n#AIart #GPTImage2",
+      "image": "images/gpt-image-2-prompts-513.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 0,
+      "variables": [],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
+    },
+    {
+      "id": "gpt-image-2-prompts-505",
+      "title_zh": "超现实主义历史时间线",
+      "title_en": "Surrealism History Timeline",
+      "prompt": "A surrealist historical timeline infographic poster in 16:9 horizontal format inspired by Salvador Dalí, featuring a dreamlike desert landscape where a long melting clock transforms into a winding historical timeline path across the composition, with floating doors, stretched shadows, levitating drawers, cracked stone statues, and impossible reflections merging into one symbolic world; the timeline should run diagonally from left to right like a dream corridor, with key surrealism dates placed inside small elegant labels, including 1917, 1924, 1929, 1936, 1940s and 1960s, each date connected to a strange symbolic object such as an eye, an egg, a telephone, a bird cage, a face, or a candle, all drawn with refined illusionistic detail; the background should be a warm twilight gradient blending sand beige, pale gold, faded blue and shadowy violet, with clouds that look like painted smoke and a horizon that bends unnaturally; the title should be placed at the top center in large dramatic serif typography reading SURREALISM, with the subtitle TIMELINE OF THE SUBCONSCIOUS beneath it in smaller elegant text; fact panels should be placed asymmetrically around the dreamscape, each one framed like a museum label but slightly distorted, with short sections labeled ORIGINS, MANIFESTO, KEY ARTISTS, DREAM LOGIC, FAMOUS WORKS, and LEGACY, plus a small DID YOU KNOW? box near the lower right with five original facts; the entire image should feel uncanny, poetic, intellectually rich, visually luxurious, and unmistakably surrealist, with no copied artwork, no logos, no modern UI, 16:9 horizontal ratio",
+      "image": "images/gpt-image-2-prompts-505.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 0,
+      "variables": [],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "infographic",
+      "styles": [
+        "illustration",
+        "retro"
+      ]
+    },
+    {
+      "id": "gpt-image-2-prompts-511",
+      "title_zh": "极简 Vogue 编辑大片封面",
+      "title_en": "Minimalist Vogue Editorial Cover",
+      "prompt": "Create a sophisticated high-fashion magazine cover portrait using the provided {@refpic1} only for the subject's identity and facial features. Transform the scene into a minimalist Vogue-inspired editorial cover that emphasizes timeless style, intellectual elegance, and refined simplicity.\n\nCOMPOSITION & FRAMING:\nVertical magazine cover format, approximately 4:5 aspect ratio. Upper-torso portrait composition, framed from mid-abdomen to slightly above the head. Subject positioned centrally with balanced negative space around the figure for luxury editorial typography. Clean, uncluttered layout with strong visual breathing room. Direct engagement with the camera creates intimacy and authority.\n\nPOSE & BODY LANGUAGE:\nThoughtful fashion-editorial pose with one hand partially covering the lower face, fingers resting naturally near the nose and lips. Opposite arm folded across the body creating subtle structure. Relaxed shoulders. Slight forward lean. Natural posture conveying intelligence, creativity, and effortless confidence. The pose should feel spontaneous rather than staged.\n\nFACIAL EXPRESSION:\nQuiet confidence, introspective gaze, subtle mystery, calm sophistication. Eyes focused directly toward the camera with a soft yet engaging expression. Emotion should communicate intelligence, artistic sensibility, modern elegance, and understated charisma. No exaggerated smile.\n\nFASHION STYLING:\nMinimalist luxury wardrobe centered around a crisp oversized white shirt. Premium cotton fabric with visible texture and natural folds. Open collar with clean lines. Slightly oversized silhouette creating modern proportions. Sleeves casually rolled or relaxed. Styling reflects contemporary luxury, Scandinavian minimalism, and timeless fashion essentials.\n\nACCESSORIES:\nThin silver metal-frame eyeglasses with minimalist design. Luxury wristwatch featuring a clean dial, refined metallic case, and understated elegance. Accessories should appear functional, sophisticated, and premium",
+      "image": "images/gpt-image-2-prompts-511.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 1,
+      "variables": [],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
+      ]
+    },
+    {
+      "id": "gpt-image-2-prompts-573",
+      "title_zh": "悬浮美食摄影系列",
+      "title_en": "Levitating Food Photography Set",
+      "prompt": "A professional studio food photography series showcasing deconstructed dishes captured mid-air in dramatic high-speed levitation. Set against a seamless dusty pink backdrop with soft, even studio lighting, the ingredients burst and float in dynamic formations. Featured dishes include a suspended tiramisu with its components (scoops of gelato, ladyfingers, mascarpone cream, and coffee beans) hovering in the air, borscht elements (beets, rye bread slices, fresh herbs) floating above a ceramic bowl of soup resting on a wooden board, and a sourdough toast topped with mashed avocado and a runny poached egg caught mid-split. Fine details like flying crumbs, spice particles, scattered herbs, and liquid droplets should be razor-sharp with a shallow depth of field. Soft shadows fall beneath the main suspended elements.",
+      "image": "images/gpt-image-2-prompts-573.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 0,
+      "variables": [],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "product",
+      "styles": [
+        "photo_realistic"
+      ]
+    },
+    {
       "id": "gpt-image-2-prompts-569",
       "title_zh": "Ray-Ban 巨型飞行员太阳镜广告",
       "title_en": "Ray-Ban Giant Aviator Ad",
@@ -2592,6 +2744,24 @@
       ]
     },
     {
+      "id": "gpt-image-2-prompts-598",
+      "title_zh": "虚拟涂鸦可爱复刻简化版",
+      "title_en": "Virtual Doodle Cute Recreation Simplified Version",
+      "prompt": "Use {@refpic1} as the exact identity reference. Keep the face, skin tone, hairstyle, accessories, and outfit exactly the same. Create a vertical full-body image of the real person standing beside their ink-twin doodle. The real person should look photorealistic with a playful, slightly embarrassed expression and a natural pose. The ink twin should be a rough black charcoal sketch on a clean white or light gray wall, matching the person's hairstyle, outfit, and pose only as a silhouette, but with exaggerated, chaotic energy. Add a few simple doodle effects like motion lines, stars, or hearts. Use soft natural daylight with a clean minimal background. Do not change the person's appearance or outfit. Do not make the twin a real person, colored cartoon, or flat shadow. Avoid repeated poses, bad hands, extra limbs, clutter, text, or watermarks.",
+      "image": "images/gpt-image-2-prompts-598.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 1,
+      "variables": [],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic",
+        "illustration"
+      ]
+    },
+    {
       "id": "gpt-image-2-prompts-613",
       "title_zh": "3D Pop-out Social Media Portrait 海报风格",
       "title_en": "3D Pop-out Social Media Portrait Poster Style",
@@ -2621,6 +2791,41 @@
         "photo_realistic",
         "three_d",
         "anime"
+      ]
+    },
+    {
+      "id": "gpt-image-2-prompts-618",
+      "title_zh": "午后咖啡馆",
+      "title_en": "Afternoon Café",
+      "prompt": "主体：\n画面中央，坐在街角咖啡馆的户外木制长椅上，通过吸管喝着透明杯中奶茶的年轻东亚裔女性。\n\n人物・表情：\n小巧的卵形脸庞，大大的深褐色瞳孔，细细的眉毛，挺直的鼻梁，淡粉色的嘴唇。黑褐色的头发高高盘起，薄薄的刘海和贴着脸颊的散落发丝。脸庞转向镜头，带着轻柔微笑的目光，柔和的粉色脸颊和自然的润泽妆容。\n\n服装・姿势：\n象牙白的细肩带罗纹上衣，灰米色的的高腰迷你裙，光泽的黑色及膝靴。右膝抬起搭在长椅上，左腿向前伸展，右手握着杯子，左手支撑长椅边缘。\n\n背景・光线：\n背景左侧是昏暗的咖啡馆窗户和暖色吊灯，木制长椅，前景左侧有圆形凳子、智能手机、烟灰缸、黑色手袋和熊形挂饰。画面右侧洒入柔和的午后自然光线，照亮双腿和墙壁。\n\n构图・镜头：\n2:3 的纵向构图，自然腰部高度的镜头，从头部到靴子收录全身的肖像。人物置于中央并较大，抬起膝盖置于画面左侧，伸直的双腿延伸至画面下方。焦点在脸部，昏暗的店内以浅景深模糊处理。\n\n质感・风格：\n照片级真实写实照片。自然而优雅地描绘罗纹布料、哑光裙子、黑色皮革靴子、木制家具，以及冷饮上的凝露。\n\n负面：\n站姿或双脚平放在地面的姿势；白色鞋子",
+      "image": "images/gpt-image-2-prompts-618.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 0,
+      "variables": [],
+      "license": "CC0-1.0",
+      "attribution_required": false,
+      "source_url": "https://github.com/tigerowo/awesome-gpt-image-2-prompts",
+      "category": "portrait",
+      "styles": [
+        "photo_realistic"
+      ]
+    },
+    {
+      "id": "awesome-gpt-image-032",
+      "title_zh": "T-800 淘宝商品详情页",
+      "title_en": "T-800 Taobao Product Detail Page",
+      "prompt": "Generate image:\nTaobao product detail page of a T-800 robot, showing:\nfront, side, and back three-view drawings of the robot,\nproduct price,\nproduct details,\nfunctions and usage scenarios",
+      "image": "images/awesome-gpt-image-032.webp",
+      "recommended_model": "GPT Image",
+      "ref_count": 0,
+      "variables": [],
+      "license": "MIT",
+      "attribution_required": false,
+      "source_url": "https://github.com/ZeroLu/awesome-gpt-image",
+      "category": "product",
+      "styles": [
+        "photo_realistic",
+        "three_d"
       ]
     },
     {
@@ -2718,6 +2923,23 @@
       ]
     },
     {
+      "id": "awesome-gpt4o-image-prompts-043",
+      "title_zh": "影视剧的角色手办",
+      "title_en": "Character Action Figure from TV Series",
+      "prompt": "Create a realistic and humorous action figure of Mr. Bean, the iconic British comedy character played by Rowan Atkinson. \n\nThe figure should be designed as a collectible action toy, capturing his quirky personality and classic look.  \nKey Elements:  \n\nCharacter Design:  Accurately depict Mr. Bean’s exaggerated facial expression, distinctive features, and comedic body posture.  \n\nOutfit: Signature brown tweed jacket, white shirt, thin red tie, dark trousers, and black shoes.  Include a slightly awkward or goofy pose that reflects his clumsy yet lovable charm.  Accessories:  Include miniature props that are instantly recognizable from the show, such as:  Teddy (his beloved stuffed bear)  A suitcase  His iconic lime green Mini car (as a miniature or on the box design)  A turkey (as a reference to the famous holiday episode)  A TV remote or random quirky objects that fit his antics  \n\nPackaging Design:  Place the action figure inside a detailed, collectible toy box.  At the top of the box, display the title Mr. Bean in playful, bold lettering.  Beneath that, include the character name \"Mr. Bean\", possibly with a humorous tagline like “The Ultimate Oddball Collectible.”  The background design can feature a silly scene from the show (like his apartment or the car park).  \n\nVisual Style:  Render the entire figure, accessories, and packaging in a highly realistic, slightly cartoonish style to capture the essence of the character while keeping a lifelike toy aesthetic.",
+      "image": "images/awesome-gpt4o-image-prompts-043.webp",
+      "recommended_model": "GPT-4o",
+      "ref_count": 0,
+      "variables": [],
+      "license": "MIT",
+      "attribution_required": false,
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "product",
+      "styles": [
+        "three_d"
+      ]
+    },
+    {
       "id": "awesome-gpt4o-image-prompts-031",
       "title_zh": "等距视角微缩场景",
       "title_en": "Isometric Miniature Scene",
@@ -2755,6 +2977,24 @@
       "styles": [
         "three_d",
         "anime"
+      ]
+    },
+    {
+      "id": "awesome-gpt4o-image-prompts-058",
+      "title_zh": "时尚杂志的封面",
+      "title_en": "Fashion Magazine Cover",
+      "prompt": "《VOGUE》杂志封面：来自 League of Legends 的 Ashe - The Frost Archer 化身为高级时装模特。写实肖像，突出她标志性的白色长发、锐利蓝眼和冰霜女王般的冷艳气质。简约背景，专业摄影，身着融合了冰霜元素和高级定制风格的优雅紧身服饰。",
+      "image": "images/awesome-gpt4o-image-prompts-058.webp",
+      "recommended_model": "GPT-4o",
+      "ref_count": 0,
+      "variables": [],
+      "license": "MIT",
+      "attribution_required": false,
+      "source_url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "category": "poster",
+      "styles": [
+        "photo_realistic",
+        "minimal_typo"
       ]
     },
     {
@@ -2923,6 +3163,24 @@
       "styles": [
         "retro",
         "minimal_typo",
+        "illustration"
+      ]
+    },
+    {
+      "id": "youmind-gpt-image-2-092",
+      "title_zh": "产品营销 - 真人照片与涂鸦互动提示词",
+      "title_en": "Product Marketing - Real Photo and Doodle Interaction Prompt",
+      "prompt": "以{@refpic1}作为唯一的人物参考，创作一张充满趣味与创意的混合媒介时尚摄影作品，将“真实摄影”与“2D 手绘涂鸦”巧妙结合。\n\n[人物还原度]\n精准保留{@refpic1}中人物的五官特征、比例、脸型、发型、发色、肤色、年龄感及个人气质，确保生成角色与原图具有极高的身份一致性。优先保留原图中的服装款式、颜色及穿搭细节；切勿随意更改人物的外貌或穿衣风格。\n\n[创意互动]\n画面的核心在于真人与黑色手绘火柴人之间的趣味互动。\n人物位于画面中心偏右的位置，正自然且富有动感地朝右前方行走，身体微微前倾，一腿迈出、另一腿向后伸展。人物回头看向身后的手绘小人，展现出开怀大笑、俏皮惊讶或略带无奈等生动表情，营造出极具故事感的抓拍瞬间。\n画面左侧是一个用粗黑线条绘制的可爱简笔火柴人，圆脑袋、简单的五官、纤细的四肢，表情十分逗趣。\n火柴人正用力拽着真人的衣摆、袖口或包包，身体后仰、双腿弯曲，摆出拼命想拦住对方离开的滑稽姿势。请根据人物实际的服装和配饰，自动选择最自然的互动接触点。\n强调真实的互动效果：火柴人的手要准确抓住真实的衣物或配饰，拉扯处需呈现出面料自然的拉伸、变形、褶皱与紧绷感。2D 手绘线条在接触点要与真实摄影主体精准衔接，营造出一种画中角色真正参与到人物动作中的视觉错觉。\n\n[涂鸦风格]\n采用极简、可爱又幽默的黑色马克笔手绘涂鸦风格。线条带有手绘特有的轻微自然不规则感，粗细适中、呈现扁平化效果，不添加 3D 阴影、复杂纹理或写实材质。\n在人物与火柴人周围点缀几个手绘感叹号、汗滴、动态线、爱心或俏皮符号，以增强情绪互动感。涂鸦元素需自然融入构图，不可遮挡人物面部。\n\n[场景与构图]\n极简的浅灰/白色摄影棚，无缝纯色背景，地面带有柔和写实的接触阴影。\n采用 3:4 竖版全身构图。真人集中在画面右侧，手绘小人位于左侧，通过拉扯动作形成清晰的视觉连接。人物与小人均需完整入镜，双脚清晰可见，主体周围留有适当的留白，整体画面干净利落、简洁且富有设计感。\n\n[摄影与质感]\n专业商业时尚摄影风格，柔和均匀的影棚漫射光，真实自然的皮肤质感，清晰的发丝细节，逼真的衣物纤维与褶皱，动作自然生动，色彩明亮柔和。\n真人部分呈现高分辨率的超写实效果，而手绘部分则保持纯粹的 2D 黑色涂鸦质感，让两种视觉语言形成鲜明却又和谐的对比。\n整体氛围轻松、俏皮、可爱且幽默，具备创意社交媒体时尚大片的视觉吸引力。\n无文字、无水印、无复杂背景、无多余的卡通角色。",
+      "image": "images/youmind-gpt-image-2-092.webp",
+      "recommended_model": "GPT Image 2",
+      "ref_count": 1,
+      "variables": [],
+      "license": "CC-BY-4.0",
+      "attribution_required": true,
+      "source_url": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2",
+      "category": "advertising",
+      "styles": [
+        "photo_realistic",
         "illustration"
       ]
     },
